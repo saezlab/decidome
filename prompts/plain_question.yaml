@@ -1,0 +1,11 @@
+# The plain question: one yes/no question, no curation rules. The model sees the title and abstract (`abstract`) and,
+# for a method on the full text, also the full text and figure legends when the paper has them (`fulltext`). The score
+# is P(yes); the verdict is SUPPORT when P(yes) >= 0.5 (verifier/prompts.py). The whole content of this file is part of
+# the hash of the method `plain` (verifier/methods.py).
+question: 'Does the paper support the claim: {claim}?'
+abstract:
+  paper_title: '{title}'
+  paper_abstract: '{abstract}'
+fulltext:
+  paper_fulltext: '{fulltext}'
+  paper_figure_legends: '{captions}'

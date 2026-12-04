@@ -1,0 +1,99 @@
+{
+ "indra_url": "https://discovery.indra.bio/api/get_statements",
+ "statement_limit": 10000,
+ "evidence_limit": 100,
+ "pubmed_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+ "embedding_model": "NeuML/pubmedbert-base-embeddings",
+ "embedding_revision": "b79526d6ef3645e0df4530322e266f24c829f5ef",
+ "genes": {
+  "PLN": {
+   "retrieved": "2026-10-29",
+   "statements": 2515,
+   "statements_sha256": "71dd7288b765b05d6b5367e3d2fe14e1f3f68331800016be6d1867b91a8dd1e3",
+   "pubmed_retrieved": "2026-10-29",
+   "papers": 2294,
+   "pubmed_sha256": "940ce249eaad7183def142d347dcb61bd9029ea76e584f995f8f3d7e4037281e",
+   "retrieved_note": "the reply carries no date; 29 October 2026 is the day the fetch code was first committed and the day PubMed was queried for these papers"
+  },
+  "HOXA1": {
+   "retrieved": "2026-11-11",
+   "statements": 1033,
+   "statements_sha256": "3a21ca1741a987520f701a01550a985042dc6767333db1236a98cc6582b60665",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 465,
+   "pubmed_sha256": "44fff24e75f949ef56c5e2a81830d5d1e9c8b1d23e668615d4c9004a869bc0e0"
+  },
+  "UCP3": {
+   "retrieved": "2026-11-11",
+   "statements": 991,
+   "statements_sha256": "043318537663aee80f95acf6764983c7cedff4064645b4d354ec4b6362491627",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 986,
+   "pubmed_sha256": "4e6a79c6c7576e329a625a0bbdecf1d48846278dfa6cc43d3dfd20c9d0f5c26d"
+  },
+  "AQP4": {
+   "retrieved": "2026-11-11",
+   "statements": 2362,
+   "statements_sha256": "5f988eeb68833b1ef555a0cfc23e3e5417a3b7af2d96270c547ce62b999b8f59",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 2324,
+   "pubmed_sha256": "f75ec046ceb9ae69b575bda86edd9f281001a7583ece95b3fef63cb8b52a74d9"
+  },
+  "PCK2": {
+   "retrieved": "2026-11-11",
+   "statements": 1714,
+   "statements_sha256": "d3ee1a8b1a5a7e12c115fa5c5cf4174477ac89deb38a9ee8478cc25cddef3ec6",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 1363,
+   "pubmed_sha256": "d7ce003f410cf3d504da0cce68fe8bbbbe8e52a7d7fe5aaa96fca08b43265c7a"
+  },
+  "MMP7": {
+   "retrieved": "2026-11-11",
+   "statements": 2825,
+   "statements_sha256": "1383d0a6c424e1b638361844c61f1219062fc837fb96e41444b60b49c860c11b",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 3052,
+   "pubmed_sha256": "5c4cba93bb781457a3b045703609973ee94f42c2f829da49d4d2532f92737ae5"
+  },
+  "NKX6-1": {
+   "retrieved": "2026-11-11",
+   "statements": 403,
+   "statements_sha256": "a82a9dd5267eab086c875aec8ee569d53ceccc43705d64910cbffaeb48f153a4",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 280,
+   "pubmed_sha256": "d98727fbc0416cbe599806c33e2f5c5a7d757f7ca8535302a2f77b157c8eeb31"
+  },
+  "JAK3": {
+   "retrieved": "2026-11-11",
+   "statements": 2108,
+   "statements_sha256": "5e482a8c04ac9167b42d51683415642158438c540cf19091e5d66fa8ee2c581f",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 2314,
+   "pubmed_sha256": "9a089ba2dabe808c2a93cab077d5f27da0de8cb0dc4eeb14a7c518f5c3f82f88"
+  },
+  "CXCL16": {
+   "retrieved": "2026-11-11",
+   "statements": 1373,
+   "statements_sha256": "1b0c67d0907ee482bb11cc0c52e80f66f630fd39df87c48fb6aed02da217d177",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 1079,
+   "pubmed_sha256": "7018cc08224fd1944b7177343d4616881a67d7a42b9f4c77e1198f0f292594c9"
+  },
+  "FOXC2": {
+   "retrieved": "2026-11-11",
+   "statements": 1452,
+   "statements_sha256": "782223fc71e045dd7b447761cd8c7e595eb9f689e376dbb3d6bd977cc2a66d8e",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 1260,
+   "pubmed_sha256": "5f5b041b367c93753dba0d1335e921c64e05671a3b99299c6e052d4cc8cfbc16"
+  },
+  "IL31": {
+   "retrieved": "2026-11-11",
+   "statements": 767,
+   "statements_sha256": "d19e0d96d262f1270c3cb076abcffc22113a419098d2309ed9e8d358070e73ea",
+   "pubmed_retrieved": "2026-11-11",
+   "papers": 636,
+   "pubmed_sha256": "be7c6627347511d9458427c751c929d609102d43a2e5764265cb7b051314c2bd"
+  }
+ }
+}

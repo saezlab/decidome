@@ -1,0 +1,26 @@
+{
+ "gene": "PLN",
+ "short_names": {
+  "PLN": 262,
+  "PLB": 314
+ },
+ "k": 20,
+ "cases": 576,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.7431,
+   "gene_found": 428,
+   "gene": 428,
+   "other_found": 0,
+   "other": 148
+  },
+  "nearest": {
+   "accuracy": 0.9757,
+   "gene_found": 428,
+   "gene": 428,
+   "other_found": 134,
+   "other": 148,
+   "with_local_definitions": 562
+  }
+ }
+}

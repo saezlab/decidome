@@ -1,0 +1,14 @@
+#!/bin/sh
+# The C++ compiler PyTensor is given on macOS toolchains whose linker rejects -ld64 (PYTENSOR_FLAGS cxx=..., set by
+# the Makefile when tools/macos/pytensor_cxx.sh finds such a toolchain).
+#
+# PyTensor 2.38, the version uv.lock pins, adds -ld64 to every compilation on macOS 15 and later, to select Apple's
+# older linker. The toolchain of macOS 26 no longer has that linker and reads the flag as a library named d64, so
+# every compilation stops with "ld: library 'd64' not found" and the mixed model of analysis/fulltext.py cannot run.
+# This passes the command to the real compiler without that one flag; everything else is unchanged, and so are the
+# numbers.
+for arg do
+    shift
+    [ "$arg" = "-ld64" ] || set -- "$@" "$arg"
+done
+exec /usr/bin/clang++ "$@"

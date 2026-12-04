@@ -1,0 +1,940 @@
+{"claim_id": "18126947410309121:9135091536654294430", "input": "8717428df349", "decision": "accepted", "p_accept": 0.5, "reason": "Polarity"}
+{"claim_id": "18126947410309121:7716463853832529016", "input": "69de10bff6da", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "Polarity"}
+{"claim_id": "18126947410309121:-1493199426724796441", "input": "a5e6e63a9128", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "18126947410309121:283908338026902883", "input": "56894473e145", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "18126947410309121:-2406623127559050564", "input": "145a2264ce6e", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "18126947410309121:5504359462181978836", "input": "fd813d3ddac1", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "Polarity"}
+{"claim_id": "18126947410309121:-1824543661983962000", "input": "79e11aa04488", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "18126947410309121:8190365358109999218", "input": "645d11abe232", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Polarity"}
+{"claim_id": "18126947410309121:-1997249124860650828", "input": "05e5009e7084", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "3251362451351779:-2118935119189631553", "input": "2b8e64fed06d", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "3251362451351779:-2845832154854703315", "input": "a10f9a5f0f02", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "3251362451351779:8644568946446671478", "input": "02a92c0149a7", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "none"}
+{"claim_id": "3251362451351779:-9112087654534530481", "input": "839150f30407", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "Activity vs. Amount"}
+{"claim_id": "-22976732092556314:283908338026902883", "input": "8de2f267a66f", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "18126947410309121:-4921639440668100696", "input": "859c9b5f463c", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "-22976732092556314:5504359462181978836", "input": "b99367bcd300", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "Polarity"}
+{"claim_id": "-22976732092556314:-4480059670641859586", "input": "b825c9dba9f3", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "-22976732092556314:-8040191215580056187", "input": "e3d6dd254382", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "3251362451351779:561611845163853535", "input": "55b62db2b31c", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "Activity vs. Amount"}
+{"claim_id": "3251362451351779:-8125959019140386938", "input": "d52128243159", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Activity vs. Amount"}
+{"claim_id": "-6419843133698528:8052224643116560979", "input": "7a99b7f042a9", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "3251362451351779:-8074427010313729875", "input": "3169389efd7b", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "3251362451351779:1342803975713804642", "input": "bb4501ec6f98", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "Negative Result"}
+{"claim_id": "-6419843133698528:-7873693601818675673", "input": "68ae96fe1816", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-6419843133698528:8012870622234043816", "input": "f54daf87dc5a", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-22976732092556314:-1824543661983962000", "input": "ff394904f611", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-6419843133698528:2475680617332024558", "input": "5c977b91e4c7", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-22976732092556314:-1493199426724796441", "input": "6038e98532b7", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-22976732092556314:1281058015614603018", "input": "2bcd556e65cf", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-22976732092556314:-2821503724708924169", "input": "bfc680c0e0be", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-22976732092556314:-6186887804300078093", "input": "c1c8f5dfdf1b", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-6419843133698528:-5281597283344356008", "input": "565327ff3124", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-6419843133698528:-1606555964927912112", "input": "5a73672cf124", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-6419843133698528:3450179662170913778", "input": "931187dee9d4", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "Negative Result"}
+{"claim_id": "3251362451351779:1509719100153787280", "input": "bb825a00f2fc", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "No Relation"}
+{"claim_id": "3251362451351779:-2935476128832129727", "input": "33490f3fffbf", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "-6419843133698528:-646125940226551692", "input": "9b0aad8a1d05", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "none"}
+{"claim_id": "-22976732092556314:6530839328642131167", "input": "36845e4fcbb7", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-6419843133698528:2501010765017113096", "input": "5e212901cd7f", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "30238652733229686:-3494953174872138137", "input": "df8ce2988e0c", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "-19953607805173422:8485739442152833839", "input": "5a03e476e50c", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-19953607805173422:-7427134235622010971", "input": "80781e5694ad", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "30238652733229686:-5605116231819059980", "input": "756ceb45b0ca", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-19953607805173422:-760262727819905751", "input": "07cbcaccc3e0", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "-19953607805173422:-6910919419682507407", "input": "6d5d6327e64b", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "30238652733229686:2139231011120475577", "input": "a71164817cf6", "decision": "accepted", "p_accept": 0.9362850057480346, "reason": "none"}
+{"claim_id": "-19953607805173422:-3571074555157398197", "input": "9d38eab8ad16", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-19953607805173422:2411940832542270709", "input": "22d7d8159d32", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-19953607805173422:2104323431321045317", "input": "7fcb79de1b16", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-19953607805173422:2826568386938772375", "input": "127f27697e25", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-6419843133698528:-2718008021010644904", "input": "a65ae0dfc9e1", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "30238652733229686:2918467329989543537", "input": "4745baacdcd9", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "30238652733229686:7534599327451400318", "input": "ee973794b750", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "Hypothesis"}
+{"claim_id": "-19953607805173422:4914093568113416842", "input": "10612481ee5c", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "33482526763348087:-2135850604549950286", "input": "bad8e2490a90", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "Activity vs. Amount"}
+{"claim_id": "30238652733229686:-370882732774401469", "input": "6d881982bfc9", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-19953607805173422:-5069821614973799565", "input": "4d7069a28439", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "30238652733229686:2895548227758210054", "input": "a6ea070fe6d1", "decision": "accepted", "p_accept": 0.9465966702001757, "reason": "none"}
+{"claim_id": "30238652733229686:-4311377653573699209", "input": "372a8fb29c57", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "30238652733229686:1586342206120003332", "input": "21ed4fbb657a", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "4039443368394933:-446069617482956278", "input": "8ed55334f814", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "4039443368394933:7085641476533328053", "input": "aafa124e6386", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "none"}
+{"claim_id": "33482526763348087:-8249148754484132066", "input": "40297d87b570", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "Hypothesis"}
+{"claim_id": "33482526763348087:6992201848746698268", "input": "db23139c97d7", "decision": "rejected", "p_accept": 0.34864513533394575, "reason": "none"}
+{"claim_id": "33482526763348087:-7676709268625270312", "input": "5f0d8a4cc1b1", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "none"}
+{"claim_id": "30238652733229686:-8878022026142860618", "input": "4f748e41734f", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "33482526763348087:-5368026840601298140", "input": "92195d145a42", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "none"}
+{"claim_id": "33482526763348087:-1768407213190765010", "input": "ded66366cfaf", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "33482526763348087:-7516237790660431568", "input": "80908a5d6b30", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "33482526763348087:-1840182833423082933", "input": "b3367cad51b3", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "33482526763348087:6384449361577567521", "input": "f0773ccb71ff", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "33482526763348087:8382155896925373353", "input": "bef2374d8c95", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Activity vs. Amount"}
+{"claim_id": "-11437428958727985:8097160080662601673", "input": "21b868aab128", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Polarity"}
+{"claim_id": "-11437428958727985:-2781059423945606010", "input": "2714fc649045", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Polarity"}
+{"claim_id": "-11437428958727985:-723392814989459987", "input": "4486dd1839ae", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "Polarity"}
+{"claim_id": "-11437428958727985:7773388962027149248", "input": "eaa48802fd83", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-11437428958727985:-7735936175863682527", "input": "f42484859d8d", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "8904371263623681:2921581516744412745", "input": "0f2940e0e214", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "-11437428958727985:8292305853968654732", "input": "16b28c7f87ce", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "-32407581337656455:7540320590511141578", "input": "c6135057b061", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "-11437428958727985:7716463853832529016", "input": "2a73d44fcedf", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Polarity"}
+{"claim_id": "-32407581337656455:-8100460737860842633", "input": "22bf232b9ff4", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-32407581337656455:8243889307609328430", "input": "b4994d6d7a27", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-32407581337656455:4426409126560155388", "input": "6acff29b937a", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "Wrong Relation"}
+{"claim_id": "-32407581337656455:8942318731127942230", "input": "b928f836875b", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "-32407581337656455:-6118482586705036938", "input": "e055209dfe83", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-32407581337656455:-7557167663790105876", "input": "70dee1037829", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "-957450363928954:7797229865076358720", "input": "ad3ab84fc109", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-957450363928954:564679244608355797", "input": "b25d66c1e662", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "-957450363928954:-4487257440742197774", "input": "cefc5aaf389b", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "Hypothesis"}
+{"claim_id": "-957450363928954:1967250832203771275", "input": "abca0401c8aa", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "Polarity"}
+{"claim_id": "-957450363928954:-4471056329446830197", "input": "3acb96ff9f96", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "-957450363928954:-5735370052680122962", "input": "8a9a0448bf45", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-957450363928954:4380344839146152423", "input": "aaff57cfaeea", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-957450363928954:-3266368833765103985", "input": "71ff007c6d9f", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-957450363928954:-5416480040998656588", "input": "b51dbea7ca93", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-957450363928954:8908614090584728909", "input": "b634ec7d4b3c", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-32407581337656455:-2172101929011810167", "input": "7fbf299f3b79", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "9763611660403857:7716463853832529016", "input": "adf33affe3c2", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "Polarity"}
+{"claim_id": "9763611660403857:2308409406313693929", "input": "76fcbfce0c84", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "9763611660403857:-6500171713544599905", "input": "afba2b79da3b", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Polarity"}
+{"claim_id": "9763611660403857:-2115070447306590421", "input": "681b073a9f42", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Polarity"}
+{"claim_id": "9763611660403857:2627668397248452103", "input": "67f90fdfc61a", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "Polarity"}
+{"claim_id": "9763611660403857:8013808060700911423", "input": "59827afdee22", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "9763611660403857:5444902896084169711", "input": "3b21dea39945", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "9763611660403857:-5060723613602982689", "input": "e2c2217718c4", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Polarity"}
+{"claim_id": "9763611660403857:-4349248445116383098", "input": "7afc4f025e07", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "Polarity"}
+{"claim_id": "-30053845260315508:697399136875500981", "input": "c6483a0aa9bf", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "-30053845260315508:8939805618319559554", "input": "f4b4486550d2", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "-30053845260315508:8793074228815912706", "input": "3d5e1da5c3be", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "none"}
+{"claim_id": "-30053845260315508:-9000874285371886422", "input": "b95172cb4565", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "-30053845260315508:6950828356465225197", "input": "ef1e39360976", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "-30053845260315508:-4565167989906722471", "input": "f19c9337f25d", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "-30053845260315508:6794887189406166255", "input": "35d0fd7b6909", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "none"}
+{"claim_id": "-30053845260315508:8946117843199427305", "input": "9c887557fb36", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-30053845260315508:-2346229764510380096", "input": "17a18c1a9ad5", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-30053845260315508:2640130708604642125", "input": "d8829ef60b4f", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-35575956997981415:1524371883278045726", "input": "4a5c03c49883", "decision": "accepted", "p_accept": 0.9362850057480346, "reason": "none"}
+{"claim_id": "-35575956997981415:4345863018395192334", "input": "0eb694e415b9", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "-35575956997981415:-7839238429742232509", "input": "c1ab3b9cc558", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-35575956997981415:1308903527438731032", "input": "f6e8f9adfbdd", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "none"}
+{"claim_id": "-35575956997981415:8465617367258100398", "input": "b59cb1bdd092", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Hypothesis"}
+{"claim_id": "9763611660403857:-4921639440668100696", "input": "784ef7037061", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-11437428958727985:7517899559191004606", "input": "0853938cc61e", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-35575956997981415:-1790015130066055233", "input": "35410b0b6eec", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-7228132971123151:-4921639440668100696", "input": "41c1472ccd5b", "decision": "rejected", "p_accept": 0.34864513533394575, "reason": "Polarity"}
+{"claim_id": "-7228132971123151:-7828440463983241474", "input": "c48f5620d3e2", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "Polarity"}
+{"claim_id": "-7228132971123151:4518316163618485775", "input": "736cb0cbd76f", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-7228132971123151:-862036128170097888", "input": "19aa1b8d3f62", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "-7228132971123151:557885094027471791", "input": "71a137bf1056", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-7228132971123151:2405008616628481833", "input": "de03ee101040", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-7228132971123151:-846983275968266101", "input": "2da53fc7d6b2", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-7228132971123151:5525411510073192040", "input": "966531c55bcc", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "-7228132971123151:-2361265043164970000", "input": "e76963a7e9d5", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "-7228132971123151:-2150077595283137800", "input": "49faab5ff909", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "Polarity"}
+{"claim_id": "-16434374161693501:-8242689601782345078", "input": "a5be3502b348", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "-16434374161693501:1774699947329904976", "input": "90d87ef52c87", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-16434374161693501:2733997351071774240", "input": "b6541354dbcd", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-16434374161693501:3388554653627346299", "input": "09fadd8311a4", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-16434374161693501:7094614727939147973", "input": "f65341f7bd44", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-16434374161693501:8180484662962830087", "input": "9e5e0e99590e", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-16434374161693501:3157502810748089320", "input": "a3ab2854b64e", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "-16434374161693501:7094625372404369622", "input": "a5f545afd3b4", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "31887417526161563:-6157843112371967618", "input": "2cc5dda90b9a", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Polarity"}
+{"claim_id": "31887417526161563:4181141131728193279", "input": "3124c1b7694b", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "31887417526161563:6120645237702622583", "input": "dd0db40f5141", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "31887417526161563:2491830569216626079", "input": "99616596f042", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "31887417526161563:1709084823830690211", "input": "438222be993e", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "31887417526161563:6404189201056570943", "input": "016a66a04b2b", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "31887417526161563:7778982365322098949", "input": "a5f727e8e8a6", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Polarity"}
+{"claim_id": "31887417526161563:7141244183438224172", "input": "8ad1d816febf", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "Polarity"}
+{"claim_id": "31887417526161563:-4885313442431791959", "input": "71d795010d08", "decision": "accepted", "p_accept": 0.6513548646660542, "reason": "Agent Conditions"}
+{"claim_id": "-24935085387249764:8388982776847755078", "input": "aa74e7ffb980", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-24935085387249764:1377076465114202383", "input": "8ce19707c51c", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-24935085387249764:-8433080653700505582", "input": "653c96b218ab", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Hypothesis"}
+{"claim_id": "-24935085387249764:7876987353730228040", "input": "51dcb904dc50", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-24935085387249764:-1444264243152015278", "input": "c2c338706fe8", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-35575956997981415:-6123054796356268776", "input": "d91299e3c6a1", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "-24935085387249764:-915225851959126473", "input": "85cec411dcbe", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-24935085387249764:-325066568835724291", "input": "8b57dec620fa", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "Hypothesis"}
+{"claim_id": "-24935085387249764:-1747488122947907770", "input": "13bd75f08c0a", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-24935085387249764:805764147807948218", "input": "e01c7206e010", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-18720971601221433:7716463853832529016", "input": "93a8e775aa47", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-18720971601221433:1827211320971455781", "input": "21e949d8d827", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-18720971601221433:-689880989799516472", "input": "622afedbd2f9", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "Polarity"}
+{"claim_id": "-18720971601221433:4181141131728193279", "input": "117b8ec319c3", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-18720971601221433:6120645237702622583", "input": "0f9504477d53", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-18720971601221433:2491830569216626079", "input": "f5313745e966", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-18720971601221433:6716386631818960660", "input": "eb413f412e12", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "-18720971601221433:4046690802124545028", "input": "2a35e8c76f26", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-18720971601221433:-2150077595283137800", "input": "a12515815606", "decision": "rejected", "p_accept": 0.3923368301671084, "reason": "none"}
+{"claim_id": "-18720971601221433:305564729919463882", "input": "42146d85d0fd", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Polarity"}
+{"claim_id": "25486801632589626:4204233612792243545", "input": "bca3bbc753eb", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-25980084130606729:6538465658851973479", "input": "b8f4605197a1", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-32407581337656455:775225456387047723", "input": "63c7769336cf", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-25980084130606729:-1815906109287978223", "input": "2d839e2dd34a", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "Activity vs. Amount"}
+{"claim_id": "-25980084130606729:-1547689769875529429", "input": "c74d30516363", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "Hypothesis"}
+{"claim_id": "-25980084130606729:-6548501854863730768", "input": "83b8f1e9cb68", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Polarity"}
+{"claim_id": "-25980084130606729:-3748572140515969166", "input": "b9c5ebf518ff", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "Polarity"}
+{"claim_id": "-25980084130606729:1088001060582509703", "input": "d0805f7cf8f9", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "-11437428958727985:599848979698157337", "input": "f7b1a5884a7c", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "28793744882163417:-2947672888967133066", "input": "5b883ba2ec6e", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Grounding"}
+{"claim_id": "-24935085387249764:6330049591017763121", "input": "764811b5ab06", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "28793744882163417:-7963342792348340341", "input": "f22042b4dc21", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Grounding"}
+{"claim_id": "-11437428958727985:6238073391997595875", "input": "5cfc2345d14e", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "28793744882163417:1017068007092890985", "input": "708cab0a2d71", "decision": "rejected", "p_accept": 0.20181322226037882, "reason": "Grounding"}
+{"claim_id": "28793744882163417:-9161982677583335872", "input": "4ad18ce8f141", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "Grounding"}
+{"claim_id": "28793744882163417:-1320962738476084550", "input": "7c4d9ad3a56d", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Grounding"}
+{"claim_id": "-35575956997981415:-6069050733348985298", "input": "60ac70681b95", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "-28147924429043896:758631810800791795", "input": "bf82d224a600", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-28147924429043896:-2423368037617883887", "input": "6b67b25ce72d", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-32407581337656455:6651771178253773062", "input": "26d5b641a978", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-28147924429043896:-8137769584718915084", "input": "c488a777b1ad", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-28147924429043896:953481305799109512", "input": "0cfb61a1176a", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "-28147924429043896:-15759034547960979", "input": "d8690a763e1e", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-28147924429043896:8181370701814500490", "input": "7e75d95167fc", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-28147924429043896:13406643389551750", "input": "64e2008074e4", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-13220580743038950:8774052581397018339", "input": "35c1e0c21497", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "Polarity"}
+{"claim_id": "-13220580743038950:4251920554848195753", "input": "4da4d5046282", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "No Relation"}
+{"claim_id": "-13220580743038950:7080445022502971218", "input": "f3771ad5e83f", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "No Relation"}
+{"claim_id": "28793744882163417:7480877239309682046", "input": "ff10acdb411e", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "Grounding"}
+{"claim_id": "-13220580743038950:-1394043334530283552", "input": "1de62cdf778c", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "No Relation"}
+{"claim_id": "-13220580743038950:3752446458904415232", "input": "0645a7dbea66", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "none"}
+{"claim_id": "-13220580743038950:-8039666092806098272", "input": "f6cb8dae2662", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "No Relation"}
+{"claim_id": "-13220580743038950:1541937938065677750", "input": "e623e81679eb", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "Activity vs. Amount"}
+{"claim_id": "-22803286404973204:-6574546659526310282", "input": "9871fb64ec36", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "none"}
+{"claim_id": "-22803286404973204:1671353792818023182", "input": "4a082b9f3793", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-22803286404973204:-8586303773740262903", "input": "820f313c0df9", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "-22803286404973204:852246712554069275", "input": "0d7294be1e19", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "-22803286404973204:-6251459119247086232", "input": "f156bffe99ba", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "-25980084130606729:3331752611585600661", "input": "ad7105b3136d", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "17834200996507048:-729345337024461190", "input": "e6ffe399ea19", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "Grounding"}
+{"claim_id": "17834200996507048:-8421502926557547952", "input": "f4030e6323fd", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "Grounding"}
+{"claim_id": "17834200996507048:-2467356429375391882", "input": "7390883e7ce0", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "Grounding"}
+{"claim_id": "-28147924429043896:7673044605270749851", "input": "7c5b265d6bea", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "17834200996507048:-6250484208993622464", "input": "be0efeac6964", "decision": "rejected", "p_accept": 0.02297736991002561, "reason": "Grounding"}
+{"claim_id": "17834200996507048:7288881872126218603", "input": "9064f2e5113b", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "Grounding"}
+{"claim_id": "17834200996507048:-8999931458020217246", "input": "b2437f59ed38", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "Grounding"}
+{"claim_id": "-21063933331748466:-383613693361054550", "input": "d297fdedf819", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Hypothesis"}
+{"claim_id": "-21063933331748466:-1801355568693469119", "input": "348aa480e91c", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "No Relation"}
+{"claim_id": "-21063933331748466:-2525665137363217043", "input": "442987ffa65c", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "Hypothesis"}
+{"claim_id": "-21063933331748466:8382155896925373353", "input": "6857410004c9", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "No Relation"}
+{"claim_id": "-21063933331748466:6047536077469702689", "input": "6848f5354aea", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-6382203268464319:-1837388648674511628", "input": "1413aae3d2cb", "decision": "accepted", "p_accept": 0.9706877692486436, "reason": "none"}
+{"claim_id": "-6382203268464319:1442503209169335528", "input": "5054555d9af0", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-6382203268464319:-5647068088261574190", "input": "0b57c89cb9a8", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-6382203268464319:7843581433209192221", "input": "4464ff801cff", "decision": "accepted", "p_accept": 0.9755769099458929, "reason": "none"}
+{"claim_id": "-6382203268464319:1746431107292768461", "input": "a27005a13bd7", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "-6382203268464319:5028444259383553495", "input": "e6eaa94a0f96", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-6382203268464319:-5252063012216583028", "input": "3d6fdc78c8db", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-33051307343527921:-415610125034740961", "input": "b064dcef0f5c", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-33051307343527921:6589445583836359502", "input": "0ff46ef7e998", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "17834200996507048:-9211923547958926709", "input": "243e169196a5", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "Grounding"}
+{"claim_id": "-33051307343527921:-3140111070262992912", "input": "5c874fab861f", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "-33051307343527921:8561955012527340548", "input": "ac93412d4c3c", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "-18862840031916943:-1272354568646335999", "input": "a3af07f0ca21", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-18862840031916943:5768969129923234231", "input": "4a212f139bc0", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-18862840031916943:260981690239330086", "input": "1fd96fd6f389", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-18862840031916943:4057511521206592927", "input": "3f015d278306", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-18862840031916943:6058288809736168012", "input": "c3a942fffcd3", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Hypothesis"}
+{"claim_id": "-18862840031916943:-1547689769875529429", "input": "9763025a1d8a", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "Hypothesis"}
+{"claim_id": "-35452399122198184:276305964021366689", "input": "743979a7c9df", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "none"}
+{"claim_id": "-35452399122198184:3145941009098474898", "input": "287c51ed0ea0", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-35452399122198184:9008984569644868059", "input": "9ea420679c55", "decision": "rejected", "p_accept": 0.1645164628965632, "reason": "No Relation"}
+{"claim_id": "-35452399122198184:-3829838149136368614", "input": "deadf30ef64b", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "none"}
+{"claim_id": "-35452399122198184:-5924277265676582740", "input": "8e7face5828d", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "No Relation"}
+{"claim_id": "12964177509853760:7560073085128752256", "input": "bb28d77525ab", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "28793744882163417:-3360816447285239041", "input": "c38d2a164beb", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Grounding"}
+{"claim_id": "28793744882163417:-8759324436509660108", "input": "cb5447e48278", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Grounding"}
+{"claim_id": "-33914577111943352:-4791542463904121360", "input": "91b0c467a3a4", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-22803286404973204:-6365354385751569525", "input": "b786a73014a7", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "-13220580743038950:-1138429329770240161", "input": "87db7c0d276b", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "No Relation"}
+{"claim_id": "-33051307343527921:-4740244325281770546", "input": "9b65892f0dbd", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-25980084130606729:6092494534296443210", "input": "79ab58702664", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "-33914577111943352:-7851954257971018508", "input": "9beec3058809", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-33914577111943352:5641222999140106941", "input": "9edd52bac21e", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-35591837678766648:2448609292346717103", "input": "7c7f40510ce8", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-33914577111943352:1173763613080377038", "input": "b4a8005f47a9", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-35591837678766648:5331061208827066901", "input": "de74c78839c0", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "Activity vs. Amount"}
+{"claim_id": "-35591837678766648:-256180480509273314", "input": "630ad8eb2715", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "Activity vs. Amount"}
+{"claim_id": "-33914577111943352:8363937209399425449", "input": "66e67b986b8c", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-35591837678766648:8398175968914534797", "input": "d36d54803d46", "decision": "rejected", "p_accept": 0.14033624949008322, "reason": "Hypothesis"}
+{"claim_id": "28251190736465166:4046690802124545028", "input": "33ef2dbd9d78", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "28251190736465166:1709084823830690211", "input": "7b5e7c094d13", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "Grounding"}
+{"claim_id": "28251190736465166:6404189201056570943", "input": "6599953557a3", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Grounding"}
+{"claim_id": "2698778275600623:321023347394561403", "input": "5685213d39f1", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "28251190736465166:-2150077595283137800", "input": "96e4632c5326", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "Grounding"}
+{"claim_id": "2698778275600623:4181141131728193279", "input": "8953ea2efa4e", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "2698778275600623:9142679530552771657", "input": "a217519d6f8a", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "28251190736465166:-952870209191739970", "input": "8da62a93c7c3", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "none"}
+{"claim_id": "2698778275600623:5318686864689794593", "input": "aec6096c9d5b", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-24146029265743200:3331752611585600661", "input": "3f181841def2", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "-24146029265743200:-905746636238669479", "input": "5ea4d3bc7b08", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Polarity"}
+{"claim_id": "-24146029265743200:5452268249546308854", "input": "5344856e6201", "decision": "accepted", "p_accept": 0.9284088005554476, "reason": "none"}
+{"claim_id": "-24146029265743200:-5811022821682787879", "input": "547a8e24bb86", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "-24146029265743200:6527287160298404179", "input": "7bc70196f01f", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "29761158430876928:4181141131728193279", "input": "3e296bee1017", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "29761158430876928:6120645237702622583", "input": "4a35c2c6e70b", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "29761158430876928:-1350933256950000530", "input": "347558d31230", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "29761158430876928:7196484853801801659", "input": "2cb27e6d4c5e", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "29761158430876928:2491830569216626079", "input": "1b23f6b232be", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-10842765094012027:564679244608355797", "input": "c607a975c146", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-10842765094012027:-8532561166303863825", "input": "2039712c2ffb", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "12592907053102067:-5368944103336742840", "input": "72f015ab92d9", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "No Relation"}
+{"claim_id": "12227289987842574:-4149394024856900133", "input": "1e9899272d48", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "12227289987842574:8282830323887763558", "input": "90e556f8d5be", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "12227289987842574:-2243481594416038285", "input": "3d4452730789", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "Hypothesis"}
+{"claim_id": "-10842765094012027:6092494534296443210", "input": "14c067129341", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "12592907053102067:-7249747700275665115", "input": "0ae0af1b1a77", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "none"}
+{"claim_id": "12592907053102067:-3905888716899761812", "input": "3202e41406a0", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "12592907053102067:862056431595182331", "input": "ccc2d23c43fb", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "12592907053102067:8142897139074024807", "input": "3fb5012dbcb3", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "16778531721754351:-4179856249762204389", "input": "ef2a1cc9d2ad", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "16778531721754351:-2342783538094593845", "input": "05f6e3dae4a3", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "16778531721754351:-6251459119247086232", "input": "a791146b4779", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "16778531721754351:-8389351620243782906", "input": "b19e7b31ddbd", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-20541962400438176:931663533712471818", "input": "cf15f7f73f3c", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-20541962400438176:4853352340207521302", "input": "5c7309beb502", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "-20541962400438176:7867803090174558549", "input": "afa51fed35ea", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-8453675429736963:5041534424513181404", "input": "1ad64389bfd9", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "none"}
+{"claim_id": "-20541962400438176:100289818848416110", "input": "ac983ec0b5b4", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-8453675429736963:-6548501854863730768", "input": "e401f3c09950", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "-8453675429736963:-3900129820882119884", "input": "4cd96a194411", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Negative Result"}
+{"claim_id": "-8453675429736963:7039825356830881268", "input": "d8a9d7852356", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "none"}
+{"claim_id": "31304311752883285:4126665913883095373", "input": "6e02e48061db", "decision": "rejected", "p_accept": 0.037326887344129464, "reason": "Grounding"}
+{"claim_id": "31304311752883285:-7427134235622010971", "input": "d34e492d4441", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "Grounding"}
+{"claim_id": "31304311752883285:5793943546151570023", "input": "18dbba8b536f", "decision": "rejected", "p_accept": 0.07159119944455247, "reason": "Grounding"}
+{"claim_id": "31304311752883285:-1490371044318173557", "input": "e5aa2b028981", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Grounding"}
+{"claim_id": "-2491648776755194:-6887288121469307177", "input": "7d28ecf8ec09", "decision": "rejected", "p_accept": 0.34864513533394575, "reason": "Activity vs. Amount"}
+{"claim_id": "-2491648776755194:9113168919274655589", "input": "4c4d8242f37b", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Activity vs. Amount"}
+{"claim_id": "-2491648776755194:-8612371098689205513", "input": "670bc4d9f5b7", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "Activity vs. Amount"}
+{"claim_id": "-2491648776755194:-3790429371527111416", "input": "458e02e76734", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "Activity vs. Amount"}
+{"claim_id": "625542000385713:-7593487799573498053", "input": "149f801e7398", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "625542000385713:9024363944247397703", "input": "61809f2510d1", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "625542000385713:-3520623675337490067", "input": "9bdb040a9043", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "625542000385713:-8726016680340183327", "input": "4e660d03a28a", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "Polarity"}
+{"claim_id": "-31009375149529338:-2887551926988359522", "input": "dc67cbda4fb4", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-31009375149529338:646846491630027222", "input": "8d98d110b63d", "decision": "rejected", "p_accept": 0.06008665017400762, "reason": "No Relation"}
+{"claim_id": "-31009375149529338:4251920554848195753", "input": "83c25c1945e8", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "Activity vs. Amount"}
+{"claim_id": "-31009375149529338:-5490584651229931511", "input": "ebd929c28c4d", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "9910673087498193:6538465658851973479", "input": "99b2c1ab494e", "decision": "rejected", "p_accept": 0.0953494648991095, "reason": "No Relation"}
+{"claim_id": "9910673087498193:-2196427094072595340", "input": "9154a1288998", "decision": "rejected", "p_accept": 0.017986209962091555, "reason": "Activity vs. Amount"}
+{"claim_id": "9910673087498193:6043030333062374568", "input": "f985fda39b7c", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "No Relation"}
+{"claim_id": "9910673087498193:-8334087694818441727", "input": "c927c290b3fa", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "No Relation"}
+{"claim_id": "15569657548707324:1533957836939329403", "input": "111103113a9f", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "Grounding"}
+{"claim_id": "15569657548707324:-5830271805582168915", "input": "ac229e21dab1", "decision": "rejected", "p_accept": 0.1645164628965632, "reason": "Grounding"}
+{"claim_id": "15569657548707324:4314718123624031445", "input": "72df507036bf", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Polarity"}
+{"claim_id": "15569657548707324:4880494385211256210", "input": "6e8a8d6a55c2", "decision": "rejected", "p_accept": 0.34864513533394575, "reason": "Grounding"}
+{"claim_id": "28226053383245599:-4840244071053764522", "input": "d2d220f02d1f", "decision": "accepted", "p_accept": 0.5, "reason": "Wrong Relation"}
+{"claim_id": "28226053383245599:-4399688023254511489", "input": "3c1d5a64452a", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "28226053383245599:3343428126080775636", "input": "40a5dee71a3e", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "28226053383245599:-1744272289617081527", "input": "8fc9b6dc05f6", "decision": "accepted", "p_accept": 0.5621765008857981, "reason": "Polarity"}
+{"claim_id": "-13386218812272230:138407024027591999", "input": "38725c3d1996", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "-13386218812272230:7460081597050635852", "input": "dc2a6469eb0d", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "-13386218812272230:-1712954009209773921", "input": "f7d0c583d719", "decision": "accepted", "p_accept": 0.9465966702001757, "reason": "none"}
+{"claim_id": "15690113067959885:-8397016839568508224", "input": "a78fe221eaa0", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "15690113067959885:8792425089976773363", "input": "d6c5ccc3b922", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "15690113067959885:-7164447825765635884", "input": "c313aa8295ef", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "15690113067959885:1343349825111566401", "input": "764ab65311ad", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "25204069360444262:7716463853832529016", "input": "e549f1dd2e31", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "Polarity"}
+{"claim_id": "25204069360444262:6984698415953582594", "input": "fafc88bb5610", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "25204069360444262:-7672148568141706882", "input": "b3d9a7e497ef", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Hypothesis"}
+{"claim_id": "25204069360444262:-5077040261304328612", "input": "156dd347facd", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "13509899397798328:-1515862078599921463", "input": "8fbec50ed059", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "none"}
+{"claim_id": "13509899397798328:-7649237806589079546", "input": "540c03e49db2", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "13509899397798328:-3829838149136368614", "input": "602939d67550", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "No Relation"}
+{"claim_id": "-24295208775945488:-4666490021741867996", "input": "5bf231b9ae9c", "decision": "rejected", "p_accept": 0.11920292202211755, "reason": "Grounding"}
+{"claim_id": "-24295208775945488:-2972290526132663225", "input": "d350a55f5e4a", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "Grounding"}
+{"claim_id": "-24295208775945488:-3861961936959465790", "input": "3e9dbace9ffe", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Grounding"}
+{"claim_id": "-15290516064764729:462300450724202439", "input": "a4a936c72fd6", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "none"}
+{"claim_id": "-15290516064764729:-6993743388241730112", "input": "6a2f5b1bd86b", "decision": "rejected", "p_accept": 0.1561048974454574, "reason": "No Relation"}
+{"claim_id": "1581427772871665:-6079925450708098766", "input": "40aec6cc4e65", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "1581427772871665:3784747990335640492", "input": "fcf5bd36b345", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "1581427772871665:-2301153600953130167", "input": "0c2a518bbaf8", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "29526391300848564:-8932145452668587860", "input": "c7f768e1d86e", "decision": "accepted", "p_accept": 0.9626731126558706, "reason": "none"}
+{"claim_id": "29526391300848564:-8918581527332950489", "input": "11af8e3ad7dd", "decision": "accepted", "p_accept": 0.9465966702001757, "reason": "none"}
+{"claim_id": "29526391300848564:3417335302789334361", "input": "97c6bbc1e53f", "decision": "accepted", "p_accept": 0.9284088005554476, "reason": "none"}
+{"claim_id": "-17587494600986303:-5614773493709712861", "input": "c95c2f5b42d4", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "No Relation"}
+{"claim_id": "-17587494600986303:-2412374108537422346", "input": "7f5acad223fa", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "No Relation"}
+{"claim_id": "-17587494600986303:4173536813267591228", "input": "41509ebb135a", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "-24898022030787011:-7285080895694639398", "input": "46f3b93b696d", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "Activity vs. Amount"}
+{"claim_id": "-24898022030787011:8713420121304005761", "input": "0734e96dfd50", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Activity vs. Amount"}
+{"claim_id": "-24898022030787011:3210255575025359344", "input": "981eefd4fb0f", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Activity vs. Amount"}
+{"claim_id": "-26589898669747453:332954693494324077", "input": "b12b9ef031ae", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Wrong Relation"}
+{"claim_id": "-26589898669747453:6528066025735938294", "input": "b6adae5eb088", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Wrong Relation"}
+{"claim_id": "-26589898669747453:9060260225419760435", "input": "a081c179145b", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "-9666484754718675:-890734283702845862", "input": "9f3d95fd29ce", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "none"}
+{"claim_id": "-9666484754718675:-7549982583728158574", "input": "2e0a0fa416eb", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "none"}
+{"claim_id": "-9666484754718675:-8125755572055363730", "input": "f0d39b28338f", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "none"}
+{"claim_id": "-34349260711647048:-6390365309567775914", "input": "72f09d3ed1d7", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "Grounding"}
+{"claim_id": "-34349260711647048:32198460302174725", "input": "3f86eb4099ec", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "Grounding"}
+{"claim_id": "-34349260711647048:8973988252649760011", "input": "9f98296e6e83", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "-34926281554605921:686219542552474488", "input": "30729db1fc99", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Activity vs. Amount"}
+{"claim_id": "-19325975433068780:-2188337753293994825", "input": "1312f0f9b98e", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-19325975433068780:-6917596867091671056", "input": "b648ff955167", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-19325975433068780:5461240042817928771", "input": "40514c298233", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "27990654325173751:5574856257351703093", "input": "5930a2c6e04c", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "27990654325173751:-8689556759584192071", "input": "6aa06bbd1dc7", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "27990654325173751:5455625611846075989", "input": "d130acd1d68a", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "19834410701768905:9092269408816243850", "input": "2e61b8d21a61", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "19834410701768905:7219371646083532043", "input": "a6edd6dae32c", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Grounding"}
+{"claim_id": "19834410701768905:8909376888451872450", "input": "b1f98663d043", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "Grounding"}
+{"claim_id": "20878749691853630:8644568946446671478", "input": "acbf851a1e2f", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "Negative Result"}
+{"claim_id": "20878749691853630:-150622327848377504", "input": "42dc93d106b2", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "Negative Result"}
+{"claim_id": "20878749691853630:-917107531354993300", "input": "44621117d1ea", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "No Relation"}
+{"claim_id": "19376160622938740:-1561703127271318178", "input": "aac18467c4a1", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "Activity vs. Amount"}
+{"claim_id": "19376160622938740:-9116092089228363195", "input": "290ad3299999", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "Grounding"}
+{"claim_id": "19376160622938740:8398175968914534797", "input": "c8c5f276fd82", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "Hypothesis"}
+{"claim_id": "27444693804388890:-939077887173332521", "input": "0b971e521291", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "27444693804388890:6164744135380161138", "input": "8e6dadaf0e36", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "none"}
+{"claim_id": "27444693804388890:7120360873829339431", "input": "1e18df6be821", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "11379799936376700:4394195877607407908", "input": "2bd72086e1a3", "decision": "rejected", "p_accept": 0.05665242530797383, "reason": "No Relation"}
+{"claim_id": "11379799936376700:276323121416328715", "input": "86dd1be7edc2", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "Polarity"}
+{"claim_id": "11379799936376700:7121472224857037268", "input": "4cbe843ab7e0", "decision": "rejected", "p_accept": 0.04742587317756679, "reason": "Polarity"}
+{"claim_id": "31036364114893477:1632422656397244282", "input": "f40153194492", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-17372695783008075:-2892718550695260988", "input": "29e4c1f8b387", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "No Relation"}
+{"claim_id": "-17372695783008075:-4767039895356076085", "input": "bc3f7a687684", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "No Relation"}
+{"claim_id": "-17372695783008075:1156953454286266471", "input": "4f0e8b972d1a", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-28454278041735627:-3896617024505993166", "input": "f8a933b9687e", "decision": "accepted", "p_accept": 0.9465966702001757, "reason": "none"}
+{"claim_id": "24936651267682135:-385483045581137651", "input": "eba3741774d2", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Negative Result"}
+{"claim_id": "24936651267682135:5768603313610148655", "input": "ae66e2f4b3bb", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "24936651267682135:454878947689022959", "input": "2d0912fd12be", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "260113259510449:-8040309776933041282", "input": "3fb43a4cc2c2", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "260113259510449:-7381371259069828389", "input": "79e2d5505fc2", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "260113259510449:1144446620580053641", "input": "5b2794fbcf04", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Polarity"}
+{"claim_id": "-15438935607264497:4674466141691252355", "input": "9cc6efeee20a", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "-15438935607264497:-43034864876495971", "input": "24738cf4392e", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Hypothesis"}
+{"claim_id": "32174894561284404:3346650597346234863", "input": "6a8756303bc0", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "32174894561284404:2435263644175586950", "input": "e80bff97f5e7", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "32174894561284404:1976444890736068247", "input": "e4572268c823", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "-7450592277026783:-3982646390874481642", "input": "664d6c44ad5b", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "-7450592277026783:-1309545023910626883", "input": "e08813678ad6", "decision": "accepted", "p_accept": 0.8933094060543487, "reason": "none"}
+{"claim_id": "-7450592277026783:-342702817053650083", "input": "d4ae8384ee68", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "Polarity"}
+{"claim_id": "21851241512650838:5768603313610148655", "input": "bfbf710fa6ca", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "21851241512650838:-2117270524477786159", "input": "22276d771cce", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "No Relation"}
+{"claim_id": "21851241512650838:-7302261485442559808", "input": "8d01fdef01b1", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Activity vs. Amount"}
+{"claim_id": "14489713914387216:8781145309649809262", "input": "e14513591901", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "14489713914387216:2448609292346717103", "input": "7905317ecaff", "decision": "accepted", "p_accept": 0.9433475746920261, "reason": "none"}
+{"claim_id": "14489713914387216:-574690467552660520", "input": "ad368e33cfea", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "23602725067535777:-9014596516530695442", "input": "a1d6dc36b20f", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "23602725067535777:-827171758158135981", "input": "11bfe12edd89", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-33867324619382527:-7798873201783025894", "input": "e00dfff06bb7", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Grounding"}
+{"claim_id": "-33867324619382527:6013154040235927026", "input": "d65c3bce6349", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Grounding"}
+{"claim_id": "6156908930085587:4543836714020767197", "input": "8ad81b274797", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "Wrong Relation"}
+{"claim_id": "6156908930085587:553064243754769866", "input": "2c22acbcb253", "decision": "rejected", "p_accept": 0.11920292202211755, "reason": "Wrong Relation"}
+{"claim_id": "16453895646881833:5723990893395481881", "input": "bfc7c311195b", "decision": "rejected", "p_accept": 0.03021458706739398, "reason": "Polarity"}
+{"claim_id": "16453895646881833:4550712824272262333", "input": "ddad9da233c6", "decision": "rejected", "p_accept": 0.01691491326672651, "reason": "No Relation"}
+{"claim_id": "27212617881685131:8589376518409433519", "input": "406e3e4bb441", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "27212617881685131:-6145646387608369524", "input": "040eda1f4fb9", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-35830469298584104:-760262727819905751", "input": "aff35a1ec54a", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-35830469298584104:4055068002644144428", "input": "c559143283f0", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "4880750024605836:6954967526075274288", "input": "2b1405e974da", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "4880750024605836:1199653523825124720", "input": "051268e7828d", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "none"}
+{"claim_id": "19687535059144218:-4282513776898122586", "input": "14434d7c4a33", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "19687535059144218:691045722193591665", "input": "ba0b906be538", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-30307835222649564:-5445699343563352040", "input": "ea8da8ed44b4", "decision": "accepted", "p_accept": 0.5621765008857981, "reason": "none"}
+{"claim_id": "-30307835222649564:-80119313431159841", "input": "7634bb6f966c", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "33913209246049463:-699306688336566346", "input": "f56331e170af", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "-5663046902939038:3132152155517379938", "input": "e20981d0adc4", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "No Relation"}
+{"claim_id": "30408357968056487:3901668275650017373", "input": "8647ec54d9cc", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "Grounding"}
+{"claim_id": "30408357968056487:-1799589033063696769", "input": "56cf5cfdbea8", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Grounding"}
+{"claim_id": "-13386218812272230:-8784556471463895590", "input": "6fc35fd5ed87", "decision": "accepted", "p_accept": 0.9465966702001757, "reason": "none"}
+{"claim_id": "-13386218812272230:-6725518027406461836", "input": "662ed2b3ebbf", "decision": "accepted", "p_accept": 0.9770226300899744, "reason": "none"}
+{"claim_id": "-13386218812272230:5794542634820875034", "input": "de8179cadf57", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "8904371263623681:1308903527438731032", "input": "5f98b885760f", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "8904371263623681:2029437646449672228", "input": "8f2d0199f49e", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "Negative Result"}
+{"claim_id": "35126221900868795:8700332561780058080", "input": "bf07948e8963", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "35126221900868795:3834994824116224278", "input": "f5ad66c797fb", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "35293465750500359:6166516639142330104", "input": "93ae605095df", "decision": "rejected", "p_accept": 0.07159119944455247, "reason": "No Relation"}
+{"claim_id": "35293465750500359:-1542237887825928042", "input": "c66d5f1031d3", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "No Relation"}
+{"claim_id": "-33477169892291052:633368912570998009", "input": "333c99115226", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-15985229412368936:1034427390484326584", "input": "7d411fb62954", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Grounding"}
+{"claim_id": "-15985229412368936:1062969109338092422", "input": "7bec9fba0cec", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Grounding"}
+{"claim_id": "-33679451587364605:1596414100310920506", "input": "2f5f7d43d7e0", "decision": "rejected", "p_accept": 0.1645164628965632, "reason": "Negative Result"}
+{"claim_id": "-33679451587364605:-4529944977287754720", "input": "c1995e08d6ed", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "30684493886108481:-7457492583493684287", "input": "8e7791c0893d", "decision": "rejected", "p_accept": 0.031143830534778462, "reason": "Grounding"}
+{"claim_id": "30684493886108481:-6032115334370673254", "input": "d635964c1238", "decision": "rejected", "p_accept": 0.020332353342658753, "reason": "Grounding"}
+{"claim_id": "-21393730865228493:8589376518409433519", "input": "111d1592af86", "decision": "rejected", "p_accept": 0.053403329799824234, "reason": "No Relation"}
+{"claim_id": "-21393730865228493:-6145646387608369524", "input": "271272bcc923", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "32035106019456336:-5155480134371451117", "input": "597a268abe4b", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "32035106019456336:7019422872545626181", "input": "ee1cde833d2e", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "35121561185451458:897378877755893462", "input": "68e1c4d640ba", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "No Relation"}
+{"claim_id": "35121561185451458:-8945226203866247663", "input": "e58ebcd56dca", "decision": "rejected", "p_accept": 0.039638839100970026, "reason": "No Relation"}
+{"claim_id": "17022528053402285:6164744135380161138", "input": "67e325463799", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "17022528053402285:7120360873829339431", "input": "b626109829a6", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-33336803816463819:-5530744455703610751", "input": "26e7c679d51c", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-33336803816463819:5899568651871755207", "input": "e0152c0f79dc", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-18354943120419884:-1655716671238717250", "input": "6bec377ab1df", "decision": "rejected", "p_accept": 0.025178841700601855, "reason": "Grounding"}
+{"claim_id": "-18354943120419884:2409393611618126030", "input": "b58784de0b09", "decision": "rejected", "p_accept": 0.027585282226789985, "reason": "Grounding"}
+{"claim_id": "30024815441432298:-6719253094031190877", "input": "3afe46eb587a", "decision": "rejected", "p_accept": 0.024423090054107213, "reason": "Grounding"}
+{"claim_id": "30024815441432298:-8830114476647021290", "input": "c0bf503d356e", "decision": "rejected", "p_accept": 0.029312230751356316, "reason": "Grounding"}
+{"claim_id": "26727769665843291:-2433597242760154838", "input": "3a49b8c0dc4b", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "none"}
+{"claim_id": "-15647925940195859:-6887288121469307177", "input": "840b785457cd", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Activity vs. Amount"}
+{"claim_id": "-15647925940195859:9113168919274655589", "input": "871adac9d8a2", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "Activity vs. Amount"}
+{"claim_id": "14601740738406633:4034981340732890328", "input": "b79a79011b6c", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "2374658813807674:8382155896925373353", "input": "e0866bf1d70e", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "2374658813807674:-915225851959126473", "input": "b4c9138f8c6b", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "-32278791825873092:1112730699421713456", "input": "1e3e670a0866", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "none"}
+{"claim_id": "-32278791825873092:-5680728728889961577", "input": "cdd2a638fb7f", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "none"}
+{"claim_id": "-2750913751881884:4518316163618485775", "input": "9d586503bc85", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "-2750913751881884:-4892714493564280390", "input": "f8d17a2578f8", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "none"}
+{"claim_id": "-14738477510988355:6668687980292900234", "input": "c59a6e9db207", "decision": "rejected", "p_accept": 0.012821214266594244, "reason": "No Relation"}
+{"claim_id": "-14738477510988355:-1447167649938560025", "input": "a00fedb6d173", "decision": "rejected", "p_accept": 0.01971912810734659, "reason": "No Relation"}
+{"claim_id": "14396777411762366:4380344839146152423", "input": "230908e9a76b", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "none"}
+{"claim_id": "-10188311822534136:-927077654894504474", "input": "41cf8d5aa83a", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "-10188311822534136:-6877681595909546619", "input": "14ddc8e30547", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-19717748002779473:7094316563810997807", "input": "07497b15d150", "decision": "accepted", "p_accept": 0.9525741268224334, "reason": "none"}
+{"claim_id": "-19717748002779473:-8593056338326894552", "input": "bc8b1f1f37e6", "decision": "accepted", "p_accept": 0.9284088005554476, "reason": "none"}
+{"claim_id": "-25064244363780734:-7212668199398485219", "input": "6401eb4fa6d1", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "Polarity"}
+{"claim_id": "-25064244363780734:-7475682741989316888", "input": "a57088c297cb", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "Polarity"}
+{"claim_id": "-9527234630939199:-842369234264095064", "input": "922fab2f8619", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-9527234630939199:-564731827586239237", "input": "71f10ed0046c", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-22918029990258205:8284671426285903000", "input": "86fb7a30fe65", "decision": "rejected", "p_accept": 0.027585282226789985, "reason": "Polarity"}
+{"claim_id": "-22918029990258205:7199964418186733420", "input": "bdf352943a0e", "decision": "rejected", "p_accept": 0.11920292202211755, "reason": "Grounding"}
+{"claim_id": "-8600598736748692:9128162317185167577", "input": "180347d07ef1", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "No Relation"}
+{"claim_id": "-8600598736748692:-1298034938068748157", "input": "2690d96ed2c3", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "-18739760027193946:1507354451843709343", "input": "27b22db68096", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Grounding"}
+{"claim_id": "-18739760027193946:2490530064205408009", "input": "b56065a13013", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Grounding"}
+{"claim_id": "1114113822261378:7716463853832529016", "input": "6f6f520902d8", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "1114113822261378:1709084823830690211", "input": "dce39a6dfb9f", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-10603868987761188:-1589195323052794049", "input": "5e4a831fff7d", "decision": "rejected", "p_accept": 0.20181322226037882, "reason": "No Relation"}
+{"claim_id": "-10603868987761188:-4405062001598693259", "input": "6b0ea4e3cd0d", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "22203657892516090:-8326999010836767640", "input": "c89d1d160515", "decision": "rejected", "p_accept": 0.0035936025814200896, "reason": "No Relation"}
+{"claim_id": "22203657892516090:-4904041984548208883", "input": "132cf38d3235", "decision": "rejected", "p_accept": 0.007121428745735101, "reason": "Grounding"}
+{"claim_id": "-21269530056150724:1011857582525438407", "input": "79efcd0fa2e6", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-21269530056150724:4370796020851760665", "input": "23668461efea", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "6612364127271077:-642762229504886990", "input": "f15f3bdf23e5", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "6612364127271077:8488552920603730240", "input": "c7ce44e20193", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Polarity"}
+{"claim_id": "-23524067840694558:-1569171670137949780", "input": "027ee93ba80b", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-23524067840694558:4849420630701433506", "input": "c7a992780a44", "decision": "rejected", "p_accept": 0.019124036750888904, "reason": "No Relation"}
+{"claim_id": "10122799418803028:8781145309649809262", "input": "1e5fd5194c64", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "none"}
+{"claim_id": "10122799418803028:2448609292346717103", "input": "fb582d4d99d2", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "-8563010982951864:2435263644175586950", "input": "db326ac1b30d", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-8563010982951864:1976444890736068247", "input": "caff65df095c", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-25625784783524362:-1309545023910626883", "input": "eb48217c04d4", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "-25625784783524362:8099901681375585251", "input": "81a86ea82df6", "decision": "accepted", "p_accept": 0.8519528019683106, "reason": "none"}
+{"claim_id": "20982790578363427:-9206055701268914804", "input": "f678c136810c", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "none"}
+{"claim_id": "20982790578363427:-7303285876515542647", "input": "a6ea2933f543", "decision": "accepted", "p_accept": 0.9399133498259924, "reason": "none"}
+{"claim_id": "-22183559595853993:-842369234264095064", "input": "57f96b11b146", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-22183559595853993:-564731827586239237", "input": "09139dd642b5", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "3786138055277997:6929592889987715957", "input": "a436b74aabed", "decision": "rejected", "p_accept": 0.027585282226789985, "reason": "No Relation"}
+{"claim_id": "3786138055277997:-1012269491333833970", "input": "ce50b03f9835", "decision": "rejected", "p_accept": 0.029312230751356316, "reason": "No Relation"}
+{"claim_id": "33460568817987684:-842369234264095064", "input": "94a8483dbe6d", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "33460568817987684:-564731827586239237", "input": "53d7447112f3", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-17695325343931599:-5060723613602982689", "input": "ee0e9babd320", "decision": "rejected", "p_accept": 0.3923368301671084, "reason": "Polarity"}
+{"claim_id": "-17695325343931599:-3736524062816927880", "input": "969a5d04150f", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "Polarity"}
+{"claim_id": "33715624674395021:2010357233826937718", "input": "6ff24eadc59e", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "33715624674395021:-2117270524477786159", "input": "dd16b4d2db9d", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "none"}
+{"claim_id": "-29367156864602080:-9206055701268914804", "input": "206d1aeb2b65", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "none"}
+{"claim_id": "8904371263623681:4345863018395192334", "input": "79f47680ca15", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-16636956233272720:4492183981248390297", "input": "ade9319e6de7", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "14698103073448791:-2545563292791606986", "input": "6c6eb4ec319c", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "Activity vs. Amount"}
+{"claim_id": "-13386218812272230:-2814636996428064302", "input": "a1e1474ae97a", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "8904371263623681:-6123054796356268776", "input": "f9d20065663a", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "14698103073448791:1088001060582509703", "input": "f98e4cd28ae7", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "none"}
+{"claim_id": "-13386218812272230:3818628334673642143", "input": "9885af46ad32", "decision": "accepted", "p_accept": 0.9553191297273498, "reason": "none"}
+{"claim_id": "2668551315309957:-2621267727433643799", "input": "6c18e354c63d", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "No Relation"}
+{"claim_id": "9680118159226292:450322447886928334", "input": "639dac78db25", "decision": "rejected", "p_accept": 0.20181322226037882, "reason": "Polarity"}
+{"claim_id": "9680118159226292:362996687475697895", "input": "126431baaed9", "decision": "rejected", "p_accept": 0.06008665017400762, "reason": "Polarity"}
+{"claim_id": "2668551315309957:2550419385320807371", "input": "8f94e89e7fdc", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Polarity"}
+{"claim_id": "-17777047773409655:-5878187924493635861", "input": "49a59945e60f", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "-17777047773409655:3263090408698827191", "input": "949ce7b29334", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-7092520283844579:8099901681375585251", "input": "af9f45bce67d", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "8904371263623681:-4728259118297474991", "input": "cf0574786d3a", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "8904371263623681:-7839238429742232509", "input": "59192ce3bfca", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "14059610660854594:2696367574096626877", "input": "83f439739af6", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-7092520283844579:4518316163618485775", "input": "cfc320d0f0f3", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "8904371263623681:8503376694680394877", "input": "bc8fcd00d41f", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-13386218812272230:1173782827256989905", "input": "55dd36955e09", "decision": "accepted", "p_accept": 0.9808759632491112, "reason": "none"}
+{"claim_id": "-5830635298932356:4803264414263674462", "input": "2a5c4e5bbba3", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "No Relation"}
+{"claim_id": "-20525820457222360:-3594790870289477351", "input": "24fc9aaea2a2", "decision": "rejected", "p_accept": 0.019124036750888904, "reason": "No Relation"}
+{"claim_id": "14059610660854594:-5680728728889961577", "input": "8738fe321724", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "-5830635298932356:-8065406938834329813", "input": "75376a742558", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "No Relation"}
+{"claim_id": "-13527090074237693:7329719428892542846", "input": "86f91d2355be", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-20525820457222360:-9066526168836432376", "input": "32cf1010d37e", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "31144453225888782:8456958897631259736", "input": "370234c4643e", "decision": "rejected", "p_accept": 0.020332353342658753, "reason": "No Relation"}
+{"claim_id": "-31569107766854562:-3790626016166631602", "input": "efe67ecb2636", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "No Relation"}
+{"claim_id": "-20369879748017324:1628032432294807616", "input": "80a8fef898c7", "decision": "rejected", "p_accept": 0.011331753531361453, "reason": "Polarity"}
+{"claim_id": "6539002300440182:-1783582606067969101", "input": "47679d7f4832", "decision": "rejected", "p_accept": 0.34864513533394575, "reason": "Grounding"}
+{"claim_id": "-3490162698795086:-1627549669492840615", "input": "83458da96de8", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "Grounding"}
+{"claim_id": "29513480605207297:-8101509338579018848", "input": "0ad7d36a0f5d", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Grounding"}
+{"claim_id": "16578210279359093:5843473216158786802", "input": "2fac35729368", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "16802645591553637:3591932589188077536", "input": "f5f8f8384687", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "Grounding"}
+{"claim_id": "14455861167865528:7323934541539687533", "input": "b5c12deecf72", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Grounding"}
+{"claim_id": "-4677910354904992:2633224897538850171", "input": "25dc2017cd11", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "Grounding"}
+{"claim_id": "-8771917167549844:-7046934781937660543", "input": "e8a6ab305707", "decision": "rejected", "p_accept": 0.02595735719779685, "reason": "Wrong Relation"}
+{"claim_id": "-8860403533848211:7521646409871243925", "input": "78ab343c084f", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "No Relation"}
+{"claim_id": "-28977817128257163:-6387257245527474702", "input": "074e53b0980d", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "none"}
+{"claim_id": "31846637107447538:3081158752909661115", "input": "0c1b200df216", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-12367012959797553:5749880174737098480", "input": "a4bf347a3ce9", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "-31700308409590349:-4317613532184643255", "input": "d2175a1e1486", "decision": "rejected", "p_accept": 0.024423090054107213, "reason": "No Relation"}
+{"claim_id": "8358029902550715:-7046934781937660543", "input": "46746398c7e0", "decision": "rejected", "p_accept": 0.03514484640079327, "reason": "Grounding"}
+{"claim_id": "-3712698193978091:-6404103009680621823", "input": "f9a953b47405", "decision": "rejected", "p_accept": 0.04742587317756679, "reason": "No Relation"}
+{"claim_id": "35774026263039702:6149491664087317624", "input": "04e4c6ff05b2", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-28847123974200532:4690500803041726954", "input": "3c2a6c0a9a76", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "No Relation"}
+{"claim_id": "11613640004196850:224142553346932534", "input": "7b482f418259", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Hypothesis"}
+{"claim_id": "6198784620574429:7203704256824249827", "input": "e119179349c4", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "Wrong Relation"}
+{"claim_id": "-1753791809841445:4631083635218839448", "input": "15df714bd60c", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "none"}
+{"claim_id": "-20532532192650474:5164965374645709649", "input": "0867ed73ea7e", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "No Relation"}
+{"claim_id": "-14064920027984840:-6761682857756480481", "input": "2fa792d86e0d", "decision": "rejected", "p_accept": 0.020332353342658753, "reason": "Grounding"}
+{"claim_id": "-31333731737583096:6548722050890953143", "input": "93ea3c5878da", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "-33562350621057017:2113745704413943916", "input": "f2e39bdf30a9", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "-1440614520677769:-7135361585315827922", "input": "832a69d93fac", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "Activity vs. Amount"}
+{"claim_id": "-29800445002492351:3080155586836352953", "input": "fec8b609335d", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "No Relation"}
+{"claim_id": "13126495229704553:-4970865136203508252", "input": "b170402dac9a", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Grounding"}
+{"claim_id": "19411212772646679:276323121416328715", "input": "56f0237674b3", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-1795030845019051:7258220565422998158", "input": "0c06d536c865", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "34848767139686913:-6898718423210836538", "input": "443f1e872270", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "-19604439724601946:-7653304715920699087", "input": "6a5eb4d5aecd", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "none"}
+{"claim_id": "7886295561555876:8737259148499616038", "input": "0822800afb95", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-25117325538451083:6534334022466418242", "input": "7690d65c7926", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "Grounding"}
+{"claim_id": "18179643423458359:-4972869816017660094", "input": "664f84f50a0a", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "-28074668692000529:4088291822487187384", "input": "65d486c626ee", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "11369184510396559:-65917950276949701", "input": "2cf0053bcec9", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "No Relation"}
+{"claim_id": "20147413010511949:-8975738808266767579", "input": "d1c6a1093529", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "5779588521098983:4308935501990455222", "input": "60d7ec3c5630", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "No Relation"}
+{"claim_id": "-2032640187826865:4308935501990455222", "input": "12918b7443a8", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "No Relation"}
+{"claim_id": "16083294050799911:-3177305986784531753", "input": "ab74e14b1fb4", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Grounding"}
+{"claim_id": "-16922887430341187:8505763113747229835", "input": "0845d6202b7c", "decision": "accepted", "p_accept": 0.9046505351008906, "reason": "none"}
+{"claim_id": "14902741925122223:-640946380459641977", "input": "9ce1d9c8ccec", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Activity vs. Amount"}
+{"claim_id": "-22672252230052286:3132152155517379938", "input": "3f6102cda930", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "No Relation"}
+{"claim_id": "35401968378209365:3581162530128642351", "input": "97c4182ac53b", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "34638356729864770:7787429170841821146", "input": "f0d480b11c48", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "-26229179870028715:-4481761609851921323", "input": "dc935884503e", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "none"}
+{"claim_id": "28237287473595692:-2467557143044734599", "input": "a2a18902f450", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "1960860350365126:-3473640503690856818", "input": "c4ec7f765cf3", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Wrong Relation"}
+{"claim_id": "-4786673294904285:221537374131563149", "input": "2063f9b771fd", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "Hypothesis"}
+{"claim_id": "35981787275488183:-3000953858405210538", "input": "36f3cb90741c", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "2949354637830989:-8229989093636018740", "input": "74ef5678fdd0", "decision": "rejected", "p_accept": 0.02595735719779685, "reason": "No Relation"}
+{"claim_id": "-1152808509161055:4940628729603022149", "input": "9dc483cd48e0", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "No Relation"}
+{"claim_id": "-32142093340552901:-2454751459635433071", "input": "911195972811", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "23912846319782734:-8229989093636018740", "input": "ce91b4c3e5cf", "decision": "rejected", "p_accept": 0.02595735719779685, "reason": "No Relation"}
+{"claim_id": "-13580952987152076:-7110233612338431257", "input": "fffe26c93db5", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "19094638337941867:-5572667402118116911", "input": "e2f0291d4ef3", "decision": "rejected", "p_accept": 0.033085978388704126, "reason": "No Relation"}
+{"claim_id": "14804665842699660:-1805362182819258795", "input": "5a66bbb917ad", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "No Relation"}
+{"claim_id": "-21031845258704336:1192777601068712197", "input": "0d1316fcc975", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Grounding"}
+{"claim_id": "7210510497767579:9194538799299825367", "input": "f2b88785dd9b", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "No Relation"}
+{"claim_id": "7571045551519317:5189651434444452836", "input": "e205522780df", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "No Relation"}
+{"claim_id": "-23850354502308522:-5924277265676582740", "input": "09e224e32802", "decision": "rejected", "p_accept": 0.033085978388704126, "reason": "Polarity"}
+{"claim_id": "-25540671134018657:-4282513776898122586", "input": "0d30f080d4ab", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "4653975557626497:-5924277265676582740", "input": "5cd1e86d05e5", "decision": "accepted", "p_accept": 0.665410558746814, "reason": "none"}
+{"claim_id": "-2669470365009900:-5791962163585906565", "input": "38a08d6cd873", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "No Relation"}
+{"claim_id": "-33686364746938404:-3485889821113831361", "input": "a3e35e35946c", "decision": "rejected", "p_accept": 0.053403329799824234, "reason": "Grounding"}
+{"claim_id": "34655142860676772:7867803090174558549", "input": "d5acb9a0331f", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "15127859082269952:-713516718732915538", "input": "e3ae79844db5", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "29853609294815691:1156953454286266471", "input": "069497b8bfbf", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-33852966087302831:4643518057727821409", "input": "830bca92dc03", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "Polarity"}
+{"claim_id": "-24370038338993194:-8425281957808681688", "input": "08cd3f074355", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-22056351323285871:2650148555242716402", "input": "18702e963a67", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "No Relation"}
+{"claim_id": "-32185457077820624:1793811576391256907", "input": "a9e79e31e2e1", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "19733545922168527:-2110236396624065944", "input": "e1df05925ba3", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-12970630970560408:-123775270447437115", "input": "4ac24ccce29a", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "Hypothesis"}
+{"claim_id": "22715547354666751:6160981072193449597", "input": "5f8eae6f50ee", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "26801343155582823:6160981072193449597", "input": "c12e6cc510b5", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "21762502334113842:-2824883548975504747", "input": "3e6416b74951", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "10920659114306805:-5105166390174723201", "input": "f8500ef4d4df", "decision": "rejected", "p_accept": 0.053403329799824234, "reason": "No Relation"}
+{"claim_id": "-941933358928045:-7409698803885964645", "input": "3ba911221cb7", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Activity vs. Amount"}
+{"claim_id": "-19678016885112418:1079030578628085846", "input": "00b1b6d414a8", "decision": "rejected", "p_accept": 0.05665242530797383, "reason": "Polarity"}
+{"claim_id": "-30487235983117153:-85915400323262050", "input": "feb4190059bb", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "Grounding"}
+{"claim_id": "516148715642843:254679210757884566", "input": "fb31134de2c5", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "Grounding"}
+{"claim_id": "21081630741974125:-5924277265676582740", "input": "bb1ed2b95a1d", "decision": "rejected", "p_accept": 0.04742587317756679, "reason": "No Relation"}
+{"claim_id": "-29172182469718590:-8584457536463798550", "input": "6887847f4cec", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "Grounding"}
+{"claim_id": "-15413668741106979:-7813941998276808135", "input": "899516f12875", "decision": "accepted", "p_accept": 0.5621765008857981, "reason": "No Relation"}
+{"claim_id": "-2444215914494691:1871430432656635212", "input": "500a9688c5a0", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Grounding"}
+{"claim_id": "-2756619748829592:8943225416201919680", "input": "d74889bd39eb", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "20660502676999518:-5515964056764828264", "input": "e3b497b3058b", "decision": "rejected", "p_accept": 0.037326887344129464, "reason": "No Relation"}
+{"claim_id": "26011158384970849:-5080537153903171301", "input": "0d5aeef55d5c", "decision": "accepted", "p_accept": 0.5, "reason": "No Relation"}
+{"claim_id": "-26587348197877384:-4524271755243880531", "input": "b00b7c544d8c", "decision": "rejected", "p_accept": 0.1645164628965632, "reason": "Hypothesis"}
+{"claim_id": "-619330956637110:-415362480594968256", "input": "abbd1b701215", "decision": "rejected", "p_accept": 0.012431650853185818, "reason": "Grounding"}
+{"claim_id": "33925200974850670:5557773867844730588", "input": "36a75fa214aa", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "Grounding"}
+{"claim_id": "28494655542738763:748853876203640126", "input": "98362a52b74d", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "-7241326390644022:5873830890494081282", "input": "f61618911bd7", "decision": "rejected", "p_accept": 0.11920292202211755, "reason": "Polarity"}
+{"claim_id": "2447763504687455:-2280726701279587159", "input": "d63d2eb943f1", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-18746876716453511:4121655878617201070", "input": "f9e70d3f4271", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "No Relation"}
+{"claim_id": "-886944787022981:-922347966425166734", "input": "a5e2f3f494e3", "decision": "rejected", "p_accept": 0.022286185539225494, "reason": "Grounding"}
+{"claim_id": "5195875915714189:5215435333249391617", "input": "e6b3ddbf225b", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "24049965323421446:5189651434444452836", "input": "718f79731e7b", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "No Relation"}
+{"claim_id": "24388239150806206:-8617963662957544536", "input": "95bb342d32ca", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-26463972826294710:931663533712471818", "input": "4ada99cbdd82", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "28289361617492747:-3536847313510294058", "input": "bc390a96e321", "decision": "accepted", "p_accept": 0.6224593312018546, "reason": "none"}
+{"claim_id": "-17148493057751980:10295725047423615", "input": "adaf1965db2b", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "No Relation"}
+{"claim_id": "28174703600295105:-3781682517604355764", "input": "859047920603", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "26604277285375532:-3184790883599034828", "input": "08f67c0d94f7", "decision": "rejected", "p_accept": 0.3923368301671084, "reason": "Grounding"}
+{"claim_id": "19452740592231012:-1734155203104246010", "input": "fced3c46dbde", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "none"}
+{"claim_id": "-33903400151729133:5672718475921864522", "input": "f2c9550f7661", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "7167786244117536:90967463006936780", "input": "a92d5ab7cd7f", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "No Relation"}
+{"claim_id": "13575776838833634:6737124985952878845", "input": "bee54cf1a4e1", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "No Relation"}
+{"claim_id": "12201749274533638:-5940185157779578261", "input": "5a27ada5dd80", "decision": "rejected", "p_accept": 0.024423090054107213, "reason": "Negative Result"}
+{"claim_id": "-12128497045375207:-3622985971791568767", "input": "76b17af4c155", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-31443613721271310:-2783599009834600189", "input": "07eff048849c", "decision": "accepted", "p_accept": 0.5621765008857981, "reason": "none"}
+{"claim_id": "1328579106046670:-1269910256521364549", "input": "ae2389752114", "decision": "accepted", "p_accept": 0.8991213772699436, "reason": "none"}
+{"claim_id": "22157526627805354:8377584804011556043", "input": "665a4eb10360", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "8904371263623681:1524371883278045726", "input": "7bf97a785398", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "8547986189009087:8097968388051189667", "input": "3e0cb8eb6ad7", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "8904371263623681:8465617367258100398", "input": "e180cd2b3e83", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Hypothesis"}
+{"claim_id": "-13386218812272230:9050616971087883080", "input": "fadf24a4d3bd", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "7450208059003562:-5800125807146783511", "input": "7c5f56ce3405", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "none"}
+{"claim_id": "7240452375556701:-7376744706566982609", "input": "5ce2268e096f", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "No Relation"}
+{"claim_id": "22003849140625862:2907024696651995420", "input": "8271a310dd4d", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "Grounding"}
+{"claim_id": "2197832838733636:4372621999712687976", "input": "19f4fbeda278", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Polarity"}
+{"claim_id": "17839665033338222:4372621999712687976", "input": "12e459156683", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Polarity"}
+{"claim_id": "13285034177465995:-6399939597048895108", "input": "4fdbdcbf2cd4", "decision": "rejected", "p_accept": 0.06008665017400762, "reason": "No Relation"}
+{"claim_id": "-18499546109344851:7398143561242521817", "input": "2f3f320433c8", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "No Relation"}
+{"claim_id": "28091530203699931:2482752103761599245", "input": "3a037c5b7ff0", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "1573546244389812:3080155586836352953", "input": "f2cf6676ce49", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "No Relation"}
+{"claim_id": "5906159744588609:7516958283237021863", "input": "7015622766eb", "decision": "rejected", "p_accept": 0.011331753531361453, "reason": "No Relation"}
+{"claim_id": "-32452752445267772:8315650901709484716", "input": "dec90a67938a", "decision": "rejected", "p_accept": 0.053403329799824234, "reason": "No Relation"}
+{"claim_id": "10152316824229538:1199653523825124720", "input": "ec260468ad48", "decision": "rejected", "p_accept": 0.025178841700601855, "reason": "Grounding"}
+{"claim_id": "-23317935003578209:-1210902321334173501", "input": "85b03d10fe07", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-18211657496857478:4300133584693187460", "input": "8c6c28a0307a", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "none"}
+{"claim_id": "33227979874657867:-6956017669757269966", "input": "d1780f679376", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "9612215180203565:8949126753403341507", "input": "8df9c2681aeb", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "20606773939417037:8949126753403341507", "input": "54c7e73eb8c5", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-25968421769762665:-8975738808266767579", "input": "b352aac80b18", "decision": "rejected", "p_accept": 0.021615332762647654, "reason": "Polarity"}
+{"claim_id": "34922860680310638:5192955083416536891", "input": "b87d6c840c33", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Activity vs. Amount"}
+{"claim_id": "22157526627805354:-8652547311435886614", "input": "d5eae3248c7a", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "7153769455034410:-6399939597048895108", "input": "57e5b18e94c8", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "No Relation"}
+{"claim_id": "-23993690271986072:8792425089976773363", "input": "10cc33d7bc13", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "22157526627805354:5582316426246740353", "input": "774c484c8324", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "35953018740581199:-2243488313371133596", "input": "795d1efdffab", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "Activity vs. Amount"}
+{"claim_id": "8547986189009087:-744600841802275460", "input": "4a61c7dd159d", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-19557851553904011:8814831479611339011", "input": "b625d186707a", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "1906245914355218:6207991847043218147", "input": "b960fd884510", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-34008104658459951:4140813861136325059", "input": "4c56f5b9ceeb", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "Wrong Relation"}
+{"claim_id": "-3075740832319039:276323121416328715", "input": "312a808fb3a0", "decision": "accepted", "p_accept": 0.6513548646660542, "reason": "none"}
+{"claim_id": "-2950335968318059:4454244276340219838", "input": "a0366ea7fe6d", "decision": "accepted", "p_accept": 0.5156199157230156, "reason": "none"}
+{"claim_id": "-16394411767180970:-3781682517604355764", "input": "732bb02e151c", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "Grounding"}
+{"claim_id": "9573891392906442:3854484584958211060", "input": "affa5d080607", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "Grounding"}
+{"claim_id": "14886948833789689:-915225851959126473", "input": "e207e442a236", "decision": "rejected", "p_accept": 0.053403329799824234, "reason": "Negative Result"}
+{"claim_id": "-31359219853766094:4191604964794287114", "input": "cdb53b160b04", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "none"}
+{"claim_id": "-33301233887992563:-4840244071053764522", "input": "56310c8db8b9", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Wrong Relation"}
+{"claim_id": "-3863715716596112:5209947287130801997", "input": "c0634dcf1ab7", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "No Relation"}
+{"claim_id": "-16279605016415281:-3597892914914625663", "input": "337c5ea52f62", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Activity vs. Amount"}
+{"claim_id": "-25609500683740459:-847976406265792137", "input": "6d2da3132700", "decision": "rejected", "p_accept": 0.022286185539225494, "reason": "Grounding"}
+{"claim_id": "12459617991249853:8850273286699442864", "input": "fd913d0f49ff", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "none"}
+{"claim_id": "-35642961674539076:4454244276340219838", "input": "576893c28728", "decision": "rejected", "p_accept": 0.3629692055196168, "reason": "none"}
+{"claim_id": "-18884067604772558:1199653523825124720", "input": "1bdd9195819f", "decision": "rejected", "p_accept": 0.010328152519305191, "reason": "Grounding"}
+{"claim_id": "-8451488462042074:7120360873829339431", "input": "57a60aa48223", "decision": "rejected", "p_accept": 0.01098694263059318, "reason": "Grounding"}
+{"claim_id": "-17361398331013020:4066291872910636848", "input": "aea243bf6225", "decision": "rejected", "p_accept": 0.014063627043245474, "reason": "Grounding"}
+{"claim_id": "29919395790156353:-5753451459691288064", "input": "4b3d2af5abb8", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "Grounding"}
+{"claim_id": "-10045134338454270:4021097712041336792", "input": "267769b34e25", "decision": "accepted", "p_accept": 0.9324533088603709, "reason": "none"}
+{"claim_id": "20213862429506233:-4975137607453894042", "input": "3f410f1c5785", "decision": "rejected", "p_accept": 0.22270013882530884, "reason": "Polarity"}
+{"claim_id": "-24372249869183745:6269644896714664103", "input": "e7c836bc0eec", "decision": "rejected", "p_accept": 0.006903838071221877, "reason": "Grounding"}
+{"claim_id": "14393547290983258:7744823225156690265", "input": "91c69f56ccbe", "decision": "rejected", "p_accept": 0.007121428745735101, "reason": "Grounding"}
+{"claim_id": "-11086884413613964:-7287020427771178414", "input": "bbceefdda564", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Activity vs. Amount"}
+{"claim_id": "21004003193753357:-9205453742912315006", "input": "2a06a80ffabf", "decision": "rejected", "p_accept": 0.33458944125318596, "reason": "Activity vs. Amount"}
+{"claim_id": "25932920700232733:6950828356465225197", "input": "b8f42d3a21b5", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "none"}
+{"claim_id": "-19098571249722676:-130806380566444532", "input": "3fa9bccb11af", "decision": "rejected", "p_accept": 0.45326184801538616, "reason": "Hypothesis"}
+{"claim_id": "-25315874073784195:-1561703127271318178", "input": "bd2a027a7767", "decision": "accepted", "p_accept": 0.5, "reason": "Activity vs. Amount"}
+{"claim_id": "20267662314087775:9031568953272120870", "input": "daa7c59bb10a", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "21184739380358795:-2135841283850101041", "input": "dbc330b59f05", "decision": "rejected", "p_accept": 0.012053779516236447, "reason": "Grounding"}
+{"claim_id": "-4919838238647222:-1919847189428859829", "input": "6e0a565810b2", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "Hypothesis"}
+{"claim_id": "-9763847069521575:-8300352145956624584", "input": "46fd94e6a923", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "No Relation"}
+{"claim_id": "-1414167286022057:-4966834562690477654", "input": "86ab9ad17e0f", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "Activity vs. Amount"}
+{"claim_id": "31431987517133162:1889899614809925893", "input": "0fc4ee0296e6", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Activity vs. Amount"}
+{"claim_id": "-32491247339653094:-2491391646056672728", "input": "a40f7ec3f488", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Negative Result"}
+{"claim_id": "-13017310121420900:6712892852248599416", "input": "91ab5033e852", "decision": "rejected", "p_accept": 0.3923368301671084, "reason": "Hypothesis"}
+{"claim_id": "22814413549515265:-7439322869093902803", "input": "988289fd9e1f", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Agent Conditions"}
+{"claim_id": "-29006584076100841:-611003899437512958", "input": "8ce5a6e95543", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-7118078582077009:6500170860285368145", "input": "5c83fd166218", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "31501356504495586:4397774887173578609", "input": "9920bea272e9", "decision": "rejected", "p_accept": 0.20181322226037882, "reason": "No Relation"}
+{"claim_id": "26344805419128357:2051764323664427688", "input": "3dd6f6829f39", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "14679948776730367:-7303285876515542647", "input": "09e08058589f", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "-1588002465712433:-2861486844820194988", "input": "83f91980e979", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Hypothesis"}
+{"claim_id": "19458688144103972:-2117270524477786159", "input": "27a44654afd2", "decision": "rejected", "p_accept": 0.1561048974454574, "reason": "Polarity"}
+{"claim_id": "-1215324683189640:4121918088069180644", "input": "54c55fc0f0f8", "decision": "rejected", "p_accept": 0.0041987952714718675, "reason": "Grounding"}
+{"claim_id": "25616587521094292:-5727732594525429606", "input": "184c4bd1b482", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "none"}
+{"claim_id": "6321508009556991:-7216402692449070667", "input": "1c3071f2647c", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "Polarity"}
+{"claim_id": "10160329318670309:6384072255228305148", "input": "1c37270dfc73", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "Polarity"}
+{"claim_id": "-18529959130022354:7879563986038787983", "input": "ab2e5c42504f", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Hypothesis"}
+{"claim_id": "-33657401267150832:6328775571697076285", "input": "f4b1b601335c", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "Polarity"}
+{"claim_id": "32285455915820501:-862036128170097888", "input": "dceb0e242e5f", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Activity vs. Amount"}
+{"claim_id": "-16975803312963195:-8120287622598901918", "input": "6a1442c35a35", "decision": "rejected", "p_accept": 0.03514484640079327, "reason": "No Relation"}
+{"claim_id": "-16500743922359115:9135091536654294430", "input": "a6ca6acdad61", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "No Relation"}
+{"claim_id": "27454833388528278:-6968407815990448813", "input": "91a7cc4f1f6a", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "12751856948945921:2051764323664427688", "input": "7df894a34c85", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-6446496398133387:3728824983924029803", "input": "105c2b7ce9e9", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "18094570995018354:4594638719641874448", "input": "24b866f7af6a", "decision": "rejected", "p_accept": 0.05665242530797383, "reason": "Polarity"}
+{"claim_id": "-24394634606560734:1592971382480240456", "input": "aba2456c73d8", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Wrong Relation"}
+{"claim_id": "19519201555300781:646846491630027222", "input": "cc14ba9b43e7", "decision": "rejected", "p_accept": 0.011331753531361453, "reason": "Grounding"}
+{"claim_id": "-18955260938023673:-498635025903169712", "input": "02b7f72db8d5", "decision": "rejected", "p_accept": 0.016403032516163058, "reason": "Grounding"}
+{"claim_id": "29600506150411311:4888967401023706285", "input": "6cf43bec6772", "decision": "rejected", "p_accept": 0.42250463481418826, "reason": "Wrong Relation"}
+{"claim_id": "26329599176620981:1708840465949953387", "input": "dd9e11b0ab66", "decision": "rejected", "p_accept": 0.0675466911396291, "reason": "Polarity"}
+{"claim_id": "25795423993681716:2308409406313693929", "input": "d0667e5f17db", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "none"}
+{"claim_id": "-24985118971573143:-862036128170097888", "input": "f2e8575652a3", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "Polarity"}
+{"claim_id": "8547986189009087:3060180938389327546", "input": "84c46649f92f", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "17844047220208702:-3523237669646194956", "input": "54b0029f1773", "decision": "accepted", "p_accept": 0.9399133498259924, "reason": "none"}
+{"claim_id": "-3407138713927619:-1554298649658325816", "input": "b2ed6545c18f", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "No Relation"}
+{"claim_id": "-14465231820020731:-3056755136313859466", "input": "5a539c8e3a40", "decision": "accepted", "p_accept": 0.5, "reason": "Agent Conditions"}
+{"claim_id": "-10293311660101558:6061911072646130371", "input": "e575b0d43ef0", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "No Relation"}
+{"claim_id": "23175478020340210:2696367574096626877", "input": "da91dfc4a2dc", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "none"}
+{"claim_id": "-16451836658496016:6047536077469702689", "input": "9a34ef880690", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "none"}
+{"claim_id": "-3520289749821684:-1326927538277126549", "input": "8575cb1cf623", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "Polarity"}
+{"claim_id": "19990390036920681:-6219255183510710121", "input": "7a7a6b8f2022", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "-23993690271986072:1343349825111566401", "input": "c861663a90f2", "decision": "accepted", "p_accept": 0.8872045937171068, "reason": "none"}
+{"claim_id": "-13663209127037821:4917724345389560733", "input": "964554a340c6", "decision": "accepted", "p_accept": 0.8267117940706734, "reason": "Polarity"}
+{"claim_id": "20477430394411621:4397774887173578609", "input": "35467ba3a005", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "No Relation"}
+{"claim_id": "22157526627805354:2886934431671330155", "input": "c35f952d3ec8", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "none"}
+{"claim_id": "9956163782098417:4056245488234167654", "input": "da065c1514b9", "decision": "accepted", "p_accept": 0.9241418199787566, "reason": "none"}
+{"claim_id": "734368239993974:2116366158421838963", "input": "3ddee9cb7bdf", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Wrong Relation"}
+{"claim_id": "7330743980217563:4695474296755797500", "input": "66f8773c3ed0", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "Grounding"}
+{"claim_id": "14645224129990742:-1752983597827677672", "input": "4b33076f1f06", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "Wrong Relation"}
+{"claim_id": "-33242651033039153:2010357233826937718", "input": "39436a93c298", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "none"}
+{"claim_id": "32926652414873923:7284092955714910645", "input": "38538c7c6765", "decision": "rejected", "p_accept": 0.020332353342658753, "reason": "No Relation"}
+{"claim_id": "-3668359435991699:-8393598112923096208", "input": "d1e3f9ca6dd6", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Wrong Relation"}
+{"claim_id": "-11188210913177959:6625346449396719503", "input": "12649cfa7d42", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "Polarity"}
+{"claim_id": "3022610803050824:-1628097535836312227", "input": "46aaf230a6c1", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "15871522551171860:-6548501854863730768", "input": "f4f1e12704f5", "decision": "rejected", "p_accept": 0.012053779516236447, "reason": "No Relation"}
+{"claim_id": "33865092338793158:-5924277265676582740", "input": "8fbf8864c9d6", "decision": "rejected", "p_accept": 0.07159119944455247, "reason": "No Relation"}
+{"claim_id": "-19694644456564469:4109670981005500411", "input": "af4772b5c294", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Agent Conditions"}
+{"claim_id": "-15952456134663242:9188772486302715952", "input": "668a4b51bcb9", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "Activity vs. Amount"}
+{"claim_id": "26451398918717403:-1837388648674511628", "input": "8768baafa73b", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "No Relation"}
+{"claim_id": "-17963786698429227:842235024228290451", "input": "2cdc4e1b564b", "decision": "rejected", "p_accept": 0.20181322226037882, "reason": "Wrong Relation"}
+{"claim_id": "23194033170608978:-5811022821682787879", "input": "de21061ebc98", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "-29010584748115672:224497175246039456", "input": "8e9da366d67b", "decision": "accepted", "p_accept": 0.9099070060380482, "reason": "none"}
+{"claim_id": "24072518359947151:-8532931146810549297", "input": "bf2e179297ab", "decision": "rejected", "p_accept": 0.06008665017400762, "reason": "No Relation"}
+{"claim_id": "-3667073980906568:1976444890736068247", "input": "24a7c466366f", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Polarity"}
+{"claim_id": "18900004349733900:-564731827586239237", "input": "7d1d4ee3dbdb", "decision": "rejected", "p_accept": 0.016403032516163058, "reason": "Grounding"}
+{"claim_id": "16874295936567787:-6703771765808864134", "input": "1846cb6f6ae9", "decision": "accepted", "p_accept": 0.6513548646660542, "reason": "Agent Conditions"}
+{"claim_id": "-6042710728183801:1065651604631648962", "input": "d4a6d1ed77e6", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "Polarity"}
+{"claim_id": "-34817774721432044:-2614788903903928261", "input": "91d613373a48", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "none"}
+{"claim_id": "-20494741968103934:-3952852392593815366", "input": "c7b1f8c5e43a", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "22157526627805354:-7234319994348274702", "input": "8d94844a87fe", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Hypothesis"}
+{"claim_id": "-23993690271986072:-8397016839568508224", "input": "f75c20230454", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-12748462680788323:614886590942018697", "input": "11706d511a34", "decision": "rejected", "p_accept": 0.029312230751356316, "reason": "Negative Result"}
+{"claim_id": "-33900281188884195:-2591790300026695697", "input": "02bbc188edd1", "decision": "rejected", "p_accept": 0.008061991528271641, "reason": "Grounding"}
+{"claim_id": "-29367156864602080:-7303285876515542647", "input": "dc30c6d42edc", "decision": "accepted", "p_accept": 0.9433475746920261, "reason": "none"}
+{"claim_id": "8547986189009087:4603838537754598647", "input": "dcb468814487", "decision": "accepted", "p_accept": 0.7431680086124811, "reason": "none"}
+{"claim_id": "35953018740581199:3000531668085847842", "input": "60ac2a945d24", "decision": "rejected", "p_accept": 0.1561048974454574, "reason": "No Relation"}
+{"claim_id": "29390931292281960:-6703771765808864134", "input": "ad6621a8a231", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "Agent Conditions"}
+{"claim_id": "-5201141878397003:6013154040235927026", "input": "2a18ae69d171", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "-3974652388703358:2113926147188608419", "input": "a1fcf41f2057", "decision": "rejected", "p_accept": 0.0953494648991095, "reason": "No Relation"}
+{"claim_id": "-25640269183635669:1228961116464951499", "input": "1b0c7727a0ad", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "-5868177478957405:-5416480040998656588", "input": "62a9de232288", "decision": "rejected", "p_accept": 0.05665242530797383, "reason": "Grounding"}
+{"claim_id": "-26535128470454676:6955709394300536061", "input": "9d7a382ccc76", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Polarity"}
+{"claim_id": "-23961760267792340:-883778106662699503", "input": "9af502dc070b", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "Polarity"}
+{"claim_id": "8539764694263524:-3074564985726115330", "input": "0b3c705bcbed", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "Hypothesis"}
+{"claim_id": "-6372795580887331:-1554298649658325816", "input": "16f2a6686e18", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "32868137918527044:-2917185968907523488", "input": "9d2771e54c64", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "Polarity"}
+{"claim_id": "32629520696759356:-1326927538277126549", "input": "07e6854c091f", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "Polarity"}
+{"claim_id": "23252162913582870:-2427570704613626730", "input": "9789bf0ce724", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-23437323138675671:-574690467552660520", "input": "a629fd417947", "decision": "rejected", "p_accept": 0.024423090054107213, "reason": "Negative Result"}
+{"claim_id": "11980797549135014:5331061208827066901", "input": "3e4b872a0b8f", "decision": "accepted", "p_accept": 0.96036116089903, "reason": "none"}
+{"claim_id": "35066415482174943:-8393598112923096208", "input": "b27329f6a638", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "-14991535477372893:-6703771765808864134", "input": "e68e0b710a6e", "decision": "accepted", "p_accept": 0.5467381519846138, "reason": "Agent Conditions"}
+{"claim_id": "19158597688572360:-7643703802712353813", "input": "f484beb686a8", "decision": "accepted", "p_accept": 0.9399133498259924, "reason": "none"}
+{"claim_id": "-33236967435025793:2279283002232269136", "input": "6c746e338ca7", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Polarity"}
+{"claim_id": "-35672352015439971:-2994674021954996158", "input": "752438d76c4e", "decision": "rejected", "p_accept": 0.015424552081841137, "reason": "Grounding"}
+{"claim_id": "-4717605635599289:-2917185968907523488", "input": "7b00de748e47", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "Polarity"}
+{"claim_id": "4068918838866440:112764869363117620", "input": "445871b26064", "decision": "rejected", "p_accept": 0.04742587317756679, "reason": "Polarity"}
+{"claim_id": "-1312931827713910:206662528701987498", "input": "ca425dd7de35", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "No Relation"}
+{"claim_id": "-6694785106730921:2873685588758980302", "input": "d41c6b6a2389", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "-13357622670282013:-1589195323052794049", "input": "1d7ceb1922a1", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "No Relation"}
+{"claim_id": "-580771655057781:-689880989799516472", "input": "f4a5eb2e1a85", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "Grounding"}
+{"claim_id": "31649003394087814:-855671205872767232", "input": "93ae29a4c135", "decision": "rejected", "p_accept": 0.4378234991142019, "reason": "Agent Conditions"}
+{"claim_id": "2504738070841522:-1099445641204797046", "input": "d91856cd11a1", "decision": "rejected", "p_accept": 0.03021458706739398, "reason": "Grounding"}
+{"claim_id": "-17416314968819347:4345863018395192334", "input": "826aa2508f10", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "Hypothesis"}
+{"claim_id": "-15390449888198729:-7825538747747057011", "input": "4a41476bb62f", "decision": "accepted", "p_accept": 0.5, "reason": "Hypothesis"}
+{"claim_id": "-23741702208391194:4849420630701433506", "input": "94c92de6f78c", "decision": "rejected", "p_accept": 0.01691491326672651, "reason": "No Relation"}
+{"claim_id": "-7883905491103704:-5680728728889961577", "input": "8db251c78033", "decision": "accepted", "p_accept": 0.679178699175393, "reason": "none"}
+{"claim_id": "-12711573731608798:4600617366843697680", "input": "94e5c85a109a", "decision": "rejected", "p_accept": 0.01971912810734659, "reason": "Grounding"}
+{"claim_id": "6269837198787045:-8125755572055363730", "input": "991aae56e752", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "Polarity"}
+{"claim_id": "3632924671707566:-6962721279343165469", "input": "9e47d82a1072", "decision": "rejected", "p_accept": 0.1561048974454574, "reason": "Polarity"}
+{"claim_id": "13118122453355373:-8267872895106253862", "input": "1a99200b1a5d", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Activity vs. Amount"}
+{"claim_id": "-3431564936422581:8281663284373821196", "input": "b307e6cf79d9", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "No Relation"}
+{"claim_id": "29556837605320990:4407047257331832832", "input": "be8ad4a96d56", "decision": "accepted", "p_accept": 0.5774953651858118, "reason": "none"}
+{"claim_id": "5988036311245832:4518316163618485775", "input": "16a54c1dd9a8", "decision": "accepted", "p_accept": 0.7662936430859597, "reason": "none"}
+{"claim_id": "-4151234312790272:-7748266875980687888", "input": "0d201449bc90", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Activity vs. Amount"}
+{"claim_id": "15186420252503748:-232606094882583051", "input": "b8c16a0f0367", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Polarity"}
+{"claim_id": "12919269783047270:-5791261143441023773", "input": "6a8e6691cc4e", "decision": "accepted", "p_accept": 0.9496693674025232, "reason": "none"}
+{"claim_id": "3231901720061514:-2355392085349026974", "input": "db651153697a", "decision": "rejected", "p_accept": 0.11279540628289324, "reason": "No Relation"}
+{"claim_id": "24847634456979596:1151444423538321872", "input": "7a99f6382680", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "Wrong Relation"}
+{"claim_id": "-27744709312771031:-1597616383459125723", "input": "0f27d4c1de12", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Activity vs. Amount"}
+{"claim_id": "-26211723866516882:-2115070447306590421", "input": "072c0fcb8e14", "decision": "accepted", "p_accept": 0.6513548646660542, "reason": "none"}
+{"claim_id": "20041024398993082:842235024228290451", "input": "12d4bb14ce6e", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "Wrong Relation"}
+{"claim_id": "-22594984396776652:1228961116464951499", "input": "370a6dcf11bc", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "-29107434139930027:6156350074890611331", "input": "a85db1642ea8", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "Hypothesis"}
+{"claim_id": "8556452073580909:2017830925547367750", "input": "9576385c6c3d", "decision": "rejected", "p_accept": 0.18242552380635632, "reason": "No Relation"}
+{"claim_id": "-4140200199849010:7094316563810997807", "input": "eb1a989dd6bf", "decision": "rejected", "p_accept": 0.02595735719779685, "reason": "Negative Result"}
+{"claim_id": "34475716590102769:-5374580816937185119", "input": "49356f2e02da", "decision": "rejected", "p_accept": 0.48438008427698437, "reason": "Polarity"}
+{"claim_id": "-10148079852040344:2435263644175586950", "input": "57ff36f58b65", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none"}
+{"claim_id": "29169277551673126:7732324808963020464", "input": "e13a92b2fe7c", "decision": "rejected", "p_accept": 0.11920292202211755, "reason": "Grounding"}
+{"claim_id": "-4548195467592889:8398175968914534797", "input": "2410749ac046", "decision": "rejected", "p_accept": 0.1561048974454574, "reason": "Hypothesis"}
+{"claim_id": "35263818793080076:-1628097535836312227", "input": "4400a9020024", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "none"}
+{"claim_id": "-3277526509471965:-2843358209968114149", "input": "f47cae27713e", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "Polarity"}
+{"claim_id": "26835287712908016:-611003899437512958", "input": "5be29cc5d44f", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Grounding"}
+{"claim_id": "-26020495809047690:5422015154295876965", "input": "9f56932e3100", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Polarity"}
+{"claim_id": "-13793680561599382:8205236030418539070", "input": "08fba301626f", "decision": "rejected", "p_accept": 0.46879062662624377, "reason": "Other"}
+{"claim_id": "-16972117284474997:2456827611225049209", "input": "5a800f22a2dd", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Grounding"}
+{"claim_id": "-32884202472127387:8281663284373821196", "input": "63c94e51159e", "decision": "rejected", "p_accept": 0.28140560742914383, "reason": "Wrong Relation"}
+{"claim_id": "7214344642303331:3739309546771859141", "input": "3fff91a24279", "decision": "accepted", "p_accept": 0.5312093733737563, "reason": "Polarity"}
+{"claim_id": "-25480884363498768:-6174159972130380710", "input": "bea40fb465c6", "decision": "rejected", "p_accept": 0.19193278644723683, "reason": "Polarity"}
+{"claim_id": "-2281803716027783:4659401290939999798", "input": "4a07382eae37", "decision": "rejected", "p_accept": 0.06371499425196533, "reason": "No Relation"}
+{"claim_id": "-11002281213866904:4148046787806588012", "input": "b76728042036", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Agent Conditions"}
+{"claim_id": "-26911156899269017:6638496521302838988", "input": "321a695cbfff", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}
+{"claim_id": "32442674985703216:-1837388648674511628", "input": "aa017e579887", "decision": "rejected", "p_accept": 0.10669059394565118, "reason": "No Relation"}
+{"claim_id": "-15661957989631142:-6836701150987719887", "input": "b8d397d84eb3", "decision": "accepted", "p_accept": 0.7185943925708561, "reason": "none"}
+{"claim_id": "-9836563980208816:-4466684577980405335", "input": "698e5359a11a", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "No Relation"}
+{"claim_id": "-23236708476096634:764579544239911745", "input": "425a153cbd2f", "decision": "rejected", "p_accept": 0.1480471980316895, "reason": "Wrong Relation"}
+{"claim_id": "24884932489605523:2696367574096626877", "input": "ebc3dad97132", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "-20453605576826150:-7244898079781637640", "input": "bd7c25bd102e", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "Activity vs. Amount"}
+{"claim_id": "3193067988943225:-3056755136313859466", "input": "7840ed7983ca", "decision": "accepted", "p_accept": 0.5, "reason": "Agent Conditions"}
+{"claim_id": "2355447588264417:4888967401023706285", "input": "32a7549c9d7c", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "Wrong Relation"}
+{"claim_id": "12078205647954777:-2591790300026695697", "input": "fefb03ee0938", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "19601431803599497:5672516339077426415", "input": "2616e14890d0", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "Activity vs. Amount"}
+{"claim_id": "-16181996937263467:5872929370324849946", "input": "22efbfe90e9d", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "Polarity"}
+{"claim_id": "-16067181141100470:4917724345389560733", "input": "a87d4de8cfd5", "decision": "accepted", "p_accept": 0.6076631698328917, "reason": "none"}
+{"claim_id": "-28919417073806462:-3900129820882119884", "input": "d4734c836b28", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "No Relation"}
+{"claim_id": "-21242231031924049:-3148174129889487747", "input": "d8a800135274", "decision": "accepted", "p_accept": 0.7981867777396212, "reason": "none"}
+{"claim_id": "17326816378724022:-3620572374308381393", "input": "e442d67c3ed7", "decision": "accepted", "p_accept": 0.5, "reason": "Agent Conditions"}
+{"claim_id": "-29874297343876393:-2878220627250684574", "input": "2d3b01f19981", "decision": "rejected", "p_accept": 0.10087862273005653, "reason": "No Relation"}
+{"claim_id": "-33495535451039435:8398175968914534797", "input": "a69bcf19437c", "decision": "rejected", "p_accept": 0.2689414213699951, "reason": "Hypothesis"}
+{"claim_id": "29733397023483913:6043030333062374568", "input": "45faf6960f18", "decision": "rejected", "p_accept": 0.08035746882220708, "reason": "Polarity"}
+{"claim_id": "-20499254277125330:4917724345389560733", "input": "edb1504cb57a", "decision": "accepted", "p_accept": 0.8080672135527632, "reason": "Polarity"}
+{"claim_id": "-4810955569785273:-8125755572055363730", "input": "ba16b29a3cee", "decision": "rejected", "p_accept": 0.09009299396195182, "reason": "Polarity"}
+{"claim_id": "-1619418503324817:-8247569119807816214", "input": "2ff1718fe888", "decision": "rejected", "p_accept": 0.17328820592932656, "reason": "none"}
+{"claim_id": "9779029505447571:4659401290939999798", "input": "2f9f33d65edf", "decision": "rejected", "p_accept": 0.07585818002124356, "reason": "No Relation"}
+{"claim_id": "-13399895120442127:4897807806961071662", "input": "4742680c4c83", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "20431424731545713:-2315565818540589011", "input": "ac60a885ba88", "decision": "accepted", "p_accept": 0.5, "reason": "none"}
+{"claim_id": "-20032475510746614:9159120874302699319", "input": "9afb64f53927", "decision": "accepted", "p_accept": 0.7879311956428947, "reason": "none"}
+{"claim_id": "26627178681580653:2490530064205408009", "input": "536806057092", "decision": "rejected", "p_accept": 0.02843603304485266, "reason": "Grounding"}
+{"claim_id": "15082044396879399:-5791261143441023773", "input": "71524b200ba0", "decision": "rejected", "p_accept": 0.019124036750888904, "reason": "Polarity"}
+{"claim_id": "-5223183604999786:1228961116464951499", "input": "5d0aa605a8c2", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "-29955232808733430:4917724345389560733", "input": "9f804646cdef", "decision": "accepted", "p_accept": 0.5926665999540697, "reason": "none"}
+{"claim_id": "-8262661482874142:-8614000276690999481", "input": "39a161b5fc1c", "decision": "rejected", "p_accept": 0.05033063259747688, "reason": "No Relation"}
+{"claim_id": "397092842794719:4888967401023706285", "input": "b9c3f1534209", "decision": "rejected", "p_accept": 0.32082130082460697, "reason": "Wrong Relation"}
+{"claim_id": "-16207500358083857:-2313252879882486097", "input": "4f53c0d62956", "decision": "rejected", "p_accept": 0.04208772791561884, "reason": "No Relation"}
+{"claim_id": "-4541244825863663:-1839087953747190813", "input": "14f95933b707", "decision": "rejected", "p_accept": 0.23370635691404026, "reason": "Negative Result"}
+{"claim_id": "20761069164810181:-6716930332198521313", "input": "79357e682a7b", "decision": "rejected", "p_accept": 0.29421497216298875, "reason": "Polarity"}
+{"claim_id": "30439338294530390:-2721219992491857935", "input": "82feb7cdaf2b", "decision": "rejected", "p_accept": 0.13296424019782924, "reason": "No Relation"}
+{"claim_id": "-5957706078761956:-8125755572055363730", "input": "c64bc7bc76c2", "decision": "rejected", "p_accept": 0.21206880435710532, "reason": "none"}
+{"claim_id": "-27438859996733677:-4904041984548208883", "input": "730a30d8e3bc", "decision": "rejected", "p_accept": 0.30735801686526387, "reason": "Wrong Relation"}
+{"claim_id": "-25065971090055305:-1554298649658325816", "input": "082b11664e54", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "No Relation"}
+{"claim_id": "9956163782098417:7349301995871149113", "input": "b980eb1387e0", "decision": "accepted", "p_accept": 0.9196425311777929, "reason": "none"}
+{"claim_id": "17844047220208702:-638787260982665993", "input": "3363f3698d1d", "decision": "accepted", "p_accept": 0.8438951025545426, "reason": "none"}
+{"claim_id": "-23993690271986072:-7164447825765635884", "input": "d8692ac1d008", "decision": "accepted", "p_accept": 0.8807970779778823, "reason": "none"}
+{"claim_id": "16083296688337695:6919661865175220092", "input": "b241d85fd557", "decision": "accepted", "p_accept": 0.8175744761936437, "reason": "none"}
+{"claim_id": "3480349532671382:8737259148499616038", "input": "868efc984eb0", "decision": "accepted", "p_accept": 0.8740772351648677, "reason": "none"}
+{"claim_id": "-16636956233272720:-2435403539393296103", "input": "a371d9d28330", "decision": "rejected", "p_accept": 0.08509904500702024, "reason": "Hypothesis"}
+{"claim_id": "6797015498427932:4316414554754475690", "input": "61eb23be7816", "decision": "accepted", "p_accept": 0.8596637505099167, "reason": "none"}
+{"claim_id": "-11623628361191348:-9179714967062344683", "input": "162fb8a3cfcb", "decision": "rejected", "p_accept": 0.3923368301671084, "reason": "Agent Conditions"}
+{"claim_id": "16196101123969071:-4289977308594148302", "input": "464f61ad9541", "decision": "accepted", "p_accept": 0.7772998611746911, "reason": "none"}
+{"claim_id": "1201896634302732:-8651842634057979415", "input": "7bb597569b19", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "-3964008046104313:4798355343932578958", "input": "c80c64ec0eca", "decision": "accepted", "p_accept": 0.6370307944803831, "reason": "none"}
+{"claim_id": "35227966856561377:-707926328776477209", "input": "f2b1157cd5f3", "decision": "rejected", "p_accept": 0.24508501313237172, "reason": "Polarity"}
+{"claim_id": "-16865645112106993:-1343580883795505447", "input": "d90cf14f2c22", "decision": "rejected", "p_accept": 0.12592276483513232, "reason": "none"}
+{"claim_id": "11303499185920178:6020335499463976924", "input": "d2dbce64340f", "decision": "rejected", "p_accept": 0.4073334000459302, "reason": "Activity vs. Amount"}
+{"claim_id": "15332573979842884:-8857458268589914604", "input": "468fe28c6014", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "Negative Result"}
+{"claim_id": "-2467753840913350:842235024228290451", "input": "546d0929a420", "decision": "rejected", "p_accept": 0.25683199138751883, "reason": "Wrong Relation"}
+{"claim_id": "-17790728563680695:-7303285876515542647", "input": "6466a5025e4e", "decision": "accepted", "p_accept": 0.8670357598021706, "reason": "none"}
+{"claim_id": "-21109176845250091:-775947588305668983", "input": "d584b85533fe", "decision": "rejected", "p_accept": 0.0446808702726502, "reason": "No Relation"}
+{"claim_id": "12341971597120711:-642762229504886990", "input": "f724de104b17", "decision": "accepted", "p_accept": 0.9149009549929797, "reason": "none"}
+{"claim_id": "-30160950776389517:-8511161406006931397", "input": "1851b5e62103", "decision": "rejected", "p_accept": 0.37754066879814546, "reason": "Activity vs. Amount"}
+{"claim_id": "-7478597895027434:-2313252879882486097", "input": "4fedbbcc5619", "decision": "rejected", "p_accept": 0.04742587317756679, "reason": "No Relation"}
+{"claim_id": "24046601330190793:2121997554622126187", "input": "42dfc0e8e0e2", "decision": "accepted", "p_accept": 0.5621765008857981, "reason": "Polarity"}
+{"claim_id": "-25189113247623271:-642762229504886990", "input": "69824b203ea8", "decision": "accepted", "p_accept": 0.9284088005554476, "reason": "none"}
+{"claim_id": "-30626123695453336:-642762229504886990", "input": "178926b8e9ed", "decision": "accepted", "p_accept": 0.7310585786300049, "reason": "none"}
+{"claim_id": "-34037696702792557:5582316426246740353", "input": "fbd96582a5ed", "decision": "accepted", "p_accept": 0.7549149868676283, "reason": "none"}
+{"claim_id": "-7329419021799490:-5811022821682787879", "input": "91a6382a1089", "decision": "accepted", "p_accept": 0.6926419831347361, "reason": "none"}
+{"claim_id": "9750564529104120:-1306510913608271259", "input": "621353421f60", "decision": "accepted", "p_accept": 0.7057850278370112, "reason": "none"}

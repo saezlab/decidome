@@ -1,0 +1,160 @@
+# Where each line of the guideline prompt comes from: one entry per line of the question, in order.
+#   line    the line's number in the question (prompts/signor/guideline_prompt.yaml)
+#   rule    the rule's id, used in the prompt notes and the self-improvement records
+#   role    question (line 1, the question itself), wording (SIGNOR line 4: how the benchmark's statements are worded) or
+#           rule (a curation rule): SIGNOR has 21 rules in 23 lines, connectomeDB2025 14 in 15
+#   source  the source, with the quoted passages it restates
+#   kind    verbatim: the line restates the source in plain wording; reading: our consequence of the source for judging;
+#           fit: the line describes the benchmark's statements, not a source rule. For connectomeDB2025 also whether the
+#           rule is stated in the papers' text or inferred from a rejection category, a curator comment or an example.
+# As printed in the Supplementary Note on the benchmarks' prompts, where tools/prompt_notes.py typesets the
+# annotations from this file. The answers' wording is a reading of the rule cited under `answers`. No line is read by
+# code that builds a request.
+prompt: prompts/signor/guideline_prompt.yaml
+sources: SIGNOR's curation manual (July 2021), cited by the manual's own headings (losurdo2023signor for SIGNOR); 'our definition
+  of the task' is the benchmark's construction (Methods), not a SIGNOR rule.
+lines:
+- line: 1
+  rule: S1
+  role: question
+  source: our definition of the task (“official human gene symbols”); the plain question’s wording; papers are “validated
+    for reporting relevant content and annotated by trained curators”.
+  kind: fit.
+- line: 2
+  rule: S2
+  role: rule
+  source: 'Directionality: “each interaction has a direction, with a regulatory entity (Entity A) that acts on a regulated
+    entity (Entity B)”.'
+  kind: verbatim + reading (second clause).
+- line: 3
+  rule: S3
+  role: rule
+  source: 'Mandatory fields: “Effect (e.g. up/down- regulates); Mechanism (e.g. binding, phosphorylation ...)”; Mechanism:
+    “details about the molecular mechanism of the underlying relationships”; Effect: “the effect ... that the regulatory entity
+    has on a regulated entity”.'
+  kind: verbatim (definitions) + reading (“must support both”).
+- line: 4
+  rule: S3b
+  role: wording
+  source: 'our definition of the task: functional association is written as “acts on”, and functional association + by expression
+    / by repression as “{a} increases/represses the expression of {b}”; the manual has no “functional association” mechanism.'
+  kind: fit.
+- line: 5
+  rule: S4
+  role: rule
+  source: 'About proteins: “Interactions identified in animal models are ALWAYS remapped to the HUMAN orthologue PROTEINS.”'
+  kind: verbatim + reading (“Results from animal models count”).
+- line: 6
+  rule: S5
+  role: rule
+  source: 'About proteins: “The targets of transcriptional regulation events are mapped to the gene product of the regulated
+    gene.”'
+  kind: verbatim + reading (second clause).
+- line: 7
+  rule: S6
+  role: rule
+  source: 'About proteins: “without specifying which family member, the interaction must be assigned to the family”; “specified
+    which family member is involved, the interaction must be assigned to the protein”; “the interaction is also assigned to
+    the family”.'
+  kind: verbatim.
+- line: 8
+  rule: S7
+  role: rule
+  source: 'About proteins: “is not specified which complex subunit is involved, the interaction must be assigned to the Complex”;
+    “it is specified which complex subunit is involved, the interaction must be assigned to the Protein”.'
+  kind: verbatim.
+- line: 9
+  rule: S8
+  role: rule
+  source: 'About proteins, Modulator and Target COMPLEX: “it is specified which complex subunit is involved, the interaction
+    must be assigned to the Protein. However, if ... the protein is part of the complex ... the complex id shall be reported
+    in the column MODULATOR_COMPLEX”.'
+  kind: verbatim (consequence only).
+- line: 10
+  rule: S9a
+  role: rule
+  source: 'our definition of the task (“All statements are SIGNOR relations that are not marked indirect”); Direct: “curators
+    annotate whether the manuscript reports evidence that the annotated relationship is direct”.'
+  kind: fit (first clause) + verbatim (second clause).
+- line: 11
+  rule: S9
+  role: rule
+  source: 'Direct: “the regulator acts immediately upstream of the target and no intermediate regulation is inferable from
+    the sentence or the evidence ... ‘INDIRECT’ ... implying intermediate steps of regulation”.'
+  kind: verbatim.
+- line: 12
+  rule: S10
+  role: rule
+  source: 'Direct: “‘direct’ those transcription relationships in which it is clear that the regulator (transcription factor)
+    binds the promoter of the target gene ... ‘indirect’ when no such evidence is provided”; Mechanism table: “transcriptional
+    regulation ... if DNA binding DIRECT=’YES’, else DIRECT=’NO’”.'
+  kind: 'verbatim (“promoter” from the prose, “DNA” from the table) + fit (scope: the three verbs).'
+- line: 13
+  rule: S11
+  role: rule
+  source: 'Mechanism table: “post transcriptional regulation NO”; “translation regulation NO”.'
+  kind: verbatim + fit (scope, as line 12).
+- line: 14
+  rule: S11b
+  role: rule
+  source: 'Mechanism table: “binding YES”, “guanine nucleotide exchange factor YES”, “post translational modification and
+    enzymatic reactions* YES” with its list (the rows matching our statements’ verbs only).'
+  kind: verbatim.
+- line: 15
+  rule: S12
+  role: rule
+  source: 'Effect: “curators provide information about the effect (positive or negative)”.'
+  kind: verbatim (positive/negative) + reading (“must match”); word lists fit our statements.
+- line: 16
+  rule: S14
+  role: rule
+  source: 'Effect: “up-regulates activity -> used when the action of the regulator affects the ACTIVITY of the target” (and
+    down-regulates activity); “A regulatory entity can act by up-regulating or down-regulating the function of another entity.
+    It is also possible to specify if the regulation acts on the activity or on the quantity”.'
+  kind: verbatim (meaning); clause wording fit.
+- line: 17
+  rule: S15
+  role: rule
+  source: 'Effect: “up-regulates quantity -> generic, used when the action of the regulator enhances the QUANTITY of the target
+    with no reference to the underlying mechanism” (and down-regulates quantity).'
+  kind: verbatim (meaning; the “used when” condition is not stated); clause wording fit.
+- line: 18
+  rule: S16
+  role: rule
+  source: 'Effect: “by stabilization -> ... the action of the regulator is to repress the degradation of the target”; “by
+    destabilization -> ... to induce the degradation of the target”.'
+  kind: verbatim; clause wording fit.
+- line: 19
+  rule: S17
+  role: rule
+  source: 'Effect: “by expression -> ... positively modulates the transcription or the translation of the target”; “by repression
+    -> ... represses the transcription or the translation of the target”.'
+  kind: verbatim; clause wording fit (both ways our statements write expression).
+- line: 20
+  rule: S18
+  role: rule
+  source: 'Effect: “up-regulates -> generic, used when no additional info is provided”; “down-regulates -> generic ...”.'
+  kind: verbatim (meaning) + reading (after the colon); the “used when” condition is not stated; clause wording fit.
+- line: 21
+  rule: S19
+  role: rule
+  source: 'Type of evidence accepted: “The minimum requirement for an interaction to be captured from a reference is that
+    the interaction is discussed in the reference”.'
+  kind: verbatim + reading (second clause).
+- line: 22
+  rule: S20
+  role: rule
+  source: 'Type of evidence accepted: “1) Experimental evidence of the effect of the regulator on the target ... 2) Discussion
+    in a review about the effect of the regulator on the target”; experimental evidence “HIGHLY ENCOURAGED”; the interaction
+    discussed “in the reference (best in an article but reviews are acceptable)”.'
+  kind: verbatim.
+- line: 23
+  rule: S21
+  role: rule
+  source: 'Type of evidence accepted: “The types of evidence are ranked as follows: ... 3) Causal effects mentioned en passant
+    with no further discussion. HIGHLY DISCOURAGED”.'
+  kind: reading (listed under “accepted”, ranked last).
+answers:
+  source: 'Type of evidence accepted: “The minimum requirement for an interaction to be captured from a reference is that
+    the interaction is discussed in the reference”; records use a controlled vocabulary, not the paper’s words.'
+  kind: reading

@@ -1,0 +1,8 @@
+{"out": "brief_abstract_vs_paper",
+ "width_mm": 99, "height_mm": 100,
+ "panels": [
+  {"source": "panels/abstract_vs_paper.pdf", "numbers": "a, right", "letter": "a", "letter_at_mm": [1.0, 5.0],
+   "clip": [250.7, 22.68, 440.79, 145.98], "at_mm": [4.0, 1.0]},
+  {"source": "panels/abstract_vs_paper.pdf", "panel": "b", "letter": "b",
+   "clip": [8.5, 157.32, 286.3, 303.31], "at_mm": [0.0, 48.0]}
+ ]}

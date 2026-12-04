@@ -1,0 +1,6 @@
+# The two messages the self-improvement agent can receive (verifier/self_improvement/agent.py). The protocol
+# (protocol.md) is appended to the agent's system prompt; `start` is its first message. `resume` is sent only if the
+# agent ends its turn before its benchmark is frozen; in the paper's two runs it was never sent (one call each).
+# {bench} is signor or cdb; {status} is the output of `./loop status {bench}`.
+start: "Your benchmark is {bench}. Run the loop in your instructions until {bench} is frozen."
+resume: "The loop has not finished: {status} Continue the loop in your instructions until {bench} is frozen."

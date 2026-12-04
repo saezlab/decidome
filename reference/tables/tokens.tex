@@ -1,0 +1,16 @@
+% written by analysis/tables.py; do not edit
+\begin{tabular}{@{}ll*{6}{r}ll@{}}
+\toprule
+ & & \multicolumn{2}{c}{SIGNOR} & \multicolumn{2}{c}{connectomeDB2025} & \multicolumn{4}{c}{Both benchmarks} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-10}
+Model & Prompt & Read & Written & Read & Written & Read & Written & Cost (US\$) & Time (s) \\
+\midrule
+Decision model & Plain question & 5,615 & 0 & 2,317 & 0 & 3,935 & 0 & \ci{157}{143--173} & \ci{0.079}{0.077--0.081} \\
+ & Guideline prompt & 6,744 & 0 & 2,827 & 0 & 4,749 & 0 & \ci{190}{176--205} & \ci{0.21}{0.16--0.22} \\
+ & Guideline, MedCPT & 2,503 & 0 & 1,300 & 0 & 1,890 & 0 & \ci{76}{73--78} & \ci{0.21}{0.16--0.22} \\
+ & Optimised prompt & 2,599 & 0 & 1,300 & 0 & 1,938 & 0 & \ci{78}{75--80} & \ci{0.22}{0.16--0.23} \\
+Claude Opus 5.5 & Optimised prompt & 4,129 & 639 & 2,143 & 452 & 3,118 & 544 & \ci{23,350}{22,707--23,984} & \ci{6.9}{6.3--7.6} \\
+GPT-6.1 sol & Optimised prompt & 2,552 & 249 & 1,286 & 331 & 1,907 & 291 & \ci{6,722}{6,520--6,941} & \ci{3.7}{3.6--3.9} \\
+GLM-5.3 & Optimised prompt & 2,547 & 7,650 & 1,276 & 7,654 & 1,900 & 7,652 & \ci{36,327}{32,826--39,758} & \ci{4.6}{3.8--5.2} \\
+\bottomrule
+\end{tabular}

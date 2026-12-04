@@ -1,0 +1,85 @@
+# Numbers the paper takes from the literature and from model cards, not computed from this repository's data. Each
+# entry is a ledger key (analysis/ledger.py) with its value, its print format, the reference it comes from (the
+# manuscript's citation key) and where the manuscript prints it, so that the check of the manuscript's numbers covers
+# them like every computed number. `python -m analysis` records them with the source "analysis/external.yaml".
+#
+#   value   the number as the source gives it (a [low, high] pair for a range)
+#   fmt     how the manuscript prints it (analysis/ledger.py FORMATS)
+#   cite    the citation key in the manuscript's bibliography
+#   where   the manuscript's section labels
+
+external.glide.parameters_billion:
+  value: 27
+  fmt: int
+  cite: fastino2026glide
+  where: m:model
+  note: the decision model's size, from its model card
+
+external.glide.decision_index_rank:
+  value: 1
+  fmt: int
+  cite: artificialanalysis2026decision
+  where: m:model
+  note: printed in words, "the highest score among open-weight decision models"
+
+external.mammoth.parameters_billion:
+  value: 27
+  fmt: int
+  cite: baselabs2026mammoth
+  where: m:others
+
+external.pplx.parameters_billion:
+  value: 27
+  fmt: int
+  cite: perplexity2026decider
+  where: m:others
+
+external.pplx.temperature:
+  value: 1.009
+  fmt: dec3
+  cite: perplexity2026decider
+  where: sn:models
+  note: the one saved temperature its model card says it applies
+
+external.cdb.no_primary_evidence_pairs:
+  value: 2900
+  fmt: int
+  cite: liu2026connectomedb
+  where: sn:background
+  note: printed as "more than 2,900 distinct pairs"; the six collections' count and shares (6; 37%, 16-50%) are
+    computed by analysis/benchmarks.py from data/cdb/source_stats.json, which counts 3,054 distinct pairs not supported
+
+external.indra.abstracts_million:
+  value: 29
+  fmt: s2
+  cite: gyorilab2026indradbreadme
+  where: sn:background
+  note: printed as "about 29 million PubMed abstracts"
+
+external.indra.fulltexts_million:
+  value: 11
+  fmt: s2
+  cite: gyorilab2026indradbreadme
+  where: sn:background
+  note: printed as "11 million full-text articles"
+
+external.indra.articles:
+  value: 570000
+  fmt: int
+  cite: bachman2023indra
+  where: r:belief
+  note: printed as "some 570,000 articles"
+
+external.indra.extracted_interactions_million:
+  value: 5.9
+  fmt: s2
+  cite: bachman2023indra
+  where: r:belief
+  note: interactions INDRA's readers extracted from its corpus, each from one sentence
+
+external.reach.incorrect_share:
+  value: [0.2, 0.333]
+  fmt: pct0
+  cite: valenzuela2018reach
+  where: sn:background
+  note: printed in words, "between a fifth and a third of what a machine reader extracted was incorrect"

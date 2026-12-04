@@ -1,0 +1,146 @@
+{
+ "source": "Supplementary Table 1 of connectomeDB2025 (PMC12807709), SHA-256 58233347c579808956d8d2922cadbd40df3da48636bbad9a92f724c0a40e08d3",
+ "per_collection": {
+  "ConnectomeDB2020": {
+   "entries": 3698,
+   "entries_not_supported": 405,
+   "pairs": 2293,
+   "pairs_not_supported": 363,
+   "pairs_not_supported_share": 0.15830789358918448,
+   "pairs_without_primary_support": 255,
+   "pairs_without_primary_support_share": 0.11120802442215438
+  },
+  "CellChatDB_v2": {
+   "entries": 2944,
+   "entries_not_supported": 1046,
+   "pairs": 2291,
+   "pairs_not_supported": 844,
+   "pairs_not_supported_share": 0.368398079441292,
+   "pairs_without_primary_support": 816,
+   "pairs_without_primary_support_share": 0.3561763422086425
+  },
+  "CellPhoneDB_v5": {
+   "entries": 2587,
+   "entries_not_supported": 746,
+   "pairs": 1947,
+   "pairs_not_supported": 622,
+   "pairs_not_supported_share": 0.3194658448895737,
+   "pairs_without_primary_support": 474,
+   "pairs_without_primary_support_share": 0.24345146379044685
+  },
+  "CellTalkDB_Hs": {
+   "entries": 3732,
+   "entries_not_supported": 1618,
+   "pairs": 3398,
+   "pairs_not_supported": 1524,
+   "pairs_not_supported_share": 0.44849911712772217,
+   "pairs_without_primary_support": 1275,
+   "pairs_without_primary_support_share": 0.3752207180694526
+  },
+  "CellTalkDB_Mm": {
+   "entries": 2584,
+   "entries_not_supported": 740,
+   "pairs": 2033,
+   "pairs_not_supported": 651,
+   "pairs_not_supported_share": 0.32021642892277424,
+   "pairs_without_primary_support": 494,
+   "pairs_without_primary_support_share": 0.24299065420560748
+  },
+  "ICELLNET_v2": {
+   "entries": 3012,
+   "entries_not_supported": 992,
+   "pairs": 1828,
+   "pairs_not_supported": 425,
+   "pairs_not_supported_share": 0.2324945295404814,
+   "pairs_without_primary_support": 402,
+   "pairs_without_primary_support_share": 0.21991247264770242
+  },
+  "LIANA_consensus": {
+   "entries": 4748,
+   "entries_not_supported": 2362,
+   "pairs": 4748,
+   "pairs_not_supported": 2362,
+   "pairs_not_supported_share": 0.4974726200505476,
+   "pairs_without_primary_support": 2130,
+   "pairs_without_primary_support_share": 0.44860994102780116
+  }
+ },
+ "six_human_collections": {
+  "collections": [
+   "ConnectomeDB2020",
+   "CellChatDB_v2",
+   "CellPhoneDB_v5",
+   "CellTalkDB_Hs",
+   "ICELLNET_v2",
+   "LIANA_consensus"
+  ],
+  "pairs_listed": 16505,
+  "pairs_not_supported": 6140,
+  "pairs_not_supported_share": 0.3720084822780975,
+  "pairs_not_supported_share_range": [
+   0.15830789358918448,
+   0.4974726200505476
+  ],
+  "distinct_pairs_not_supported": 3054,
+  "distinct_pairs_without_primary_support": 2636,
+  "distinct_pairs_by_reason_and_comment": {
+   "No primary literature support | No primary evidence": 2438,
+   "Not a ligand-receptor pair | Intracellular interaction": 190,
+   "Not a ligand-receptor pair | Not a ligand-receptor pair": 162,
+   "No primary literature support | High throughput": 154,
+   "Not a ligand-receptor pair | In-cis interaction": 39,
+   "Not a ligand-receptor pair | Not a protein-protein interaction": 25,
+   "No primary literature support | Wrong direction": 15,
+   "No primary literature support | Old paper without gene symbol": 13,
+   "No primary literature support | Retracted article": 8,
+   "No primary literature support | Wrong gene symbol": 4,
+   "Pending curation | N/A": 2,
+   "No primary literature support | Interaction was challenged by PMID:29875152": 1,
+   "No primary literature support | Non-conserved sheep gene ligand binding to rat receptor": 1,
+   "No primary literature support | Negligible binding": 1,
+   "No primary literature support | Interaction not tested": 1
+  }
+ },
+ "all_seven_sheets": {
+  "collections": [
+   "ConnectomeDB2020",
+   "CellChatDB_v2",
+   "CellPhoneDB_v5",
+   "CellTalkDB_Hs",
+   "CellTalkDB_Mm",
+   "ICELLNET_v2",
+   "LIANA_consensus"
+  ],
+  "pairs_listed": 18538,
+  "pairs_not_supported": 6791,
+  "pairs_not_supported_share": 0.3663286222893516,
+  "pairs_not_supported_share_range": [
+   0.15830789358918448,
+   0.4974726200505476
+  ],
+  "distinct_pairs_not_supported": 3705,
+  "distinct_pairs_without_primary_support": 3130,
+  "distinct_pairs_by_reason_and_comment": {
+   "No primary literature support | No primary evidence": 2929,
+   "Not a ligand-receptor pair | Intracellular interaction": 289,
+   "Not a ligand-receptor pair | Not a ligand-receptor pair": 191,
+   "No primary literature support | High throughput": 154,
+   "Not a ligand-receptor pair | In-cis interaction": 64,
+   "Not a ligand-receptor pair | Not a protein-protein interaction": 25,
+   "No primary literature support | Old paper without gene symbol": 18,
+   "No primary literature support | Wrong direction": 15,
+   "No primary literature support | Retracted article": 8,
+   "Pending curation | N/A": 6,
+   "No primary literature support | Wrong gene symbol": 4,
+   "No primary literature support | Interaction was challenged by PMID:29875152": 1,
+   "No primary literature support | Non-conserved sheep gene ligand binding to rat receptor": 1,
+   "No primary literature support | Negligible binding": 1,
+   "No primary literature support | Interaction not tested": 1
+  }
+ },
+ "entry_reasons": {
+  "Not a ligand-receptor pair": 1034,
+  "No primary literature support": 6867,
+  "Pending curation": 8
+ }
+}

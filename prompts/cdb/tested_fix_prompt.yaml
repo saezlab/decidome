@@ -1,0 +1,71 @@
+# connectomeDB2025 guideline prompt with the rule of fix X2 (fix_X2.yaml) as a further line at the end of the question,
+# line 16: the fix with the largest gain on the validation set among those the self-improvement loop tested on
+# connectomeDB2025, which it did not keep. The loop composed it from the guideline prompt on MedCPT passages
+# (verifier/self_improvement/loop.py, `compose`); the content below is the composed spec
+# (results/self_improvement/cdb/specs/cdb_X2.yaml). Used by the method tested_fix (prompts/methods.yaml), which was
+# asked on the test half in a run of its own. Everything below except `name` and `dataset` is part of the prompt's
+# content hash (verifier/prompts.py): `facts` and `code_fields`, which the loop adds for facts code, take no effect for
+# a rule fix, and `cut_evidence` is read by no code.
+name: cdb_tested_fix_prompt
+dataset: cdb
+labels:
+- SUPPORT
+- REFUTE
+cut_evidence: true
+state:
+  claim: '{claim}'
+  title: '{title}'
+  abstract: '{abstract}'
+  full_text: '{fulltext}'
+  figure_legends: '{captions}'
+steps: []
+final:
+  question:
+    instructions: 'Does the paper (title, abstract, and full_text and figure_legends when present) support the claim, read under the connectomeDB curation rules below? {a} and {b} are human gene symbols.
+
+      The paper itself must provide primary experimental evidence for the pair.
+
+      Review articles do not count as support.
+
+      High-throughput protein-protein interaction data without direct experimental validation of the pair does not count as primary support.
+
+      The evidence must show that {a} and {b} directly bind to or interact with each other as a ligand-receptor pair.
+
+      In the connectomeDB papers, a ligand-receptor interaction is one in which a ligand produced by one cell binds to a receptor on another cell, triggering intracellular signalling cascades.
+
+      The paper does not have to show that the interaction of {a} with {b} triggers signalling inside the cell.
+
+      An interaction that takes place inside the cell is not a ligand-receptor pair.
+
+      An interaction between two proteins on the same cell (in cis) is not a ligand-receptor pair.
+
+      connectomeDB covers only peptide-based ligands: {a} and {b} must interact as proteins, and signalling through a non-peptide ligand does not count.
+
+      Direction matters: {a} must act as the ligand and {b} as the receptor; evidence only of {b} acting as the ligand for {a} does not count.
+
+      When the paper shows signalling in both directions, with signals triggered in both cells, connectomeDB records two directional interactions, so the paper supports the pair in either direction.
+
+      connectomeDB splits heteromeric ligands and receptors into single-protein pairs: evidence that a heteromeric ligand containing {a} binds {b}, or that {a} binds a heteromeric receptor containing {b}, counts for the pair.
+
+      Only evidence from vertebrate species counts: evidence about the orthologues of {a} and {b} in other vertebrates counts, including cross-species experiments in which the ligand and the receptor come from different vertebrate species.
+
+      The proteins studied in the paper must be the products of the genes {a} and {b}; evidence about a protein that cannot be tied to a specific gene does not count.
+
+      Showing only that the ligand''s effect requires the receptor (the effect is lost when the receptor is blocked by inhibitors or antibodies, knocked down or knocked out, or is restored by re-expressing it) does not show that the two interact directly; the paper must also show the pair binding (for example in binding or competition assays, co-precipitation, cross-linking or a structure) or the ligand acting on cells made to express the receptor.'
+  options:
+    SUPPORT: Under these connectomeDB rules, this paper is evidence for the claim as stated.
+    REFUTE: Under these connectomeDB rules, this paper is not evidence for the claim as stated.
+facts:
+  key: facts
+code_fields:
+- a
+- b
+- claim
+- title
+- abstract
+- fulltext
+- captions
+- has_fulltext
+- mechanism
+- effect
+- verb

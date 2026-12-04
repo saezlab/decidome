@@ -1,0 +1,26 @@
+{
+ "gene": "IL31",
+ "short_names": {
+  "IL31": 2,
+  "IL-31": 68
+ },
+ "k": 20,
+ "cases": 70,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.9714,
+   "gene_found": 68,
+   "gene": 68,
+   "other_found": 0,
+   "other": 2
+  },
+  "nearest": {
+   "accuracy": 0.9714,
+   "gene_found": 68,
+   "gene": 68,
+   "other_found": 0,
+   "other": 2,
+   "with_local_definitions": 70
+  }
+ }
+}

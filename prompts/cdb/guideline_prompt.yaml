@@ -1,0 +1,38 @@
+# connectomeDB2025 guideline prompt: curation rules written from connectomeDB's published sources, one per line of
+# the question. The question has 15 lines: line 1 is the question itself and the other 14 are rules. The source and
+# kind of every line are in rule_sources.yaml.
+# Used by the methods guideline, guideline_passages (the optimized prompt on connectomeDB2025, where the
+# self-improvement loop kept no fix) and guideline_abstract (prompts/methods.yaml). Everything below except `name` and
+# `dataset` is part of the prompt's content hash (verifier/prompts.py); `cut_evidence` is read by no code.
+name: cdb_guideline_prompt
+dataset: cdb
+labels: [SUPPORT, REFUTE]
+cut_evidence: true
+state:
+  claim: '{claim}'
+  title: '{title}'
+  abstract: '{abstract}'
+  full_text: '{fulltext}'
+  figure_legends: '{captions}'
+steps: []
+final:
+  question:
+    instructions: |-
+      Does the paper (title, abstract, and full_text and figure_legends when present) support the claim, read under the connectomeDB curation rules below? {a} and {b} are human gene symbols.
+      The paper itself must provide primary experimental evidence for the pair.
+      Review articles do not count as support.
+      High-throughput protein-protein interaction data without direct experimental validation of the pair does not count as primary support.
+      The evidence must show that {a} and {b} directly bind to or interact with each other as a ligand-receptor pair.
+      In the connectomeDB papers, a ligand-receptor interaction is one in which a ligand produced by one cell binds to a receptor on another cell, triggering intracellular signalling cascades.
+      The paper does not have to show that the interaction of {a} with {b} triggers signalling inside the cell.
+      An interaction that takes place inside the cell is not a ligand-receptor pair.
+      An interaction between two proteins on the same cell (in cis) is not a ligand-receptor pair.
+      connectomeDB covers only peptide-based ligands: {a} and {b} must interact as proteins, and signalling through a non-peptide ligand does not count.
+      Direction matters: {a} must act as the ligand and {b} as the receptor; evidence only of {b} acting as the ligand for {a} does not count.
+      When the paper shows signalling in both directions, with signals triggered in both cells, connectomeDB records two directional interactions, so the paper supports the pair in either direction.
+      connectomeDB splits heteromeric ligands and receptors into single-protein pairs: evidence that a heteromeric ligand containing {a} binds {b}, or that {a} binds a heteromeric receptor containing {b}, counts for the pair.
+      Only evidence from vertebrate species counts: evidence about the orthologues of {a} and {b} in other vertebrates counts, including cross-species experiments in which the ligand and the receptor come from different vertebrate species.
+      The proteins studied in the paper must be the products of the genes {a} and {b}; evidence about a protein that cannot be tied to a specific gene does not count.
+  options:
+    SUPPORT: 'Under these connectomeDB rules, this paper is evidence for the claim as stated.'
+    REFUTE: 'Under these connectomeDB rules, this paper is not evidence for the claim as stated.'

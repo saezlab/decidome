@@ -1,0 +1,62 @@
+# The paper's methods on each benchmark (read by verifier/methods.py).
+#
+#   plain               the plain question (plain_question.yaml), on the full text when the paper has one
+#   guideline           the guideline prompt (<benchmark>/guideline_prompt.yaml), on the full text
+#   guideline_passages  the guideline prompt on MedCPT passages: the full text and legends replaced by the sentences the
+#                       MedCPT cross-encoder ranks highest for the statement, up to 2,000 GLiDE tokens
+#   optimized           SIGNOR's optimized prompt (signor/optimized_prompt.yaml: the guideline prompt and fix X1), on
+#                       MedCPT passages
+#   optimized_abstract, guideline_abstract   the benchmark's optimized prompt on the title and abstract alone
+#
+# later_methods were asked of the decision model on the test half in runs of their own (analysis/later_runs.py); the
+# analyses of the evaluation's methods leave them out:
+#   optimized_fulltext  SIGNOR's optimized prompt on all available text (title, abstract and, where the paper has one,
+#                       the full text) in place of the MedCPT passages
+#   tested_fix          connectomeDB2025's guideline prompt with fix X2 (cdb/tested_fix_prompt.yaml), the fix with the
+#                       largest validation gain that the self-improvement loop tested and did not keep, on MedCPT
+#                       passages
+#
+# Every method cuts title, abstract, full text and legends to 120,000 characters (verifier/evidence.py).
+# optimized_prompt names the benchmark's optimized prompt: on connectomeDB2025 the self-improvement loop kept no fix, so
+# it is the guideline prompt on passages. steps are the paper's steps, each the gain of the first method over the
+# second on the same statements: rules, passages, fix (the self-improvement loop's fix), primary (the optimized prompt
+# against the plain question) and paper (the paper's text against its abstract alone).
+# passages gives, per kind of passages, the 10-hex SHA-1 of the training statements' passages file the paper used
+# (verifier/evidence.py, passages_digest); a method on passages includes it in its hash, as the paper's did.
+
+benchmarks:
+  signor:
+    methods:
+      plain:              {kind: plain, text: fulltext}
+      guideline:          {kind: spec, spec: prompts/signor/guideline_prompt.yaml}
+      guideline_passages: {kind: spec, spec: prompts/signor/guideline_prompt.yaml, passages: medcpt}
+      optimized:          {kind: spec, spec: prompts/signor/optimized_prompt.yaml, passages: medcpt}
+      optimized_abstract: {kind: spec, spec: prompts/signor/optimized_prompt.yaml, evidence: abstract}
+    later_methods:
+      optimized_fulltext: {kind: spec, spec: prompts/signor/optimized_prompt.yaml}
+    optimized_prompt: optimized
+    steps:
+      rules:    [guideline, plain]
+      passages: [guideline_passages, guideline]
+      fix:      [optimized, guideline_passages]
+      primary:  [optimized, plain]
+      paper:    [optimized, optimized_abstract]
+    passages:
+      medcpt: 39d201e4bd
+
+  cdb:
+    methods:
+      plain:              {kind: plain, text: fulltext}
+      guideline:          {kind: spec, spec: prompts/cdb/guideline_prompt.yaml}
+      guideline_passages: {kind: spec, spec: prompts/cdb/guideline_prompt.yaml, passages: medcpt}
+      guideline_abstract: {kind: spec, spec: prompts/cdb/guideline_prompt.yaml, evidence: abstract}
+    later_methods:
+      tested_fix:         {kind: spec, spec: prompts/cdb/tested_fix_prompt.yaml, passages: medcpt}
+    optimized_prompt: guideline_passages
+    steps:
+      rules:    [guideline, plain]
+      passages: [guideline_passages, guideline]
+      primary:  [guideline_passages, plain]
+      paper:    [guideline_passages, guideline_abstract]
+    passages:
+      medcpt: f7b302c4bd

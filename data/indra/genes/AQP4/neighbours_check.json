@@ -1,0 +1,27 @@
+{
+ "gene": "AQP4",
+ "short_names": {
+  "AQP4": 688,
+  "AQP-4": 41,
+  "hAQP4": 2
+ },
+ "k": 20,
+ "cases": 731,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.9973,
+   "gene_found": 729,
+   "gene": 729,
+   "other_found": 0,
+   "other": 2
+  },
+  "nearest": {
+   "accuracy": 0.9973,
+   "gene_found": 729,
+   "gene": 729,
+   "other_found": 0,
+   "other": 2,
+   "with_local_definitions": 715
+  }
+ }
+}

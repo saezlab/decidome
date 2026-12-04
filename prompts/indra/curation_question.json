@@ -1,0 +1,28 @@
+{
+  "decision": {
+    "type": "choice",
+    "instructions": "Does the evidence support every material part of the original INDRA statement? Accept only when the named entities, relationship, direction, activity versus amount, conditions, and modification site are supported. Reject when support is absent, ambiguous, contradicted, or hypothetical. A pathogenic variant's effect must not be attributed to the wild-type protein. A pathogenic variant can support a protein-to-disease relation when it establishes disease promotion.",
+    "criteria": {
+      "accepted": "The evidence supports the original statement as written.",
+      "rejected": "The evidence does not establish the original statement as written; this does not assert that the biology is false."
+    }
+  },
+  "rejectionReason": {
+    "type": "choice",
+    "instructions": "Choose the primary error category if the original statement should be rejected based on the evidence. Choose none if it is supported or no specific category is clear.",
+    "criteria": {
+      "none": "The statement is supported, or no specific rejection category is clear.",
+      "Entity Boundaries": "The extracted agent span includes too much or too little text.",
+      "Grounding": "An agent is linked to the wrong biological entity.",
+      "No Relation": "The evidence does not state the claimed relationship.",
+      "Wrong Relation": "A relationship is stated, but it is a different type.",
+      "Activity vs. Amount": "Expression or abundance is mistaken for functional activity, or vice versa.",
+      "Polarity": "The direction or sign of the claimed effect is wrong.",
+      "Negative Result": "A negative or null experimental result is treated as a positive finding.",
+      "Hypothesis": "A speculation, proposal, or hypothesis is treated as an observed result.",
+      "Agent Conditions": "A mutation, treatment, cell state, or other condition changes the agent meaning.",
+      "Modification Site": "The residue or position is unsupported or incorrect.",
+      "Other": "A clear rejection reason does not fit another category."
+    }
+  }
+}

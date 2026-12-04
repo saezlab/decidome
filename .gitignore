@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# rebuilt or downloaded locally, never committed
+work/
+outputs/
+.venv/
+# local settings: endpoints, keys and model paths; never committed
+settings.env
+.env
+*.env
+!settings.example.env

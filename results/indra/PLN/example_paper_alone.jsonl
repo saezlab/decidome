@@ -1,0 +1,1 @@
+{"claim_id": "-30790518241670458:5455782608495791045", "decision": "accepted", "p_accept": 0.8354835371034369, "reason": "none", "description": "GLiDE v1.2 (fastino/GLiDE), the verifier's request without similarPapers (python -m verifier.indra.verify --paper-alone): paper facts, no similar papers"}

@@ -1,0 +1,122 @@
+{
+ "funnel": [
+  {
+   "step": "SIGNOR human protein relations, not indirect, with a PubMed ID and a comment",
+   "relations": 25014,
+   "papers": 10885
+  },
+  {
+   "step": "paper in Europe PMC (frozen)",
+   "relations": 25007,
+   "papers": 10878
+  },
+  {
+   "step": "primary research (not a review, retraction, comment, editorial, letter)",
+   "relations": 22856,
+   "papers": 10206
+  }
+ ],
+ "evidence_check": {
+  "model": "vertex_ai/claude-sonnet-5-5-eu",
+  "effort": "medium",
+  "relations_ranked": 22735,
+  "papers_ranked": 10188,
+  "relations_checked": 2302,
+  "papers_checked": 1491,
+  "outcomes": {
+   "pass": 1200,
+   "evidence not in the text": 457,
+   "A not named": 280,
+   "B not named": 172,
+   "conflict: different protein": 97,
+   "fewer than 2 other SIGNOR proteins named": 70,
+   "conflict: contradicted": 22,
+   "conflict: reversed": 4
+  },
+  "papers_chosen": {
+   "train": 700,
+   "test": 500
+  },
+  "checks_not_used": 66,
+  "conflicts_recorded": 123
+ },
+ "decoys": {
+  "model": "vertex_ai/claude-opus-5-5-eu",
+  "effort": "high",
+  "review_model": "vertex_ai/gemini-4-argon-eu",
+  "outcomes": {
+   "decoy": 1041,
+   "flagged": 105,
+   "refused": 42,
+   "no false statement": 12
+  },
+  "per_split": {
+   "train": {
+    "papers_with_decoy": 613,
+    "statements_assembled": 1226,
+    "decoys_by_kind": {
+     "contrasted protein": 187,
+     "wrong effect": 155,
+     "wrong actor": 91,
+     "skipped step": 71,
+     "reversed step": 52,
+     "wrong mechanism": 46,
+     "alias confusion": 11
+    },
+    "corrections_before_pass": {
+     "0": 577,
+     "1": 35,
+     "2": 1
+    },
+    "review": {
+     "pass": 613,
+     "unrealistic": 16,
+     "supported": 9
+    },
+    "papers_left_out": {
+     "flagged": 61,
+     "refused": 17,
+     "no false statement": 9
+    }
+   },
+   "test": {
+    "papers_with_decoy": 428,
+    "statements_assembled": 856,
+    "decoys_by_kind": {
+     "contrasted protein": 143,
+     "wrong effect": 110,
+     "skipped step": 62,
+     "wrong actor": 49,
+     "reversed step": 38,
+     "wrong mechanism": 17,
+     "alias confusion": 9
+    },
+    "corrections_before_pass": {
+     "0": 408,
+     "1": 20
+    },
+    "review": {
+     "pass": 428,
+     "unrealistic": 9,
+     "supported": 6
+    },
+    "papers_left_out": {
+     "flagged": 44,
+     "refused": 25,
+     "no false statement": 3
+    },
+    "papers_dropped_pair_in_training": 7
+   }
+  }
+ },
+ "benchmark": {
+  "train": {
+   "statements": 1226,
+   "papers": 613
+  },
+  "test": {
+   "statements": 842,
+   "papers": 421
+  }
+ }
+}

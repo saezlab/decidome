@@ -1,0 +1,26 @@
+{
+ "gene": "CXCL16",
+ "short_names": {
+  "CXCL16": 62,
+  "SR-PSOX": 2
+ },
+ "k": 20,
+ "cases": 64,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.7812,
+   "gene_found": 48,
+   "gene": 48,
+   "other_found": 2,
+   "other": 16
+  },
+  "nearest": {
+   "accuracy": 0.75,
+   "gene_found": 43,
+   "gene": 48,
+   "other_found": 5,
+   "other": 16,
+   "with_local_definitions": 64
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "gene": "PCK2",
+ "short_names": {
+  "PCK2": 19,
+  "PEPCK": 112
+ },
+ "k": 20,
+ "cases": 131,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.9237,
+   "gene_found": 121,
+   "gene": 121,
+   "other_found": 0,
+   "other": 10
+  },
+  "nearest": {
+   "accuracy": 0.916,
+   "gene_found": 120,
+   "gene": 121,
+   "other_found": 0,
+   "other": 10,
+   "with_local_definitions": 119
+  }
+ }
+}

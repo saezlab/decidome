@@ -1,0 +1,837 @@
+where	printed	key	part	fmt	tolerance	note	context
+abstract	1,811	benchmark.all.statements	value	int			records against papers at scale is slow and costly. Across 1,811 statements, a decision model returning
+abstract	17	time.both.sol.optimized.multiple_of_glide	value	times0			robabilities matched frontier language models while running 17 -- 31 times faster at 87 -- 469 times l
+abstract	31	time.both.claude.optimized.multiple_of_glide	value	times0			lities matched frontier language models while running 17 -- 31 times faster at 87 -- 469 times lower c
+abstract	87	cost.both.sol.optimized.multiple_of_glide	value	times0			tier language models while running 17 -- 31 times faster at 87 -- 469 times lower cost, gave better-ca
+abstract	469	cost.both.glm.optimized.multiple_of_glide	value	times0			anguage models while running 17 -- 31 times faster at 87 -- 469 times lower cost, gave better-calibrate
+abstract	0.5	settings.thresholds.glide.t05	value	s2			ent as supported when the returned probability was at least 0.5 (Supplementary Fig. a; stricter thresh
+abstract	1					name: mammoth-1	e not specific to GLiDE: two other decision models, mammoth-1 and pplx-decider-v1.1, gave similar res
+abstract	95					label: 95% confidence interval	extbf{a}) and median time per statement (\textbf{b}); bars, 95\% confidence intervals; unanswered stat
+abstract	437	benchmark.cdb.test_half.positive	value	int			gand -- receptor pairs of six earlier collections, provided 437 accepted and 437 rejected statements. P
+abstract	437	benchmark.cdb.test_half.false_statements	value	int			pairs of six earlier collections, provided 437 accepted and 437 rejected statements. ProClaim-eval , wh
+abstract	95	errors.proclaim.statements.all	value	int			Claim-eval , which re-curates a subset of SIGNOR , provided 95 statements of causal molecular interact
+abstract	6.1					name: GPT-6.1 sol	as the most accurate of three frontier language models, GPT-6.1 sol: on 78.9\% against 81.1\% of the SI
+abstract	78.9	models.proclaim.glide.optimized.accuracy	value	pct1			accurate of three frontier language models, GPT-6.1 sol: on 78.9\% against 81.1\% of the SIGNOR statemen
+abstract	81.1	models.proclaim.sol.plain.accuracy	value	pct1			ee frontier language models, GPT-6.1 sol: on 78.9\% against 81.1\% of the SIGNOR statements, and on 84.6
+abstract	84.6	models.cdb.glide.optimized.accuracy	value	pct1			: on 78.9\% against 81.1\% of the SIGNOR statements, and on 84.6\% against 85.4\% of the connectomeDB202
+abstract	85.4	models.cdb.sol.optimized.accuracy	value	pct1			inst 81.1\% of the SIGNOR statements, and on 84.6\% against 85.4\% of the connectomeDB2025 statements (F
+abstract	5.5					name: Claude Opus 5.5	% of the connectomeDB2025 statements (Fig. a). Claude Opus 5.5 and GLM-5.3 were correct less often (72
+abstract	5.3					name: GLM-5.3	nectomeDB2025 statements (Fig. a). Claude Opus 5.5 and GLM-5.3 were correct less often (72.6\% each on
+abstract	72.6	models.proclaim.claude.plain.accuracy	value	pct1			. a). Claude Opus 5.5 and GLM-5.3 were correct less often (72.6\% each on SIGNOR; 65.0\% and 81.9\% on
+abstract	65.0	models.cdb.claude.optimized.accuracy	value	pct1			and GLM-5.3 were correct less often (72.6\% each on SIGNOR; 65.0\% and 81.9\% on connectomeDB2025), in p
+abstract	81.9	models.cdb.glm.optimized.accuracy	value	pct1			were correct less often (72.6\% each on SIGNOR; 65.0\% and 81.9\% on connectomeDB2025), in part because
+abstract	78	cost.both.glide.optimized.usd_per_million	value	usd_k			I list prices, checking a million statements would cost US\$78 with the decision model and US\$6,722 w
+abstract	6,722	cost.both.sol.optimized.usd_per_million	value	usd_k			tatements would cost US\$78 with the decision model and US\$6,722 with GPT-6.1 sol, the cheapest of the t
+abstract	6.1					name: GPT-6.1 sol	cost US\$78 with the decision model and US\$6,722 with GPT-6.1 sol, the cheapest of the three language
+abstract	0.22	time.both.glide.optimized.median_s	value	s2			. With requests sent one at a time, the decision model took 0.22 seconds per statement, while the next b
+abstract	6.1					name: GPT-6.1 sol	seconds per statement, while the next best competitor, GPT-6.1 sol, took 3.7 seconds (Fig. b).
+abstract	3.7	time.both.sol.optimized.median_s	value	s2			tatement, while the next best competitor, GPT-6.1 sol, took 3.7 seconds (Fig. b).
+abstract	0.9					definition: illustrative confidence in the definition of calibration (nine in ten verdicts right)	idence (e.g.\ of the verdicts it gives with a confidence of 0.9, nine in ten should be correct). This i
+abstract	6.1					name: GPT-6.1 sol	ntext to point human curators at truly ambiguous cases. GPT-6.1 sol was mostly highly confident: over 1
+abstract	1,811	confidence.all.statements	value	int			iguous cases. GPT-6.1 sol was mostly highly confident: over 1,811 statements ( ), it gave 92\% of its ver
+abstract	92	confidence.all.sol.optimized.share_at_least_0_95	value	pct0			mostly highly confident: over 1,811 statements ( ), it gave 92\% of its verdicts a confidence of at le
+abstract	0.95	settings.confidence.high	value	s2			( ), it gave 92\% of its verdicts a confidence of at least 0.95, but only 89\% of them were correct (Fi
+abstract	89	confidence.all.sol.optimized.right_at_least_0_95	value	pct0			2\% of its verdicts a confidence of at least 0.95, but only 89\% of them were correct (Fig. c). Its c
+abstract	98	confidence.all.glide.optimized.right_at_least_0_95	value	pct0			d). The decision model's confidence was better calibrated: 98\% of its verdicts with a confidence of
+abstract	0.95	settings.confidence.high	value	s2			ibrated: 98\% of its verdicts with a confidence of at least 0.95 were correct (Supplementary Note ).
+abstract	95					label: 95% confidence interval	tbf{e}, How well each score ranks them (ROC curves). Lines, 95\% confidence intervals.}
+abstract	81.1	steps.cdb.glide.rules.before	value	pct1			ates the question, raised accuracy on connectomeDB2025 from 81.1\% to 84.2\% and on SIGNOR from 71.6\% t
+abstract	84.2	steps.cdb.glide.rules.after	value	pct1			uestion, raised accuracy on connectomeDB2025 from 81.1\% to 84.2\% and on SIGNOR from 71.6\% to 75.8\% (
+abstract	71.6	steps.proclaim.glide.rules.before	value	pct1			n connectomeDB2025 from 81.1\% to 84.2\% and on SIGNOR from 71.6\% to 75.8\% (Fig. a). Claude Opus 5.5
+abstract	75.8	steps.proclaim.glide.rules.after	value	pct1			meDB2025 from 81.1\% to 84.2\% and on SIGNOR from 71.6\% to 75.8\% (Fig. a). Claude Opus 5.5 then revie
+abstract	5.5					name: Claude Opus 5.5	and on SIGNOR from 71.6\% to 75.8\% (Fig. a). Claude Opus 5.5 then reviewed the decision model's erro
+abstract	75.8	steps.proclaim.glide.fix.before	value	pct1			el had not read ( ). The fix raised accuracy on SIGNOR from 75.8\% to 78.9\%, the accuracy reported abov
+abstract	78.9	steps.proclaim.glide.fix.after	value	pct1			read ( ). The fix raised accuracy on SIGNOR from 75.8\% to 78.9\%, the accuracy reported above (Supplem
+abstract	0.3	steps.cdb.glide.passages.diff	value	pct1_abs			than half as much, and its accuracy changed by no more than 0.3 points (Fig. b; ). Access to the abst
+abstract	329	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.n	value	int			e abstract alone, however, limited the model's accuracy. On 329 statements whose papers have an open-ac
+abstract	76	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.accuracy_abstract	value	pct0			an open-access full text, the decision model was correct on 76\% from the abstract alone against 86\%
+abstract	86	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.accuracy_paper	value	pct0			n model was correct on 76\% from the abstract alone against 86\% with the paper (Fig. c; Supplementar
+abstract	50	indra.review.top_per_gene	value	int			ene (Supplementary Note ), we selected, for each gene, the 50 interactions with the highest belief sc
+abstract	200					provenance: the number of resources OmniPath combines, as the manuscript describes that database; no file this repository reads holds it	ose not listed in OmniPath , a meta-database including over 200 resources (550 interactions in all). Fo
+abstract	550	indra.review.pool.all	value	int			in OmniPath , a meta-database including over 200 resources (550 interactions in all). For 60 of these 5
+abstract	60	indra.review.reviewed	value	int			including over 200 resources (550 interactions in all). For 60 of these 550, a human expert judged whe
+abstract	550	indra.review.pool.all	value	int			er 200 resources (550 interactions in all). For 60 of these 550, a human expert judged whether the sent
+abstract	0.95	indra.review.auroc.glide	value	dec2			he expert judgement than the belief score (Fig. d-e; AUROC 0.95 vs 0.57).
+abstract	0.57	indra.review.auroc.belief	value	dec2			t judgement than the belief score (Fig. d-e; AUROC 0.95 vs 0.57).
+m:signor	4 November 2026					provenance: the date of SIGNOR's export, data/signor/SOURCE.md (with its SHA-256)	We built this benchmark from SIGNOR's causal export of 4 November 2026 (Supplementary Note ; Supplementary Fi
+m:signor	5.5					name: Claude Sonnet 5.5	ith a sentence of evidence; a language model (Claude Sonnet 5.5) checked that the text a model is given
+m:signor	5.5					name: Claude Opus 5.5	a realistic error that a second language model (Claude Opus 5.5) wrote from the same paper, so that it
+m:signor	4					name: Gemini 4 Argon	ithout reading the paper; a model of another family (Gemini 4 Argon), not told that it was false, rej
+m:signor	613	benchmark.signor.construction.with_decoy.train	value	int			he text supports or that are unrealistic. The benchmark has 613 training and 421 test papers, and no pr
+m:signor	421	benchmark.signor.construction.with_decoy.test	value	int			or that are unrealistic. The benchmark has 613 training and 421 test papers, and no protein pair occurs
+m:signor	886	benchmark.excluded.all	value	int			The excluded records are the 886 relations outside the test papers that
+m:signor	5.5					name: Claude Sonnet 5.5	he 886 relations outside the test papers that Claude Sonnet 5.5 or Claude Opus 5.5 found unsupported by
+m:signor	5.5					name: Claude Opus 5.5	tside the test papers that Claude Sonnet 5.5 or Claude Opus 5.5 found unsupported by their paper (Suppl
+m:proclaim	101	benchmark.proclaim.subset.statements	value	int			The SIGNOR subset of ProClaim-eval has 101 statements of the form ``A directly act
+m:proclaim	65	benchmark.proclaim.subset.records	value	int			101 statements of the form ``A directly activates B'', from 65 SIGNOR records and 59 papers. Three exp
+m:proclaim	59	benchmark.proclaim.subset.papers	value	int			form ``A directly activates B'', from 65 SIGNOR records and 59 papers. Three experts in molecular or c
+m:proclaim	35	benchmark.proclaim.subset.records_supported	value	int			bel is their majority vote, with disagreements adjudicated (35 records true, 30 false). We left out th
+m:proclaim	30	benchmark.proclaim.subset.records_not_supported	value	int			rity vote, with disagreements adjudicated (35 records true, 30 false). We left out the 6 statements wh
+m:proclaim	6	benchmark.proclaim.subset.left_out	value	int			ts adjudicated (35 records true, 30 false). We left out the 6 statements whose paper or protein pair
+m:proclaim	95	errors.proclaim.glide.optimized.right.all.n	value	int			tein pair is in our SIGNOR training half and kept the other 95 (37 true and 58 false, from 55 papers).
+m:proclaim	37	errors.proclaim.statements.true_statements	value	int			pair is in our SIGNOR training half and kept the other 95 (37 true and 58 false, from 55 papers).
+m:proclaim	58	errors.proclaim.statements.false_statements	value	int			our SIGNOR training half and kept the other 95 (37 true and 58 false, from 55 papers).
+m:proclaim	55	errors.proclaim.papers.all	value	int			ning half and kept the other 95 (37 true and 58 false, from 55 papers).
+m:folds	1					label: fold number (folds 1--3)	nd those with the same protein pair, in either order. Folds 1 -- 3 are the training set and folds 4 -
+m:folds	3					label: fold number (folds 1--3)	ose with the same protein pair, in either order. Folds 1 -- 3 are the training set and folds 4 -- 5 t
+m:folds	4					label: fold number (folds 4--5)	n either order. Folds 1 -- 3 are the training set and folds 4 -- 5 the validation set (Supplementary
+m:folds	5					label: fold number (folds 4--5)	her order. Folds 1 -- 3 are the training set and folds 4 -- 5 the validation set (Supplementary Fig.
+m:folds	6	benchmark.signor.train.pairs_in_two_folds	value	int			e kept together, as a decoy takes the fold of its paper, so 6 pairs occur in two folds, 4 of them in
+m:folds	4	benchmark.signor.train.pairs_in_both_sets	value	int			takes the fold of its paper, so 6 pairs occur in two folds, 4 of them in both sets.
+m:statements	500	settings.texts.min_words	value	int			open-access full text in Europe PMC with a body of at least 500 words, that body and the legends of its
+m:statements	43	benchmark.signor.train.with_fulltext.share	value	pct0			words, that body and the legends of its figures and tables (43\% of SIGNOR and 17\% of connectomeDB202
+m:statements	17	benchmark.cdb.train.with_fulltext.share	value	pct0			d the legends of its figures and tables (43\% of SIGNOR and 17\% of connectomeDB2025 training statemen
+m:statements	120,000	settings.evidence.max_characters	value	int			kers, and is cut at the end where the evidence would exceed 120,000 characters (one training statement).
+m:passages	2,000	settings.passages.budget_tokens	value	int			st score down, skipping any that would bring the total over 2,000 tokens as the decision model counts the
+m:model	27	external.glide.parameters_billion	value	int			, revision \texttt{d199b6d}, Fastino Community License) , a 27-billion-parameter model. We chose it be
+m:model	40,000	settings.input_limit.glide	value	int			n NVIDIA H200 GPUs. The server rejects requests longer than 40,000 tokens, so the evidence is kept within
+m:model	120,000	settings.evidence.max_characters	value	int			s longer than 40,000 tokens, so the evidence is kept within 120,000 characters (section ). The server scor
+m:model	16	settings.glide.max_batch	value	int			hin 120,000 characters (section ). The server scores up to 16 requests that arrive together, and the
+m:model	73	batching.both.glide.all.unchanged	value	pct0			y on the others scored with it. Scored again one at a time, 73\% of the 7,904 probabilities of the tra
+m:model	7,904	batching.both.glide.all.probabilities	value	int			ers scored with it. Scored again one at a time, 73\% of the 7,904 probabilities of the training halves (e
+m:model	0.07	batching.both.glide.all.bound	value	dec2			th benchmarks) were unchanged and none changed by more than 0.07; 18 verdicts changed (0.2\%), all withi
+m:model	18	batching.both.glide.all.verdicts_changed	value	int			chmarks) were unchanged and none changed by more than 0.07; 18 verdicts changed (0.2\%), all within 0.
+m:model	0.2	batching.both.glide.all.verdicts_changed.share	value	pct1			ed and none changed by more than 0.07; 18 verdicts changed (0.2\%), all within 0.07 of the threshold, a
+m:model	0.07	batching.both.glide.all.bound	value	dec2			by more than 0.07; 18 verdicts changed (0.2\%), all within 0.07 of the threshold, and no prompt's accur
+m:model	0.2	batching.both.glide.all.max_accuracy_moved	value	pct1_abs			the threshold, and no prompt's accuracy moved by more than 0.2 points. Sent one at a time, 500 repeate
+m:model	500	batching.both.glide.all.repeated	value	int			accuracy moved by more than 0.2 points. Sent one at a time, 500 repeated requests returned identical pr
+m:others	27	external.mammoth.parameters_billion	value	int			Two other open-weight decision models of 27 billion parameters take the same reques
+m:others	1					name: mammoth-1	els of 27 billion parameters take the same request: mammoth-1 (\texttt{baselabs/mammoth-1}, revision
+m:others	1					name: baselabs/mammoth-1	take the same request: mammoth-1 (\texttt{baselabs/mammoth-1}, revision \texttt{61cec44}, MIT and Ap
+m:others	2.0					name: Apache-2.0 licence	elabs/mammoth-1}, revision \texttt{61cec44}, MIT and Apache-2.0 licences) and pplx-decider-v1.1 (\text
+m:others	2.0					name: Apache-2.0 licence	er-\allowbreak v1.1-27b}, revision \texttt{14c9d90}, Apache-2.0 licence) . We ran them on the test halv
+m:others	16,384	settings.input_limit.mammoth	value	int			The two models accept shorter requests than GLiDE (16,384 tokens for mammoth-1 and 8,192 for pplx
+m:others	1					name: mammoth-1	cept shorter requests than GLiDE (16,384 tokens for mammoth-1 and 8,192 for pplx-decider-v1.1, agains
+m:others	8,192	settings.input_limit.pplx	value	int			horter requests than GLiDE (16,384 tokens for mammoth-1 and 8,192 for pplx-decider-v1.1, against 40,000).
+m:others	40,000	settings.input_limit.glide	value	int			kens for mammoth-1 and 8,192 for pplx-decider-v1.1, against 40,000). For longer requests, we cut the full
+m:prompts	0.5	settings.thresholds.glide.t05	value	s2			ilities take a limited set of values, so a score of exactly 0.5 occurs (36 of its 7,706 answers in the
+m:prompts	36	models.both.glide.all.p_half	value	int			a limited set of values, so a score of exactly 0.5 occurs (36 of its 7,706 answers in the test run an
+m:prompts	7,706	models.both.glide.all.answers	value	int			set of values, so a score of exactly 0.5 occurs (36 of its 7,706 answers in the test run and the abstrac
+m:loop	5.5					name: Claude Opus 5.5	Claude Opus 5.5, run as an agent in Claude Code, built
+m:loop	95					label: 95% level of the keep rule's one-sided lower bound	hich the agent never saw, and kept the fix if the one-sided 95\% lower bound of the paired gain in acc
+m:models	5.5					name: Claude Opus 5.5	Claude Opus 5.5 and GPT-6.1 sol were given the plain qu
+m:models	6.1					name: GPT-6.1 sol	Claude Opus 5.5 and GPT-6.1 sol were given the plain question and t
+m:models	64,000	settings.language_models.output_limit	value	int			ompt, at reasoning effort xhigh and with an output limit of 64,000 tokens. GLM-5.3 was given the optimised
+m:models	5.3					name: GLM-5.3	effort xhigh and with an output limit of 64,000 tokens. GLM-5.3 was given the optimised prompt, and on
+m:models	0					definition: temperature of the GLM-5.3 requests (verifier/language_models.py; no settings key)	and on ProClaim-eval also the plain question at temperature 0 and maximum reasoning effort, with the
+m:evaluation	95					label: 95% interval level	Unless stated otherwise, intervals are 95\% percentile intervals from 2,000 boots
+m:evaluation	2,000	settings.bootstrap.resamples	value	int			ted otherwise, intervals are 95\% percentile intervals from 2,000 bootstrap resamples of papers, paired f
+m:evaluation	1,811	confidence.all.statements	value	int			We analysed confidence over 1,811 statements, those of ProClaim-eval and
+m:evaluation	1					definition: confidence of a rejection, 1 - P(supported)	s that verdict: P(supported) for an accepted statement and $1-$P(supported) for a rejected one. For c
+m:evaluation	0.5	settings.calibration.edge0	value	s2			grouped verdicts by confidence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and d
+m:evaluation	0.6	settings.calibration.edge1	value	s2			ped verdicts by confidence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew e
+m:evaluation	0.7	settings.calibration.edge2	value	s2			erdicts by confidence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew each b
+m:evaluation	0.8	settings.calibration.edge3	value	s2			ts by confidence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew each bin wi
+m:evaluation	0.9	settings.calibration.edge4	value	s2			confidence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew each bin with at
+m:evaluation	0.95	settings.calibration.edge5	value	s2			idence into six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew each bin with at least
+m:evaluation	1	settings.calibration.edge6	value	s2			o six bins with edges at 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, and 1, and drew each bin with at least five v
+m:evaluation	0.5	settings.calibration.edge0	value	s2			at go against the model's own probability (confidence below 0.5) form a bin of their own. Statements a
+m:costtime	10 November 2026	dates.prices	value	date_text			tokens of its test request times the model's list price on 10 November 2026, without batch or caching discounts. We
+m:costtime	0.04	cost.price.glide.input	value	dec2			tokens our servers counted, at its maker's API price of US\$0.04 per million . For the language models,
+m:costtime	4	cost.price.claude.input	value	usd0			put and output tokens, with reasoning billed as output: US\$4 and US\$20 for Claude Opus 5.5, US\$2 a
+m:costtime	20	cost.price.claude.output	value	usd0			tput tokens, with reasoning billed as output: US\$4 and US\$20 for Claude Opus 5.5, US\$2 and US\$10 f
+m:costtime	5.5					name: Claude Opus 5.5	easoning billed as output: US\$4 and US\$20 for Claude Opus 5.5, US\$2 and US\$10 for GPT-6.1 sol (stan
+m:costtime	2	cost.price.sol.input	value	usd0			billed as output: US\$4 and US\$20 for Claude Opus 5.5, US\$2 and US\$10 for GPT-6.1 sol (standard ti
+m:costtime	10	cost.price.sol.output	value	usd0			output: US\$4 and US\$20 for Claude Opus 5.5, US\$2 and US\$10 for GPT-6.1 sol (standard tier), and US
+m:costtime	6.1					name: GPT-6.1 sol	$4 and US\$20 for Claude Opus 5.5, US\$2 and US\$10 for GPT-6.1 sol (standard tier), and US\$1.40 and U
+m:costtime	1.40	cost.price.glm.input	value	dec2			, US\$2 and US\$10 for GPT-6.1 sol (standard tier), and US\$1.40 and US\$4.40 for GLM-5.3. The input tok
+m:costtime	4.40	cost.price.glm.output	value	dec2			S\$10 for GPT-6.1 sol (standard tier), and US\$1.40 and US\$4.40 for GLM-5.3. The input tokens of the re
+m:costtime	5.3					name: GLM-5.3	-6.1 sol (standard tier), and US\$1.40 and US\$4.40 for GLM-5.3. The input tokens of the requests Claud
+m:costtime	5.5					name: Claude Opus 5.5	0 for GLM-5.3. The input tokens of the requests Claude Opus 5.5 refused with the optimised prompt are t
+m:costtime	6.1					name: GPT-6.1 sol	sted and timed with the optimised prompt. In Fig. a,b, GPT-6.1 sol and Claude Opus 5.5 are shown on Pr
+m:costtime	5.5					name: Claude Opus 5.5	optimised prompt. In Fig. a,b, GPT-6.1 sol and Claude Opus 5.5 are shown on ProClaim-eval with the pla
+m:costtime	9,900	cost.both.sol.plain.usd_per_million	value	usd_k			text; with it, the two cost more over both test halves: US\$9,900 and US\$29,192 per million statements,
+m:costtime	29,192	cost.both.claude.plain.usd_per_million	value	usd_k			the two cost more over both test halves: US\$9,900 and US\$29,192 per million statements, against US\$6,7
+m:costtime	6,722	cost.both.sol.optimized.usd_per_million	value	usd_k			S\$9,900 and US\$29,192 per million statements, against US\$6,722 and US\$23,350.
+m:costtime	23,350	cost.both.claude.optimized.usd_per_million	value	usd_k			S\$29,192 per million statements, against US\$6,722 and US\$23,350.
+m:costtime	6.1					name: GPT-6.1 sol	tored answers. The decision model ran on one local GPU; GPT-6.1 sol ran on Amazon Bedrock, Claude Opus
+m:costtime	5.5					name: Claude Opus 5.5	e local GPU; GPT-6.1 sol ran on Amazon Bedrock, Claude Opus 5.5 on Amazon Bedrock through the gateway,
+m:costtime	5.3					name: GLM-5.3	ude Opus 5.5 on Amazon Bedrock through the gateway, and GLM-5.3 on a server shared with other users. \e
+m:costtime	100	time.signor.glide.optimized.statements	value	int			her users. \emph{Latency.} We sent a fixed random sample of 100 statements from each benchmark's test h
+m:costtime	6.1					name: GPT-6.1 sol	time includes every attempt, except for two requests of GPT-6.1 sol whose failed attempt was not timed.
+m:costtime	16	time.both.glide.optimized.throughput.workers	value	int			ent the statements of each test set in a random order, with 16 requests always awaiting a reply, for 1
+m:costtime	10	time.both.glide.optimized.throughput.minutes	value	int			random order, with 16 requests always awaiting a reply, for 10 minutes or until every statement had be
+m:sample	2,945	indra.sample.eligible_genes	value	int			pplementary Note ), and ten genes drawn at random from the 2,945 other approved protein-coding genes tha
+m:sample	10	settings.indra.min_curated_partners	value	int			oved protein-coding genes that OmniPath pairs with at least 10 curated partners (genes or complexes; s
+m:sample	1					name: NKX6-1	complexes; section ): HOXA1, UCP3, AQP4, PCK2, MMP7, NKX6-1, JAK3, CXCL16, FOXC2, and IL31.
+m:indra	100	settings.indra.evidence_limit	value	int			(INDRA statements) in which the gene takes part, with up to 100 pieces of evidence each (PLN on 29 Octo
+m:indra	29 October 2026	dates.indra.pln	value	date_text			takes part, with up to 100 pieces of evidence each (PLN on 29 October 2026, the ten other genes on 11 November 202
+m:indra	11 November 2026	dates.indra.sampled_genes	value	date_text			idence each (PLN on 29 October 2026, the ten other genes on 11 November 2026). We kept only text-mined evidence and,
+m:indra	10	settings.indra.max_sentences	value	int			ly text-mined evidence and, for each interaction, the first 10 sentences that INDRA lists, and counted
+m:facts	20	settings.indra.similar_papers	value	int			ng use the name for it; \emph{similar papers} state how the 20 papers most similar to the paper, among
+m:partners	158	indra.genes.partners	lo	int			other HGNC genes and FamPlex families in its interactions (158 to 823 per gene). We call a pair curate
+m:partners	823	indra.genes.partners	hi	int			HGNC genes and FamPlex families in its interactions (158 to 823 per gene). We call a pair curated if Om
+m:partners	11 November 2026	dates.omnipath	value	date_text			per gene). We call a pair curated if OmniPath (retrieved on 11 November 2026) has it from a source other than text m
+m:partners	20	settings.indra.max_pairs_per_paper	value	int			cites a small-scale study for it, a paper cited for at most 20 pairs; OmniPath has 74,416 such pairs,
+m:partners	74,416	indra.omnipath.curated_pairs	value	int			dy for it, a paper cited for at most 20 pairs; OmniPath has 74,416 such pairs, with 352,326 citations of s
+m:partners	352,326	indra.omnipath.curated_references	value	int			for at most 20 pairs; OmniPath has 74,416 such pairs, with 352,326 citations of such studies. An interacti
+m:review	50	indra.review.top_per_gene	value	int			For each of the eleven genes, we took the 50 new interactions with the highest belie
+m:review	30	indra.review.per_pool	value	int			nteractions. A domain expert reviewed two random samples of 30 of these 550: one from the 180 whose de
+m:review	550	indra.review.pool.all	value	int			A domain expert reviewed two random samples of 30 of these 550: one from the 180 whose decision-model
+m:review	180	indra.review.pool.low	value	int			eviewed two random samples of 30 of these 550: one from the 180 whose decision-model probability is bel
+m:review	0.5	settings.indra.accept	value	s2			one from the 180 whose decision-model probability is below 0.5, and one from the other 370 (Supplement
+m:review	370	indra.review.pool.high	value	int			sion-model probability is below 0.5, and one from the other 370 (Supplementary Note gives each sample
+m:review	180	indra.review.pool.low	value	int			action is weighted by the inverse of its sampling fraction (180/30 or 370/30), and 95\% intervals come
+m:review	30	indra.review.per_pool	value	int			on is weighted by the inverse of its sampling fraction (180/30 or 370/30), and 95\% intervals come fro
+m:review	370	indra.review.pool.high	value	int			weighted by the inverse of its sampling fraction (180/30 or 370/30), and 95\% intervals come from 2,000
+m:review	30	indra.review.per_pool	value	int			hted by the inverse of its sampling fraction (180/30 or 370/30), and 95\% intervals come from 2,000 bo
+m:review	95					label: 95% interval level	he inverse of its sampling fraction (180/30 or 370/30), and 95\% intervals come from 2,000 bootstrap r
+m:review	2,000	settings.indra.review_resamples	value	int			g fraction (180/30 or 370/30), and 95\% intervals come from 2,000 bootstrap resamples within each sample.
+data_availability	4.0					name: CC BY-NC 4.0 licence	derived from SIGNOR or connectomeDB2025 are under CC BY-NC 4.0, the others under CC BY 4.0. Paper text
+data_availability	4.0					name: CC BY 4.0 licence	ectomeDB2025 are under CC BY-NC 4.0, the others under CC BY 4.0. Paper texts and INDRA's evidence sente
+sn:background	37	benchmark.cdb.sources.pairs_not_supported_share	value	pct0			-- receptor collections, they found no primary evidence for 37\% of the pairs these listed (16 -- 50\%
+sn:background	16	benchmark.cdb.sources.pairs_not_supported_share.per_collection	lo	pct0			und no primary evidence for 37\% of the pairs these listed (16 -- 50\% per collection), more than 2,90
+sn:background	50	benchmark.cdb.sources.pairs_not_supported_share.per_collection	hi	pct0			primary evidence for 37\% of the pairs these listed (16 -- 50\% per collection), more than 2,900 dist
+sn:background	2,900	external.cdb.no_primary_evidence_pairs	value	int			e pairs these listed (16 -- 50\% per collection), more than 2,900 distinct pairs in all .
+sn:background	29	external.indra.abstracts_million	value	s2			ly. INDRA , for example, has run several readers over about 29 million PubMed abstracts and 11 million
+sn:background	11	external.indra.fulltexts_million	value	s2			several readers over about 29 million PubMed abstracts and 11 million full-text articles and assembl
+sn:models	1					name: mammoth-1	over a model's input limit were cut to fit ( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and
+sn:models	46	decision_models.signor.mammoth.plain.cut.statements	value	int			r a model's input limit were cut to fit ( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28
+sn:models	74	decision_models.signor.mammoth.guideline.cut.statements	value	int			el's input limit were cut to fit ( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28 of the
+sn:models	370	decision_models.signor.mammoth.plain.cut.of_with_fulltext	value	int			limit were cut to fit ( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28 of the 144 connect
+sn:models	25	decision_models.cdb.mammoth.plain.cut.statements	value	int			to fit ( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28 of the 144 connectomeDB2025 test
+sn:models	28	decision_models.cdb.mammoth.guideline.cut.statements	value	int			( ): for mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28 of the 144 connectomeDB2025 test statem
+sn:models	144	decision_models.cdb.mammoth.plain.cut.of_with_fulltext	value	int			mammoth-1, 46 and 74 of the 370 SIGNOR and 25 and 28 of the 144 connectomeDB2025 test statements with a
+sn:models	79	decision_models.both.mammoth.all.cut.median_kept	lo	pct0			ments with a full text (median share of the full text kept, 79 -- 85\%); for pplx-decider-v1.1, 320 an
+sn:models	85	decision_models.both.mammoth.all.cut.median_kept	hi	pct0			with a full text (median share of the full text kept, 79 -- 85\%); for pplx-decider-v1.1, 320 and 344,
+sn:models	320	decision_models.signor.pplx.plain.cut.statements	value	int			of the full text kept, 79 -- 85\%); for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%).
+sn:models	344	decision_models.signor.pplx.guideline.cut.statements	value	int			full text kept, 79 -- 85\%); for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%). For pplx
+sn:models	108	decision_models.cdb.pplx.plain.cut.statements	value	int			kept, 79 -- 85\%); for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%). For pplx-decider-
+sn:models	113	decision_models.cdb.pplx.guideline.cut.statements	value	int			9 -- 85\%); for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%). For pplx-decider-v1.1 the
+sn:models	45	decision_models.both.pplx.all.cut.median_kept	lo	pct0			85\%); for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%). For pplx-decider-v1.1 these i
+sn:models	57	decision_models.both.pplx.all.cut.median_kept	hi	pct0			for pplx-decider-v1.1, 320 and 344, and 108 and 113 (45 -- 57\%). For pplx-decider-v1.1 these include
+sn:models	36	decision_models.both.pplx.all.cut.legends_cut	value	int			8 and 113 (45 -- 57\%). For pplx-decider-v1.1 these include 36 requests from which the whole full text
+sn:models	10	decision_models.signor.pplx.plain.cut.legends_cut	value	int			le full text was removed and the legends shortened (SIGNOR, 10 with the plain question and 16 with the
+sn:models	16	decision_models.signor.pplx.guideline.cut.legends_cut	value	int			e legends shortened (SIGNOR, 10 with the plain question and 16 with the guideline prompt; connectomeDB
+sn:models	4	decision_models.cdb.pplx.plain.cut.legends_cut	value	int			uestion and 16 with the guideline prompt; connectomeDB2025, 4 and 6).
+sn:models	6	decision_models.cdb.pplx.guideline.cut.legends_cut	value	int			n and 16 with the guideline prompt; connectomeDB2025, 4 and 6).
+sn:models	1					name: mammoth-1	mammoth-1 was 1.9 -- 3.1 points more accurate tha
+sn:models	1.9	decision_models.signor.mammoth.all.diff_vs_glide	lo	pct1_abs			mammoth-1 was 1.9 -- 3.1 points more accurate than GLiDE
+sn:models	3.1	decision_models.signor.mammoth.all.diff_vs_glide	hi	pct1_abs			mammoth-1 was 1.9 -- 3.1 points more accurate than GLiDE with ea
+sn:models	0.9	decision_models.cdb.mammoth.all.diff_vs_glide	hi	pct1_abs			ore accurate than GLiDE with each SIGNOR prompt, and within 0.9 points of it on connectomeDB2025; pplx-
+sn:models	0.6	decision_models.signor.pplx.all.diff_vs_glide	lo	pct1_abs			nts of it on connectomeDB2025; pplx-decider-v1.1 was within 0.6 points on SIGNOR and 1.1 -- 1.9 points
+sn:models	1.1	decision_models.cdb.pplx.all.diff_vs_glide	hi	pct1_abs			2025; pplx-decider-v1.1 was within 0.6 points on SIGNOR and 1.1 -- 1.9 points lower on connectomeDB2025
+sn:models	1.9	decision_models.cdb.pplx.all.diff_vs_glide	lo	pct1_abs			plx-decider-v1.1 was within 0.6 points on SIGNOR and 1.1 -- 1.9 points lower on connectomeDB2025 (Suppl
+sn:models	89	decision_models.both.mammoth.all.same_verdict	lo	pct0			plementary Table ). Each gave the same verdict as GLiDE on 89 -- 96\% of the statements, depending on
+sn:models	96	decision_models.both.pplx.all.same_verdict	hi	pct0			tary Table ). Each gave the same verdict as GLiDE on 89 -- 96\% of the statements, depending on the p
+sn:models	2.5	steps.signor.glide.primary.diff	value	pct1_abs			IGNOR, the optimised prompt's gain over the plain question, 2.5 points (0.4 -- 4.5) with GLiDE, was 2.9
+sn:models	0.4	steps.signor.glide.primary.diff	ci_lo	pct1			ptimised prompt's gain over the plain question, 2.5 points (0.4 -- 4.5) with GLiDE, was 2.9 points (1.0
+sn:models	4.5	steps.signor.glide.primary.diff	ci_hi	pct1			d prompt's gain over the plain question, 2.5 points (0.4 -- 4.5) with GLiDE, was 2.9 points (1.0 -- 4.8
+sn:models	2.9	steps.signor.mammoth.primary.diff	value	pct1_abs			the plain question, 2.5 points (0.4 -- 4.5) with GLiDE, was 2.9 points (1.0 -- 4.8) with mammoth-1 and
+sn:models	1.0	steps.signor.mammoth.primary.diff	ci_lo	pct1			estion, 2.5 points (0.4 -- 4.5) with GLiDE, was 2.9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (
+sn:models	4.8	steps.signor.mammoth.primary.diff	ci_hi	pct1			2.5 points (0.4 -- 4.5) with GLiDE, was 2.9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (0.0 --
+sn:models	1					name: mammoth-1	- 4.5) with GLiDE, was 2.9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (0.0 -- 4.5) with pplx-d
+sn:models	2.3	steps.signor.pplx.primary.diff	value	pct1_abs			with GLiDE, was 2.9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (0.0 -- 4.5) with pplx-decider-v
+sn:models	0.0	steps.signor.pplx.primary.diff	ci_lo	pct1			was 2.9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (0.0 -- 4.5) with pplx-decider-v1.1. Over th
+sn:models	4.5	steps.signor.pplx.primary.diff	ci_hi	pct1			9 points (1.0 -- 4.8) with mammoth-1 and 2.3 points (0.0 -- 4.5) with pplx-decider-v1.1. Over the whole
+sn:models	1.4	steps.cdb.glide.paper.diff	value	pct1_abs			alf, reading the paper instead of the abstract alone gained 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2
+sn:models	0.5	steps.cdb.glide.paper.diff	ci_lo	pct1			the paper instead of the abstract alone gained 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to
+sn:models	2.3	steps.cdb.glide.paper.diff	ci_hi	pct1			per instead of the abstract alone gained 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) an
+sn:models	0.2	steps.cdb.mammoth.paper.diff	value	pct1_abs			stract alone gained 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6)
+sn:models	$-0.9	steps.cdb.mammoth.paper.diff	ci_lo	pct1			t alone gained 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6) with t
+sn:models	1.4	steps.cdb.mammoth.paper.diff	ci_hi	pct1			ined 1.4 points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6) with the other
+sn:models	0.6	steps.cdb.pplx.paper.diff	value	pct1_abs			points (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6) with the other two. Wit
+sn:models	$-0.6	steps.cdb.pplx.paper.diff	ci_lo	pct1			s (0.5 -- 2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6) with the other two. With mammo
+sn:models	1.6	steps.cdb.pplx.paper.diff	ci_hi	pct1			2.3) with GLiDE, but 0.2 ($-0.9$ to 1.4) and 0.6 ($-0.6$ to 1.6) with the other two. With mammoth-1 on
+sn:models	1					name: mammoth-1	4) and 0.6 ($-0.6$ to 1.6) with the other two. With mammoth-1 on connectomeDB2025, MedCPT passages sc
+sn:models	0.6	steps.cdb.mammoth.passages.diff	value	pct1_abs			With mammoth-1 on connectomeDB2025, MedCPT passages scored 0.6 points below the full text ($-1.1$ to $
+sn:models	$-1.1	steps.cdb.mammoth.passages.diff	ci_lo	pct1			025, MedCPT passages scored 0.6 points below the full text ($-1.1$ to $-0.1$), where the other two models
+sn:models	$-0.1	steps.cdb.mammoth.passages.diff	ci_hi	pct1			T passages scored 0.6 points below the full text ($-1.1$ to $-0.1$), where the other two models showed no
+sn:models	1					name: mammoth-1	On calibration, the model cards say that mammoth-1 was trained with cross-entropy plus a B
+sn:models	1.009	external.pplx.temperature	value	dec3			, and that pplx-decider-v1.1 applies one saved temperature (1.009) to its probabilities; GLiDE's card doe
+sn:signor	95	errors.proclaim.statements.all	value	int			, and what the full text adds need more statements than the 95 of ProClaim-eval, and more full texts,
+sn:signor	4 November 2026					provenance: the date of SIGNOR's export, data/signor/SOURCE.md (with its SHA-256)	\emph{Curated relations.} From SIGNOR's causal export of 4 November 2026 ( ), we took the 25,014 relations betwe
+sn:signor	25,014	benchmark.signor.construction.relations	value	int			SIGNOR's causal export of 4 November 2026 ( ), we took the 25,014 relations between two human proteins th
+sn:signor	22,856	benchmark.signor.construction.primary.relations	value	int			apted from the paper, that supports the relation. Of these, 22,856 come from papers that Europe PMC lists
+sn:signor	22,735	benchmark.signor.construction.ranked	value	int			nts, editorials, letters, errata, and retracted papers, and 22,735 of those have a mechanism and effect th
+sn:signor	1,200	benchmark.signor.construction.passed	value	int			\emph{True statements.} We chose 1,200 relations, one per paper. Realistic fal
+sn:signor	5.5					name: Claude Sonnet 5.5	lack what the curator read. A language model (Claude Sonnet 5.5) therefore checked that this text holds
+sn:signor	1,200	benchmark.signor.construction.passed	value	int			xt names at least two other SIGNOR proteins, and stopped at 1,200 (2,302 checked). The evidence was in th
+sn:signor	2,302	benchmark.signor.construction.checked	value	int			s at least two other SIGNOR proteins, and stopped at 1,200 (2,302 checked). The evidence was in the abstr
+sn:signor	814	benchmark.signor.construction.evidence_in.abstract	value	int			1,200 (2,302 checked). The evidence was in the abstract for 814 relations and in the full text for 386.
+sn:signor	386	benchmark.signor.construction.evidence_in.fulltext	value	int			in the abstract for 814 relations and in the full text for 386.
+sn:signor	1,200	benchmark.signor.construction.passed	value	int			\emph{Training and test halves.} We split the 1,200 papers at random into 700 training and
+sn:signor	700	benchmark.signor.construction.papers_chosen.train	value	int			and test halves.} We split the 1,200 papers at random into 700 training and 500 test papers, keeping p
+sn:signor	500	benchmark.signor.construction.papers_chosen.test	value	int			} We split the 1,200 papers at random into 700 training and 500 test papers, keeping papers whose SIGNO
+sn:signor	5.5					name: Claude Opus 5.5	t reading the paper. Instead, a language model (Claude Opus 5.5) wrote one false statement, a decoy, fr
+sn:signor	4					name: Gemini 4 Argon	rue by a SIGNOR relation. A model of another family (Gemini 4 Argon), shown only the decoy and the te
+sn:signor	166	benchmark.signor.construction.left_out	value	int			\emph{Final sets.} We left out 166 papers: those whose true statement was
+sn:signor	613	benchmark.signor.construction.with_decoy.train	value	int			a protein pair with a training statement. The benchmark has 613 training and 421 test papers, each with
+sn:signor	421	benchmark.signor.construction.with_decoy.test	value	int			th a training statement. The benchmark has 613 training and 421 test papers, each with one true stateme
+r:models	6.1					name: GPT-6.1 sol	On the two re-curations (Fig. a), GPT-6.1 sol's accuracy minus the decision model
+r:models	2.1	models.proclaim.sol.plain.diff_vs_glide	value	pct1_abs			a), GPT-6.1 sol's accuracy minus the decision model's was 2.1 points on ProClaim-eval ($-7.0$ to 11.2
+r:models	$-7.0	models.proclaim.sol.plain.diff_vs_glide	ci_lo	pct1			minus the decision model's was 2.1 points on ProClaim-eval ($-7.0$ to 11.2) and 0.8 points on connectomeD
+r:models	11.2	models.proclaim.sol.plain.diff_vs_glide	ci_hi	pct1			decision model's was 2.1 points on ProClaim-eval ($-7.0$ to 11.2) and 0.8 points on connectomeDB2025 ($-
+r:models	0.8	models.cdb.sol.optimized.diff_vs_glide	value	pct1_abs			odel's was 2.1 points on ProClaim-eval ($-7.0$ to 11.2) and 0.8 points on connectomeDB2025 ($-1.8$ to 3
+r:models	$-1.8	models.cdb.sol.optimized.diff_vs_glide	ci_lo	pct1			m-eval ($-7.0$ to 11.2) and 0.8 points on connectomeDB2025 ($-1.8$ to 3.4): neither interval excludes zer
+r:models	3.4	models.cdb.sol.optimized.diff_vs_glide	ci_hi	pct1			7.0$ to 11.2) and 0.8 points on connectomeDB2025 ($-1.8$ to 3.4): neither interval excludes zero, and w
+r:models	95	errors.proclaim.statements.all	value	int			5 ($-1.8$ to 3.4): neither interval excludes zero, and with 95 statements the first is wide (paired di
+r:models	1.4	models.signor.all.optimized.accuracy_spread	value	pct1_abs			false statements are synthetic, the four models were within 1.4 points of each other with the optimised
+r:models	6.1					name: GPT-6.1 sol	rompt (Supplementary Table ). With the plain question, GPT-6.1 sol reached 91.3\% there (89.5 -- 93.1)
+r:models	91.3	models.signor.sol.plain.accuracy	value	pct1			tary Table ). With the plain question, GPT-6.1 sol reached 91.3\% there (89.5 -- 93.1), 2.7 points abov
+r:models	89.5	models.signor.sol.plain.accuracy	ci_lo	pct1			With the plain question, GPT-6.1 sol reached 91.3\% there (89.5 -- 93.1), 2.7 points above the decision
+r:models	93.1	models.signor.sol.plain.accuracy	ci_hi	pct1			e plain question, GPT-6.1 sol reached 91.3\% there (89.5 -- 93.1), 2.7 points above the decision model w
+r:models	2.7	models.signor.sol.plain.diff_vs_glide	value	pct1_abs			question, GPT-6.1 sol reached 91.3\% there (89.5 -- 93.1), 2.7 points above the decision model with th
+r:models	0.5	models.signor.sol.plain.diff_vs_glide	ci_lo	pct1			points above the decision model with the optimised prompt (0.5 -- 5.1; Supplementary Table ).
+r:models	5.1	models.signor.sol.plain.diff_vs_glide	ci_hi	pct1			above the decision model with the optimised prompt (0.5 -- 5.1; Supplementary Table ).
+r:models	5.5					name: Claude Opus 5.5	Claude Opus 5.5 and GLM-5.3 cost up to US\$36,327 per m
+r:models	5.3					name: GLM-5.3	Claude Opus 5.5 and GLM-5.3 cost up to US\$36,327 per million state
+r:models	36,327	cost.both.glm.optimized.usd_per_million	value	usd_k			Claude Opus 5.5 and GLM-5.3 cost up to US\$36,327 per million statements and took up to 6
+r:models	6.9	time.both.claude.optimized.median_s	value	s2			cost up to US\$36,327 per million statements and took up to 6.9 seconds per statement, so the three lan
+r:models	87	cost.both.sol.optimized.multiple_of_glide	value	times0			.9 seconds per statement, so the three language models cost 87 to 469 times as much as the decision mo
+r:models	469	cost.both.glm.optimized.multiple_of_glide	value	times0			onds per statement, so the three language models cost 87 to 469 times as much as the decision model and
+r:models	17	time.both.sol.optimized.multiple_of_glide	value	times0			cost 87 to 469 times as much as the decision model and took 17 to 31 times as long (Fig. a,b; Supplem
+r:models	31	time.both.claude.optimized.multiple_of_glide	value	times0			7 to 469 times as much as the decision model and took 17 to 31 times as long (Fig. a,b; Supplementary
+r:models	5.5					name: Claude Opus 5.5	pplementary Fig. ). With the optimised prompt, Claude Opus 5.5 left 66 SIGNOR and 218 connectomeDB2025
+r:models	66	models.signor.claude.optimized.unanswered	value	int			ry Fig. ). With the optimised prompt, Claude Opus 5.5 left 66 SIGNOR and 218 connectomeDB2025 test st
+r:models	218	models.cdb.claude.optimized.unanswered	value	int			th the optimised prompt, Claude Opus 5.5 left 66 SIGNOR and 218 connectomeDB2025 test statements unansw
+r:models	32	models.signor.claude.optimized.unanswered_true	value	int			d 218 connectomeDB2025 test statements unanswered, of which 32 and 128 were true; GLM-5.3 left 44 and
+r:models	128	models.cdb.claude.optimized.unanswered_true	value	int			onnectomeDB2025 test statements unanswered, of which 32 and 128 were true; GLM-5.3 left 44 and 59, of w
+r:models	5.3					name: GLM-5.3	t statements unanswered, of which 32 and 128 were true; GLM-5.3 left 44 and 59, of which 38 and 37 were
+r:models	44	models.signor.glm.optimized.unanswered	value	int			nts unanswered, of which 32 and 128 were true; GLM-5.3 left 44 and 59, of which 38 and 37 were true. T
+r:models	59	models.cdb.glm.optimized.unanswered	value	int			nswered, of which 32 and 128 were true; GLM-5.3 left 44 and 59, of which 38 and 37 were true. These co
+r:models	38	models.signor.glm.optimized.unanswered_true	value	int			hich 32 and 128 were true; GLM-5.3 left 44 and 59, of which 38 and 37 were true. These count as wrong
+r:models	37	models.cdb.glm.optimized.unanswered_true	value	int			and 128 were true; GLM-5.3 left 44 and 59, of which 38 and 37 were true. These count as wrong in ever
+r:models	5.5					name: Claude Opus 5.5	be a random sample of the benchmark. On these, Claude Opus 5.5 was correct on 96.0\% (SIGNOR, 776 stat
+r:models	96.0	models.signor.claude.optimized.accuracy_answered	value	pct1			of the benchmark. On these, Claude Opus 5.5 was correct on 96.0\% (SIGNOR, 776 statements) and 86.6\% (
+r:models	776	models.signor.claude.optimized.n_answered	value	int			k. On these, Claude Opus 5.5 was correct on 96.0\% (SIGNOR, 776 statements) and 86.6\% (connectomeDB202
+r:models	86.6	models.cdb.claude.optimized.accuracy_answered	value	pct1			Opus 5.5 was correct on 96.0\% (SIGNOR, 776 statements) and 86.6\% (connectomeDB2025, 656), against 88.5
+r:models	656	models.cdb.claude.optimized.n_answered	value	int			.0\% (SIGNOR, 776 statements) and 86.6\% (connectomeDB2025, 656), against 88.5\% and 86.3\% for the dec
+r:models	88.5	models.signor.claude.optimized.accuracy_answered.glide_same_statements	value	pct1			776 statements) and 86.6\% (connectomeDB2025, 656), against 88.5\% and 86.3\% for the decision model; GL
+r:models	86.3	models.cdb.claude.optimized.accuracy_answered.glide_same_statements	value	pct1			nts) and 86.6\% (connectomeDB2025, 656), against 88.5\% and 86.3\% for the decision model; GLM-5.3 was c
+r:models	5.3					name: GLM-5.3	656), against 88.5\% and 86.3\% for the decision model; GLM-5.3 was correct on 92.9\% (798) and 87.9\%
+r:models	92.9	models.signor.glm.optimized.accuracy_answered	value	pct1			% and 86.3\% for the decision model; GLM-5.3 was correct on 92.9\% (798) and 87.9\% (815), against 89.3\
+r:models	798	models.signor.glm.optimized.n_answered	value	int			.3\% for the decision model; GLM-5.3 was correct on 92.9\% (798) and 87.9\% (815), against 89.3\% and 8
+r:models	87.9	models.cdb.glm.optimized.accuracy_answered	value	pct1			the decision model; GLM-5.3 was correct on 92.9\% (798) and 87.9\% (815), against 89.3\% and 85.8\%. Bri
+r:models	815	models.cdb.glm.optimized.n_answered	value	int			sion model; GLM-5.3 was correct on 92.9\% (798) and 87.9\% (815), against 89.3\% and 85.8\%. Brier scor
+r:models	89.3	models.signor.glm.optimized.accuracy_answered.glide_same_statements	value	pct1			M-5.3 was correct on 92.9\% (798) and 87.9\% (815), against 89.3\% and 85.8\%. Brier scores (summed over
+r:models	85.8	models.cdb.glm.optimized.accuracy_answered.glide_same_statements	value	pct1			orrect on 92.9\% (798) and 87.9\% (815), against 89.3\% and 85.8\%. Brier scores (summed over the two an
+r:models	0					definition: Brier score range, from 0	and 85.8\%. Brier scores (summed over the two answers, from 0 to 2) were 0.089 against 0.168 and 0.18
+r:models	2					definition: Brier score range, to 2	5.8\%. Brier scores (summed over the two answers, from 0 to 2) were 0.089 against 0.168 and 0.188 aga
+r:models	0.089	models.signor.claude.optimized.brier_answered	value	dec3			rier scores (summed over the two answers, from 0 to 2) were 0.089 against 0.168 and 0.188 against 0.215 f
+r:models	0.168	models.signor.claude.optimized.brier_answered.glide_same_statements	value	dec3			ummed over the two answers, from 0 to 2) were 0.089 against 0.168 and 0.188 against 0.215 for Claude Opus
+r:models	0.188	models.cdb.claude.optimized.brier_answered	value	dec3			the two answers, from 0 to 2) were 0.089 against 0.168 and 0.188 against 0.215 for Claude Opus 5.5, and
+r:models	0.215	models.cdb.claude.optimized.brier_answered.glide_same_statements	value	dec3			rs, from 0 to 2) were 0.089 against 0.168 and 0.188 against 0.215 for Claude Opus 5.5, and 0.135 against
+r:models	5.5					name: Claude Opus 5.5	0.089 against 0.168 and 0.188 against 0.215 for Claude Opus 5.5, and 0.135 against 0.157 and 0.203 agai
+r:models	0.135	models.signor.glm.optimized.brier_answered	value	dec3			inst 0.168 and 0.188 against 0.215 for Claude Opus 5.5, and 0.135 against 0.157 and 0.203 against 0.220 f
+r:models	0.157	models.signor.glm.optimized.brier_answered.glide_same_statements	value	dec3			0.188 against 0.215 for Claude Opus 5.5, and 0.135 against 0.157 and 0.203 against 0.220 for GLM-5.3. Th
+r:models	0.203	models.cdb.glm.optimized.brier_answered	value	dec3			inst 0.215 for Claude Opus 5.5, and 0.135 against 0.157 and 0.203 against 0.220 for GLM-5.3. The 95\% int
+r:models	0.220	models.cdb.glm.optimized.brier_answered.glide_same_statements	value	dec3			Claude Opus 5.5, and 0.135 against 0.157 and 0.203 against 0.220 for GLM-5.3. The 95\% interval of the d
+r:models	5.3					name: GLM-5.3	.5, and 0.135 against 0.157 and 0.203 against 0.220 for GLM-5.3. The 95\% interval of the difference ex
+r:models	95					label: the 95 of a 95% interval (confidence level; no settings key)	.135 against 0.157 and 0.203 against 0.220 for GLM-5.3. The 95\% interval of the difference excludes z
+r:models	5.5					name: Claude Opus 5.5	terval of the difference excludes zero only for Claude Opus 5.5 on SIGNOR ($-0.080$, $-0.103$ to $-0.05
+r:models	$-0.080	models.signor.claude.optimized.brier_answered.diff_vs_glide	value	sdec3			ifference excludes zero only for Claude Opus 5.5 on SIGNOR ($-0.080$, $-0.103$ to $-0.057$); the other thre
+r:models	$-0.103	models.signor.claude.optimized.brier_answered.diff_vs_glide	ci_lo	dec3			excludes zero only for Claude Opus 5.5 on SIGNOR ($-0.080$, $-0.103$ to $-0.057$); the other three differen
+r:models	$-0.057	models.signor.claude.optimized.brier_answered.diff_vs_glide	ci_hi	dec3			o only for Claude Opus 5.5 on SIGNOR ($-0.080$, $-0.103$ to $-0.057$); the other three differences were $-0
+r:models	$-0.027	models.cdb.claude.optimized.brier_answered.diff_vs_glide	value	sdec3			0$, $-0.103$ to $-0.057$); the other three differences were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052
+r:models	$-0.056	models.cdb.claude.optimized.brier_answered.diff_vs_glide	ci_lo	dec3			3$ to $-0.057$); the other three differences were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008
+r:models	0.002	models.cdb.claude.optimized.brier_answered.diff_vs_glide	ci_hi	dec3			7$); the other three differences were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0
+r:models	$-0.022	models.signor.glm.optimized.brier_answered.diff_vs_glide	value	sdec3			other three differences were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0
+r:models	$-0.052	models.signor.glm.optimized.brier_answered.diff_vs_glide	ci_lo	dec3			ee differences were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0.049$ to 0
+r:models	0.008	models.signor.glm.optimized.brier_answered.diff_vs_glide	ci_hi	dec3			es were $-0.027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0.049$ to 0.013). Sup
+r:models	$-0.017	models.cdb.glm.optimized.brier_answered.diff_vs_glide	value	sdec3			027$ ($-0.056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0.049$ to 0.013). Supplementary Fig
+r:models	$-0.049	models.cdb.glm.optimized.brier_answered.diff_vs_glide	ci_lo	dec3			056$ to 0.002), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0.049$ to 0.013). Supplementary Fig. compar
+r:models	0.013	models.cdb.glm.optimized.brier_answered.diff_vs_glide	ci_hi	dec3			2), $-0.022$ ($-0.052$ to 0.008), and $-0.017$ ($-0.049$ to 0.013). Supplementary Fig. compares all fou
+r:models	5.5					name: Claude Opus 5.5	g. compares all four models on the statements Claude Opus 5.5 answered. On ProClaim-eval, Claude Opus
+r:models	5.5					name: Claude Opus 5.5	nts Claude Opus 5.5 answered. On ProClaim-eval, Claude Opus 5.5 left 8 statements unanswered with the p
+r:models	8	models.proclaim.claude.plain.unanswered	value	int			e Opus 5.5 answered. On ProClaim-eval, Claude Opus 5.5 left 8 statements unanswered with the plain qu
+r:models	3	models.proclaim.claude.plain.unanswered_true	value	int			s 5.5 left 8 statements unanswered with the plain question (3 of them true) and GLM-5.3 8 with the op
+r:models	5.3					name: GLM-5.3	unanswered with the plain question (3 of them true) and GLM-5.3 8 with the optimised prompt (6 true); e
+r:models	8	models.proclaim.glm.optimized.unanswered	value	int			swered with the plain question (3 of them true) and GLM-5.3 8 with the optimised prompt (6 true); eac
+r:models	6	models.proclaim.glm.optimized.unanswered_true	value	int			n (3 of them true) and GLM-5.3 8 with the optimised prompt (6 true); each was correct on 79.3\% of th
+r:models	79.3	models.proclaim.claude.plain.accuracy_answered	value	pct1			3 8 with the optimised prompt (6 true); each was correct on 79.3\% of the 87 it answered, against 80.5\%
+r:models	87	models.proclaim.claude.plain.n_answered	value	int			ptimised prompt (6 true); each was correct on 79.3\% of the 87 it answered, against 80.5\% for the dec
+r:models	80.5	models.proclaim.claude.plain.accuracy_answered.glide_same_statements	value	pct1			; each was correct on 79.3\% of the 87 it answered, against 80.5\% for the decision model on the same st
+r:models	104	cost.signor.glide.optimized.usd_per_million	value	usd_k			chmark, the optimised prompt on the decision model cost US\$104 (100 -- 108) per million SIGNOR and US\
+r:models	100	cost.signor.glide.optimized.usd_per_million	ci_lo	usd_k			k, the optimised prompt on the decision model cost US\$104 (100 -- 108) per million SIGNOR and US\$52 (
+r:models	108	cost.signor.glide.optimized.usd_per_million	ci_hi	usd_k			optimised prompt on the decision model cost US\$104 (100 -- 108) per million SIGNOR and US\$52 (50 -- 5
+r:models	52	cost.cdb.glide.optimized.usd_per_million	value	usd_k			model cost US\$104 (100 -- 108) per million SIGNOR and US\$52 (50 -- 55) per million connectomeDB2025
+r:models	50	cost.cdb.glide.optimized.usd_per_million	ci_lo	usd_k			el cost US\$104 (100 -- 108) per million SIGNOR and US\$52 (50 -- 55) per million connectomeDB2025 sta
+r:models	55	cost.cdb.glide.optimized.usd_per_million	ci_hi	usd_k			t US\$104 (100 -- 108) per million SIGNOR and US\$52 (50 -- 55) per million connectomeDB2025 statement
+r:models	5.3					name: GLM-5.3	(50 -- 55) per million connectomeDB2025 statements, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$3
+r:models	37,200	cost.signor.glm.optimized.usd_per_million	value	usd_100			5) per million connectomeDB2025 statements, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,5
+r:models	32,400	cost.signor.glm.optimized.usd_per_million	ci_lo	usd_100			illion connectomeDB2025 statements, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,500 -- 40
+r:models	42,200	cost.signor.glm.optimized.usd_per_million	ci_hi	usd_100			nectomeDB2025 statements, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,500 -- 40,500). A r
+r:models	35,500	cost.cdb.glm.optimized.usd_per_million	value	usd_100			atements, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,500 -- 40,500). A request left unan
+r:models	30,500	cost.cdb.glm.optimized.usd_per_million	ci_lo	usd_100			, and GLM-5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,500 -- 40,500). A request left unanswered i
+r:models	40,500	cost.cdb.glm.optimized.usd_per_million	ci_hi	usd_100			5.3 US\$37,200 (32,400 -- 42,200) and US\$35,500 (30,500 -- 40,500). A request left unanswered is not stor
+r:models	5.5					name: Claude Opus 5.5	re those its record states or, for the requests Claude Opus 5.5 refused with the optimised prompt, thos
+r:models	5.3					name: GLM-5.3	tegories, and the test runs did not store the category. GLM-5.3's reasoning is counted in its output to
+r:models	64,000	settings.language_models.output_limit	value	int			counted in its output tokens, and a reply that reached the 64,000-token output limit while reasoning is b
+r:models	64,000	settings.language_models.output_limit	value	int			the 64,000-token output limit while reasoning is billed as 64,000 output tokens. Of GLM-5.3's cost over b
+r:models	5.3					name: GLM-5.3	t while reasoning is billed as 64,000 output tokens. Of GLM-5.3's cost over both test halves, 54\% is t
+r:models	54	cost.both.glm.optimized.share_capped_replies	value	pct0			000 output tokens. Of GLM-5.3's cost over both test halves, 54\% is the replies that reached the limit
+r:models	39	cost.both.glm.optimized.share_reasoning_answered	value	pct0			test halves, 54\% is the replies that reached the limit and 39\% the reasoning of the answered replies
+r:models	13,300	time.both.glide.optimized.throughput.per_hour	value	int_100			With the optimised prompt the decision model's capacity was 13,300 statements per hour, within 5\% of the
+r:models	5					bound: a limit the text states; time.both.glide.optimized.capacity_over_inverse_mean is 96%, within it	ion model's capacity was 13,300 statements per hour, within 5\% of the inverse of its mean time per s
+r:confidence	6.1					name: GPT-6.1 sol	ision model's calibration error on the same statements. GPT-6.1 sol's error was ten times the decision
+r:confidence	5.5					name: Claude Opus 5.5	s error was ten times the decision model's, and Claude Opus 5.5 was underconfident. Over all 1,811 stat
+r:confidence	1,811	confidence.all.statements	value	int			n model's, and Claude Opus 5.5 was underconfident. Over all 1,811 statements, 62\% of the decision model'
+r:confidence	62	confidence.all.glide.optimized.right_below_0_7	value	pct0			ude Opus 5.5 was underconfident. Over all 1,811 statements, 62\% of the decision model's verdicts with
+r:confidence	0.5	settings.calibration.edge0	value	s2			of the decision model's verdicts with a confidence between 0.5 and 0.7 were correct. On connectomeDB20
+r:confidence	0.7	settings.confidence.low	value	s2			decision model's verdicts with a confidence between 0.5 and 0.7 were correct. On connectomeDB2025, its
+r:confidence	0.92	confidence.cdb.glide.optimized.median_both_right	value	dec2			ere correct. On connectomeDB2025, its median confidence was 0.92 where it and GPT-6.1 sol were both corr
+r:confidence	6.1					name: GPT-6.1 sol	tomeDB2025, its median confidence was 0.92 where it and GPT-6.1 sol were both correct and fell to 0.73
+r:confidence	0.73	confidence.cdb.glide.optimized.median_only_sol_right	value	dec2			0.92 where it and GPT-6.1 sol were both correct and fell to 0.73 -- 0.78 where they disagreed or were bo
+r:confidence	0.78	confidence.cdb.glide.optimized.median_both_wrong	value	dec2			re it and GPT-6.1 sol were both correct and fell to 0.73 -- 0.78 where they disagreed or were both wrong
+r:confidence	6.1					name: GPT-6.1 sol	o 0.73 -- 0.78 where they disagreed or were both wrong; GPT-6.1 sol's was 0.95 or higher in every group
+r:confidence	0.95	confidence.cdb.sol.optimized.median_only_glide_right	value	dec2			where they disagreed or were both wrong; GPT-6.1 sol's was 0.95 or higher in every group (Fig. d).
+r:confidence	6.1					name: GPT-6.1 sol	GPT-6.1 sol's probabilities still ranked statem
+r:confidence	0.99	settings.thresholds.sol	value	s2			pting only the statements it gave a probability of at least 0.99 raised the share of true statements amo
+r:confidence	89.5	thresholds.cdb.sol.optimized.verdict.precision	value	pct1			ue statements among those accepted on connectomeDB2025 from 89.5\% to 96.1\%, while keeping 62\% of the
+r:confidence	96.1	thresholds.cdb.sol.optimized.t099.precision	value	pct1			nts among those accepted on connectomeDB2025 from 89.5\% to 96.1\%, while keeping 62\% of the true state
+r:confidence	62	thresholds.cdb.sol.optimized.t099.true_kept	value	pct0			ed on connectomeDB2025 from 89.5\% to 96.1\%, while keeping 62\% of the true statements (Supplementary
+r:confidence	6.1					name: GPT-6.1 sol	h a threshold has to be found on labelled data, because GPT-6.1 sol's stated probabilities overstate it
+r:confidence	99	decision_models.both.mammoth.optimized.confidence.right_095	value	pct0			th their accuracy: over the test halves of both benchmarks, 99\% of the verdicts of mammoth-1 and 96\%
+r:confidence	1					name: mammoth-1	halves of both benchmarks, 99\% of the verdicts of mammoth-1 and 96\% of those of pplx-decider-v1.1
+r:confidence	96	decision_models.both.pplx.optimized.confidence.right_095	value	pct0			s of both benchmarks, 99\% of the verdicts of mammoth-1 and 96\% of those of pplx-decider-v1.1 with a
+r:confidence	0.95	settings.confidence.high	value	s2			of those of pplx-decider-v1.1 with a confidence of at least 0.95 were correct, against 64\% and 55\% of
+r:confidence	64	decision_models.both.mammoth.optimized.confidence.right_below_07	value	pct0			.1 with a confidence of at least 0.95 were correct, against 64\% and 55\% of those below 0.7. The mean
+r:confidence	55	decision_models.both.pplx.optimized.confidence.right_below_07	value	pct0			confidence of at least 0.95 were correct, against 64\% and 55\% of those below 0.7. The mean confiden
+r:confidence	0.7	settings.confidence.low	value	s2			ast 0.95 were correct, against 64\% and 55\% of those below 0.7. The mean confidence of mammoth-1 was 0
+r:confidence	1					name: mammoth-1	and 55\% of those below 0.7. The mean confidence of mammoth-1 was 0.84 against an accuracy of 88\% (s
+r:confidence	0.84	decision_models.both.mammoth.optimized.confidence.mean_confidence	value	dec2			\% of those below 0.7. The mean confidence of mammoth-1 was 0.84 against an accuracy of 88\% (slightly u
+r:confidence	88	decision_models.both.mammoth.optimized.confidence.accuracy	value	pct0			ean confidence of mammoth-1 was 0.84 against an accuracy of 88\% (slightly underconfident), and that o
+r:confidence	0.90	decision_models.both.pplx.optimized.confidence.mean_confidence	value	dec2			slightly underconfident), and that of pplx-decider-v1.1 was 0.90 against 85\% (overconfident), whereas G
+r:confidence	85	decision_models.both.pplx.optimized.confidence.accuracy	value	pct0			rconfident), and that of pplx-decider-v1.1 was 0.90 against 85\% (overconfident), whereas GLiDE's 0.85
+r:confidence	0.85	decision_models.both.glide.optimized.confidence.mean_confidence	value	dec2			v1.1 was 0.90 against 85\% (overconfident), whereas GLiDE's 0.85 was close to its 87\% on the same state
+r:confidence	87	decision_models.both.glide.optimized.confidence.accuracy	value	pct0			85\% (overconfident), whereas GLiDE's 0.85 was close to its 87\% on the same statements (Supplementary
+r:confidence	6.1					name: GPT-6.1 sol	\emph{The decision model and GPT-6.1 sol} (Supplementary Fig. c). The two m
+r:confidence	84	confidence.signor.both.optimized.agreement.all.same_verdict.share	value	pct0			lementary Fig. c). The two models gave the same verdict on 84\% of the test statements of each benchm
+r:confidence	6.1					name: GPT-6.1 sol	rdict on 84\% of the test statements of each benchmark. GPT-6.1 sol was the stricter of the two: it rej
+r:confidence	6.1					name: GPT-6.1 sol	its threshold raised to keep as many true statements as GPT-6.1 sol kept, the decision model's accepted
+r:confidence	97.5	thresholds.signor.glide.optimized.precision_at_sol_true_kept	value	pct1			6.1 sol kept, the decision model's accepted statements were 97.5\% true on SIGNOR and 86.7\% on connecto
+r:confidence	86.7	thresholds.cdb.glide.optimized.precision_at_sol_true_kept	value	pct1			model's accepted statements were 97.5\% true on SIGNOR and 86.7\% on connectomeDB2025, against 99.4\% a
+r:confidence	99.4	thresholds.signor.sol.optimized.verdict.precision	value	pct1			.5\% true on SIGNOR and 86.7\% on connectomeDB2025, against 99.4\% and 89.5\% for GPT-6.1 sol.
+r:confidence	89.5	thresholds.cdb.sol.optimized.verdict.precision	value	pct1			n SIGNOR and 86.7\% on connectomeDB2025, against 99.4\% and 89.5\% for GPT-6.1 sol.
+r:confidence	6.1					name: GPT-6.1 sol	.7\% on connectomeDB2025, against 99.4\% and 89.5\% for GPT-6.1 sol.
+r:thresholds	0.5	settings.thresholds.glide.t05	value	s2			y true one, and can set the threshold on P(supported) above 0.5. How much this helps depends on how wel
+r:thresholds	6.1					name: GPT-6.1 sol	ements are curators' rejections, the decision model and GPT-6.1 sol ranked them about equally well by t
+r:thresholds	0.917	thresholds.cdb.glide.optimized.auprc_rejection	value	dec3			ell by the area under the precision -- recall curve (AUPRC, 0.917 and 0.922), although GPT-6.1 sol's rece
+r:thresholds	0.922	thresholds.cdb.sol.optimized.auprc_rejection	value	dec3			area under the precision -- recall curve (AUPRC, 0.917 and 0.922), although GPT-6.1 sol's receiver opera
+r:thresholds	6.1					name: GPT-6.1 sol	sion -- recall curve (AUPRC, 0.917 and 0.922), although GPT-6.1 sol's receiver operating characteristic
+r:thresholds	0.936	thresholds.cdb.sol.optimized.auroc	value	dec3			rating characteristic (ROC) curve lay slightly higher (area 0.936 against 0.915; Supplementary Fig. a,b;
+r:thresholds	0.915	thresholds.cdb.glide.optimized.auroc	value	dec3			eristic (ROC) curve lay slightly higher (area 0.936 against 0.915; Supplementary Fig. a,b; Supplementary
+r:thresholds	5.3					name: GLM-5.3	0.915; Supplementary Fig. a,b; Supplementary Table ). GLM-5.3 (AUPRC 0.796) and Claude Opus 5.5 (0.51
+r:thresholds	0.796	thresholds.cdb.glm.optimized.auprc_rejection	value	dec3			lementary Fig. a,b; Supplementary Table ). GLM-5.3 (AUPRC 0.796) and Claude Opus 5.5 (0.516) ranked the
+r:thresholds	5.5					name: Claude Opus 5.5	pplementary Table ). GLM-5.3 (AUPRC 0.796) and Claude Opus 5.5 (0.516) ranked them worse, because the
+r:thresholds	0.516	thresholds.cdb.claude.optimized.auprc_rejection	value	dec3			entary Table ). GLM-5.3 (AUPRC 0.796) and Claude Opus 5.5 (0.516) ranked them worse, because the stateme
+r:thresholds	0.5	settings.thresholds.glide.t05	value	s2			removed more false statements, at the cost of true ones. At 0.5, it rejected 85\% of the false statemen
+r:thresholds	85	thresholds.cdb.glide.optimized.false_rejected.t05	value	pct0			e statements, at the cost of true ones. At 0.5, it rejected 85\% of the false statements and 16\% of t
+r:thresholds	16	thresholds.cdb.glide.optimized.verdict.true_rejected	value	pct0			ones. At 0.5, it rejected 85\% of the false statements and 16\% of the true ones; at 0.8, it rejected
+r:thresholds	0.8	settings.thresholds.glide.t08	value	s2			85\% of the false statements and 16\% of the true ones; at 0.8, it rejected 95\% and 42\%. The stateme
+r:thresholds	95	thresholds.cdb.glide.optimized.false_rejected.t08	value	pct0			e statements and 16\% of the true ones; at 0.8, it rejected 95\% and 42\%. The statements it accepted
+r:thresholds	42	thresholds.cdb.glide.optimized.true_rejected.t08	value	pct0			nts and 16\% of the true ones; at 0.8, it rejected 95\% and 42\%. The statements it accepted were then
+r:thresholds	92	thresholds.cdb.glide.optimized.t08.precision	value	pct0			ejected 95\% and 42\%. The statements it accepted were then 92\% true, against 85\% at 0.5; at 0.9 the
+r:thresholds	85	thresholds.cdb.glide.optimized.t05.precision	value	pct0			\%. The statements it accepted were then 92\% true, against 85\% at 0.5; at 0.9 they were 98\% true, a
+r:thresholds	0.5	settings.thresholds.glide.t05	value	s2			statements it accepted were then 92\% true, against 85\% at 0.5; at 0.9 they were 98\% true, although o
+r:thresholds	0.9	settings.thresholds.glide.t09	value	s2			ts it accepted were then 92\% true, against 85\% at 0.5; at 0.9 they were 98\% true, although only 32\%
+r:thresholds	98	thresholds.cdb.glide.optimized.t09.precision	value	pct0			were then 92\% true, against 85\% at 0.5; at 0.9 they were 98\% true, although only 32\% of the true
+r:thresholds	32	thresholds.cdb.glide.optimized.t09.true_kept	value	pct0			inst 85\% at 0.5; at 0.9 they were 98\% true, although only 32\% of the true statements were kept (Sup
+r:thresholds	0.7	settings.thresholds.glide.t07	value	s2			ere kept (Supplementary Fig. b). On SIGNOR, a threshold of 0.7 raised the share of true statements amo
+r:thresholds	93	thresholds.signor.glide.optimized.t05.precision	value	pct0			ised the share of true statements among those accepted from 93\% to 98\%, while keeping 73\% of the tr
+r:thresholds	98	thresholds.signor.glide.optimized.t07.precision	value	pct0			share of true statements among those accepted from 93\% to 98\%, while keeping 73\% of the true state
+r:thresholds	73	thresholds.signor.glide.optimized.t07.true_kept	value	pct0			ments among those accepted from 93\% to 98\%, while keeping 73\% of the true statements (Supplementary
+r:thresholds	0.929	thresholds.cdb.mammoth.optimized.auprc_rejection	value	dec3			they ranked false statements about as well as GLiDE (AUPRC 0.929 for mammoth-1 and 0.909 for pplx-decide
+r:thresholds	1					name: mammoth-1	statements about as well as GLiDE (AUPRC 0.929 for mammoth-1 and 0.909 for pplx-decider-v1.1, agains
+r:thresholds	0.909	thresholds.cdb.pplx.optimized.auprc_rejection	value	dec3			ments about as well as GLiDE (AUPRC 0.929 for mammoth-1 and 0.909 for pplx-decider-v1.1, against 0.917),
+r:thresholds	0.917	thresholds.cdb.glide.optimized.auprc_rejection	value	dec3			.929 for mammoth-1 and 0.909 for pplx-decider-v1.1, against 0.917), and a threshold of 0.8 raised the sha
+r:thresholds	0.8	settings.thresholds.glide.t08	value	s2			9 for pplx-decider-v1.1, against 0.917), and a threshold of 0.8 raised the share of true statements amo
+r:thresholds	83	thresholds.cdb.mammoth.optimized.accepted_true.t05	value	pct0			ised the share of true statements among those accepted from 83\% to 93\% for mammoth-1 and from 82\% t
+r:thresholds	93	thresholds.cdb.mammoth.optimized.accepted_true.t08	value	pct0			share of true statements among those accepted from 83\% to 93\% for mammoth-1 and from 82\% to 88\% f
+r:thresholds	1					name: mammoth-1	atements among those accepted from 83\% to 93\% for mammoth-1 and from 82\% to 88\% for pplx-decider-
+r:thresholds	82	thresholds.cdb.pplx.optimized.accepted_true.t05	value	pct0			ong those accepted from 83\% to 93\% for mammoth-1 and from 82\% to 88\% for pplx-decider-v1.1, while
+r:thresholds	88	thresholds.cdb.pplx.optimized.accepted_true.t08	value	pct0			e accepted from 83\% to 93\% for mammoth-1 and from 82\% to 88\% for pplx-decider-v1.1, while keeping
+r:thresholds	55	thresholds.cdb.mammoth.optimized.true_kept.t08	value	pct0			and from 82\% to 88\% for pplx-decider-v1.1, while keeping 55\% and 72\% of the true statements (Supp
+r:thresholds	72	thresholds.cdb.pplx.optimized.true_kept.t08	value	pct0			82\% to 88\% for pplx-decider-v1.1, while keeping 55\% and 72\% of the true statements (Supplementary
+r:steps	1					name: mammoth-1	behind each change. The two other decision models (mammoth-1 and pplx-decider-v1.1 ) showed the sam
+r:steps	19	errors.proclaim.glide.guideline.right.true_statements.k	value	int			he evidence is weaker. On ProClaim-eval, the model accepted 19 of the 37 true statements where it had
+r:steps	37	errors.proclaim.statements.true_statements	value	int			e is weaker. On ProClaim-eval, the model accepted 19 of the 37 true statements where it had accepted 1
+r:steps	13	errors.proclaim.glide.plain.right.true_statements.k	value	int			accepted 19 of the 37 true statements where it had accepted 13 (Supplementary Table ), but with 95 st
+r:steps	95	errors.proclaim.statements.all	value	int			where it had accepted 13 (Supplementary Table ), but with 95 statements the interval of the gain inc
+r:steps	4	errors.proclaim.statements.with_fulltext	value	int			trieved passages changed no verdict on ProClaim-eval, where 4 statements have a full text. With the o
+r:steps	88.7	steps.signor.glide.optimized_fulltext.accuracy	value	pct1			ll available text of the SIGNOR test half ( ), accuracy was 88.7\% with all available text and 88.6\% wi
+r:steps	88.6	steps.signor.glide.optimized_again.accuracy	value	pct1			t half ( ), accuracy was 88.7\% with all available text and 88.6\% with the passages (interval of the di
+r:steps	$-1.1	steps.signor.glide.optimized_again.diff	ci_lo	pct1			xt and 88.6\% with the passages (interval of the difference $-1.1$ to 0.8). For the guideline prompt on b
+r:steps	0.8	steps.signor.glide.optimized_again.diff	ci_hi	pct1			6\% with the passages (interval of the difference $-1.1$ to 0.8). For the guideline prompt on both test
+r:steps	190	cost.both.glide.guideline.usd_per_million	value	usd_k			e passages lowered the cost per million statements from US\$190 to US\$76 (Supplementary Table ), and
+r:steps	76	cost.both.glide.guideline_passages.usd_per_million	value	usd_k			lowered the cost per million statements from US\$190 to US\$76 (Supplementary Table ), and on one H20
+r:steps	13,600	time.both.glide.guideline_passages.throughput.per_hour	value	int_100			le ), and on one H200 GPU the decision model checked about 13,600 statements per hour against 5,000, not
+r:steps	5,000	time.both.glide.guideline.throughput.per_hour	value	int_100			sion model checked about 13,600 statements per hour against 5,000, not counting the time to retrieve the
+r:steps	168	errors.signor.glide.guideline_passages.binding.training_half.binding.n	value	int			inferred from the role the paper gives the binding. Of the 168 bindings (SIGNOR's mechanism ``physical
+r:steps	613	errors.signor.train.true_statements	value	int			ngs (SIGNOR's mechanism ``physical association'') among the 613 true statements of the SIGNOR training
+r:steps	87	errors.signor.glide.guideline_passages.binding.training_half.binding.accepted	value	int			ning half, the guideline prompt on MedCPT passages accepted 87 (52\%) and the optimised prompt 135 (80
+r:steps	52	errors.signor.glide.guideline_passages.binding.training_half.binding.share	value	pct0			half, the guideline prompt on MedCPT passages accepted 87 (52\%) and the optimised prompt 135 (80\%);
+r:steps	135	errors.signor.glide.optimized.binding.training_half.binding.accepted	value	int			MedCPT passages accepted 87 (52\%) and the optimised prompt 135 (80\%); of the 445 other true statement
+r:steps	80	errors.signor.glide.optimized.binding.training_half.binding.share	value	pct0			T passages accepted 87 (52\%) and the optimised prompt 135 (80\%); of the 445 other true statements, i
+r:steps	445	errors.signor.glide.guideline_passages.binding.training_half.other.n	value	int			epted 87 (52\%) and the optimised prompt 135 (80\%); of the 445 other true statements, it accepted 376
+r:steps	376	errors.signor.glide.guideline_passages.binding.training_half.other.accepted	value	int			t 135 (80\%); of the 445 other true statements, it accepted 376 (84\%) and 383 (86\%). On connectomeDB2
+r:steps	84	errors.signor.glide.guideline_passages.binding.training_half.other.share	value	pct0			(80\%); of the 445 other true statements, it accepted 376 (84\%) and 383 (86\%). On connectomeDB2025,
+r:steps	383	errors.signor.glide.optimized.binding.training_half.other.accepted	value	int			f the 445 other true statements, it accepted 376 (84\%) and 383 (86\%). On connectomeDB2025, none of th
+r:steps	86	errors.signor.glide.optimized.binding.training_half.other.share	value	pct0			445 other true statements, it accepted 376 (84\%) and 383 (86\%). On connectomeDB2025, none of the th
+r:steps	1.0	steps.cdb.glide.tested_fix.diff	value	pct1_abs			the test half, the fix with the largest validation gain was 1.0 point less accurate than the guideline
+r:steps	$-2.4	steps.cdb.glide.tested_fix.diff	ci_lo	pct1			prompt with retrieved passages asked again in the same run ($-2.4$ to 0.3), which agrees with the decisio
+r:steps	0.3	steps.cdb.glide.tested_fix.diff	ci_hi	pct1			h retrieved passages asked again in the same run ($-2.4$ to 0.3), which agrees with the decision not to
+sn:prompts	23	prompts.signor.guideline.lines	value	int			full\_text}, and \texttt{figure\_legends}. The question has 23 lines, numbered here (21 rules, besides
+sn:prompts	21	prompts.signor.guideline.rules	value	int			figure\_legends}. The question has 23 lines, numbered here (21 rules, besides line 1, the question its
+sn:prompts	1					label: line 1 of the SIGNOR guideline prompt (the question itself)	uestion has 23 lines, numbered here (21 rules, besides line 1, the question itself, and line 4, which
+sn:prompts	4					label: line 4 of the SIGNOR guideline prompt (how the statements are worded)	re (21 rules, besides line 1, the question itself, and line 4, which describes how our statements are
+sn:prompts	12					prompt: SIGNOR rule-source annotation of line 13 (kind: 'scope, as line 12')	ation regulation NO''. Kind: verbatim + fit (scope, as line 12).}
+sn:prompts	1					prompt: SIGNOR rule-source annotation of line 22 (manual's evidence type '1)')	\textit{Source: Type of evidence accepted: ``1) Experimental evidence of the effect of
+sn:prompts	2					prompt: SIGNOR rule-source annotation of line 22 (manual's evidence type '2)')	idence of the effect of the regulator on the target \ldots\ 2) Discussion in a review about the effec
+sn:prompts	3					prompt: SIGNOR rule-source annotation of line 23 (manual's evidence type '3)')	ted: ``The types of evidence are ranked as follows: \ldots\ 3) Causal effects mentioned en passant wi
+sn:prompts	15	prompts.cdb.guideline.lines	value	int			5 guideline prompt.} Fields as for SIGNOR. The question has 15 lines; after each line, in italics, its
+sn:prompts	1					label: Supplementary Table 1 of the connectomeDB2025 paper (source §2)	categories and curator comments of its Supplementary Table 1, with the number of rejected interactio
+sn:prompts	2015					name: the connectomeDB 2015 paper (source §4)	s in parentheses; \S3, the connectomeDB2020 paper; \S4, the 2015 paper.
+sn:prompts	2929					prompt: connectomeDB2025 rule-source annotation of line 2 (§2 'No primary evidence' count)	n provides primary evidence''; \S2 ``No primary evidence'' (2929). Kind: verbatim (``itself'' from ``a s
+sn:prompts	154					prompt: connectomeDB2025 rule-source annotation of line 4 (§2 'High throughput' count)	approached with caution''; \S2 comment ``High throughput'' (154) under ``No primary literature support'
+sn:prompts	2025					prompt: connectomeDB2025 rule-source annotation of line 6 ('2025 paper')	\textit{Source: \S1 (background, 2025 paper): ``ligand -- receptor interactio
+sn:prompts	191					prompt: connectomeDB2025 rule-source annotation of line 6 (§2 'Not a ligand-receptor pair' count)	eceptor relationship''; \S2 ``Not a ligand-receptor pair'' (191); \S4 ``not a genuine ligand or recepto
+sn:prompts	289					prompt: connectomeDB2025 rule-source annotation of line 8 (§2 'Intracellular interaction' count)	\textit{Source: \S2 comment ``Intracellular interaction'' (289) under ``Not a ligand-receptor pair'';
+sn:prompts	64					prompt: connectomeDB2025 rule-source annotation of line 9 (§2 'In-cis interaction' count)	\textit{Source: \S2 comment ``In-cis interaction'' (64) under ``Not a ligand-receptor pair'';
+sn:prompts	25					prompt: connectomeDB2025 rule-source annotation of line 10 (§2 'Not a protein-protein interaction' count)	gands''; \S2 comment ``Not a protein-protein interaction'' (25). Kind: verbatim (scope) + reading (``m
+sn:prompts	15					prompt: connectomeDB2025 rule-source annotation of line 11 (§2 'Wrong direction' count)	irectional interactions''; \S2 comment ``Wrong direction'' (15). Kind: reading. Stated (directional mo
+sn:prompts	2020					prompt: connectomeDB2025 rule-source annotation of line 13 ('§3 (2020)')	into simplex pairs'' and the TNFSF13:TNFSF13B example; \S3 (2020) excluded heteromers. Kind: verbatim +
+sn:prompts	2025					prompt: connectomeDB2025 rule-source annotation of line 13 ('Stated (2025)')	atim + reading (after the colon, from the example). Stated (2025).}
+sn:prompts	1199					prompt: connectomeDB2025 rule-source annotation of line 14 (quoted '1199 pairs')	``retaining only those derived from vertebrate species''; ``1199 pairs were supported by cross-species e
+sn:prompts	3550					prompt: connectomeDB2025 rule-source annotation of line 14 (quoted '3550 human ortholog pairs')	ere supported by cross-species experiments''; ``anchored to 3550 human ortholog pairs and 29 mouse-speci
+sn:prompts	29					prompt: connectomeDB2025 rule-source annotation of line 14 (quoted '29 mouse-specific pairs')	experiments''; ``anchored to 3550 human ortholog pairs and 29 mouse-specific pairs''. Kind: verbatim
+sn:prompts	4					prompt: connectomeDB2025 rule-source annotation of line 15 (§2 'Wrong gene symbol' count)	correct gene symbols''; \S2 comments ``Wrong gene symbol'' (4), ``Old paper without gene symbol'' (18
+sn:prompts	18					prompt: connectomeDB2025 rule-source annotation of line 15 (§2 'Old paper without gene symbol' count)	Wrong gene symbol'' (4), ``Old paper without gene symbol'' (18). Kind: reading. Stated (reason) + infe
+sn:prompts	23	prompts.signor.guideline.lines	value	int			ith one further line at the end of the question, after line 23: the \texttt{rule} of fix X1, which the
+sn:prompts	40					prompt: fix X1 record, errors field (prompts/signor/fix_X1.yaml)	\texttt{errors:} about 40 of the 116 errors on folds 1-3 (47 fals
+sn:prompts	116					prompt: fix X1 record, errors field (prompts/signor/fix_X1.yaml)	\texttt{errors:} about 40 of the 116 errors on folds 1-3 (47 false REFUTE on
+sn:prompts	1					prompt: fix X1 record, errors field, 'folds 1-3' (prompts/signor/fix_X1.yaml)	\texttt{errors:} about 40 of the 116 errors on folds 1-3 (47 false REFUTE on physical associat
+sn:prompts	3					prompt: fix X1 record, errors field, 'folds 1-3' (prompts/signor/fix_X1.yaml)	\texttt{errors:} about 40 of the 116 errors on folds 1-3 (47 false REFUTE on physical associatio
+sn:prompts	47					prompt: fix X1 record, errors field (prompts/signor/fix_X1.yaml)	\texttt{errors:} about 40 of the 116 errors on folds 1-3 (47 false REFUTE on physical association, m
+sn:prompts	30					prompt: fix X1 record, expected field (prompts/signor/fix_X1.yaml)	REFUTEs on `binds' claims with up-regulating effects (about 30-40) and some with down-regulating or st
+sn:prompts	40					prompt: fix X1 record, expected field (prompts/signor/fix_X1.yaml)	UTEs on `binds' claims with up-regulating effects (about 30-40) and some with down-regulating or stabi
+r:fulltext	82	fulltext.signor.glide.optimized.paper_vs_abstract.accuracy_abstract	value	pct0			a,b). On SIGNOR, its accuracy on these statements rose from 82\% to 92\% (odds ratio of a correct verd
+r:fulltext	92	fulltext.signor.glide.optimized.paper_vs_abstract.accuracy_paper	value	pct0			SIGNOR, its accuracy on these statements rose from 82\% to 92\% (odds ratio of a correct verdict 5.2,
+r:fulltext	5.2	fulltext.signor.glide.optimized.paper_vs_abstract.or	value	dec1	1		nts rose from 82\% to 92\% (odds ratio of a correct verdict 5.2, 95\% credible interval 2.5 -- 12.6): t
+r:fulltext	95					label: 95% credible interval	ose from 82\% to 92\% (odds ratio of a correct verdict 5.2, 95\% credible interval 2.5 -- 12.6): the p
+r:fulltext	2.5	fulltext.signor.glide.optimized.paper_vs_abstract.or	ci_lo	dec1	1		odds ratio of a correct verdict 5.2, 95\% credible interval 2.5 -- 12.6): the paper fixed 41 verdicts a
+r:fulltext	12.6	fulltext.signor.glide.optimized.paper_vs_abstract.or	ci_hi	dec1	1		tio of a correct verdict 5.2, 95\% credible interval 2.5 -- 12.6): the paper fixed 41 verdicts and broke
+r:fulltext	41	fulltext.signor.glide.optimized.paper_vs_abstract.fixed	value	int			t 5.2, 95\% credible interval 2.5 -- 12.6): the paper fixed 41 verdicts and broke 7. On connectomeDB20
+r:fulltext	7	fulltext.signor.glide.optimized.paper_vs_abstract.broke	value	int			nterval 2.5 -- 12.6): the paper fixed 41 verdicts and broke 7. On connectomeDB2025, accuracy rose fro
+r:fulltext	76	fulltext.cdb.glide.optimized.paper_vs_abstract.accuracy_abstract	value	pct0			rdicts and broke 7. On connectomeDB2025, accuracy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3;
+r:fulltext	85	fulltext.cdb.glide.optimized.paper_vs_abstract.accuracy_paper	value	pct0			nd broke 7. On connectomeDB2025, accuracy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verd
+r:fulltext	3.6	fulltext.cdb.glide.optimized.paper_vs_abstract.or	value	dec1	1		nnectomeDB2025, accuracy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verdicts fixed, 3 brok
+r:fulltext	1.3	fulltext.cdb.glide.optimized.paper_vs_abstract.or	ci_lo	dec1	1		omeDB2025, accuracy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verdicts fixed, 3 broken).
+r:fulltext	11.3	fulltext.cdb.glide.optimized.paper_vs_abstract.or	ci_hi	dec1	1		25, accuracy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verdicts fixed, 3 broken). Over bot
+r:fulltext	15	fulltext.cdb.glide.optimized.paper_vs_abstract.fixed	value	int			curacy rose from 76\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verdicts fixed, 3 broken). Over both be
+r:fulltext	3	fulltext.cdb.glide.optimized.paper_vs_abstract.broke	value	int			\% to 85\% (odds ratio 3.6, 1.3 -- 11.3; 15 verdicts fixed, 3 broken). Over both benchmarks, on 514 s
+r:fulltext	514	fulltext.both.glide.optimized.paper_vs_abstract.n	value	int			1.3; 15 verdicts fixed, 3 broken). Over both benchmarks, on 514 statements, accuracy rose from 81\% to
+r:fulltext	81	fulltext.both.glide.optimized.paper_vs_abstract.accuracy_abstract	value	pct0			Over both benchmarks, on 514 statements, accuracy rose from 81\% to 90\% (56 verdicts fixed, 10 broken
+r:fulltext	90	fulltext.both.glide.optimized.paper_vs_abstract.accuracy_paper	value	pct0			h benchmarks, on 514 statements, accuracy rose from 81\% to 90\% (56 verdicts fixed, 10 broken). Witho
+r:fulltext	56	fulltext.both.glide.optimized.paper_vs_abstract.fixed	value	int			hmarks, on 514 statements, accuracy rose from 81\% to 90\% (56 verdicts fixed, 10 broken). Without the
+r:fulltext	10	fulltext.both.glide.optimized.paper_vs_abstract.broke	value	int			ements, accuracy rose from 81\% to 90\% (56 verdicts fixed, 10 broken). Without the synthetic false st
+r:fulltext	185	fulltext.signor.glide.optimized.paper_vs_abstract.true.n	value	int			10 broken). Without the synthetic false statements, on the 185 SIGNOR relations and the 144 connectome
+r:fulltext	144	fulltext.cdb.glide.optimized.paper_vs_abstract.n	value	int			hetic false statements, on the 185 SIGNOR relations and the 144 connectomeDB2025 pairs, accuracy rose f
+r:fulltext	76.3	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.accuracy_abstract	value	pct1			ions and the 144 connectomeDB2025 pairs, accuracy rose from 76.3\% to 85.7\% (40 verdicts fixed, 9 broke
+r:fulltext	85.7	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.accuracy_paper	value	pct1			he 144 connectomeDB2025 pairs, accuracy rose from 76.3\% to 85.7\% (40 verdicts fixed, 9 broken; 9.4 poi
+r:fulltext	40	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.fixed	value	int			onnectomeDB2025 pairs, accuracy rose from 76.3\% to 85.7\% (40 verdicts fixed, 9 broken; 9.4 points, 5
+r:fulltext	9	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.broken	value	int			rs, accuracy rose from 76.3\% to 85.7\% (40 verdicts fixed, 9 broken; 9.4 points, 5.5 -- 13.6, by the
+r:fulltext	9.4	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.diff	value	pct1_abs			cy rose from 76.3\% to 85.7\% (40 verdicts fixed, 9 broken; 9.4 points, 5.5 -- 13.6, by the paired boot
+r:fulltext	5.5	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.diff	ci_lo	pct1			76.3\% to 85.7\% (40 verdicts fixed, 9 broken; 9.4 points, 5.5 -- 13.6, by the paired bootstrap), the
+r:fulltext	13.6	fulltext.both.glide.optimized.paper_vs_abstract.not_synthetic.diff	ci_hi	pct1			to 85.7\% (40 verdicts fixed, 9 broken; 9.4 points, 5.5 -- 13.6, by the paired bootstrap), the result g
+r:fulltext	76.2	fulltext.signor.glide.optimized.paper_vs_abstract.true.accuracy_abstract	value	pct1			the main text. On the SIGNOR relations alone, it rose from 76.2\% to 86.5\% (25 fixed, 6 broken). The o
+r:fulltext	86.5	fulltext.signor.glide.optimized.paper_vs_abstract.true.accuracy_paper	value	pct1			text. On the SIGNOR relations alone, it rose from 76.2\% to 86.5\% (25 fixed, 6 broken). The other two d
+r:fulltext	25	fulltext.signor.glide.optimized.paper_vs_abstract.true.fixed	value	int			the SIGNOR relations alone, it rose from 76.2\% to 86.5\% (25 fixed, 6 broken). The other two decisio
+r:fulltext	6	fulltext.signor.glide.optimized.paper_vs_abstract.true.broken	value	int			R relations alone, it rose from 76.2\% to 86.5\% (25 fixed, 6 broken). The other two decision models
+r:fulltext	91.6	fulltext.signor.glide.optimized.accuracy.with	value	pct1			statements whose papers are open access than on the others (91.6\% against 86.2\%), although these paper
+r:fulltext	86.2	fulltext.signor.glide.optimized.accuracy.without	value	pct1			e papers are open access than on the others (91.6\% against 86.2\%), although these papers may differ in
+r:fulltext	0					definition: prior of the log odds ratio, Normal(0, 1)	th exactly one of the two). The log odds ratio has a Normal(0, 1) prior, and a random intercept per p
+r:fulltext	1	settings.fulltext.prior_sd	value	s2			exactly one of the two). The log odds ratio has a Normal(0, 1) prior, and a random intercept per pape
+r:fulltext	0					definition: random intercept per paper, Normal(0, sigma)	ormal(0, 1) prior, and a random intercept per paper (Normal(0, $\sigma$), $\sigma \sim$ HalfNormal(1)
+r:fulltext	1					definition: prior of sigma, HalfNormal(1)	pt per paper (Normal(0, $\sigma$), $\sigma \sim$ HalfNormal(1)) accounts for statements from the same
+r:fulltext	95					label: 95% credible interval level	nts from the same paper. We report its posterior median and 95\% equal-tailed credible interval (PyMC
+r:fulltext	2,000	settings.fulltext.draws	value	int			95\% equal-tailed credible interval (PyMC ; four chains of 2,000 draws). With one odds ratio for true an
+r:fulltext	25	fulltext.signor.glide.optimized.paper_vs_abstract.true.fixed	value	int			lse statements, this model gave: on SIGNOR, the paper fixed 25 and broke 6 verdicts on true statements
+r:fulltext	6	fulltext.signor.glide.optimized.paper_vs_abstract.true.broken	value	int			s, this model gave: on SIGNOR, the paper fixed 25 and broke 6 verdicts on true statements (odds ratio
+r:fulltext	3.5	fulltext.signor.glide.optimized.paper_vs_abstract.true.or	value	dec1	1		ixed 25 and broke 6 verdicts on true statements (odds ratio 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 o
+r:fulltext	1.6	fulltext.signor.glide.optimized.paper_vs_abstract.true.or	ci_lo	dec1	1		25 and broke 6 verdicts on true statements (odds ratio 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 on fal
+r:fulltext	8.6	fulltext.signor.glide.optimized.paper_vs_abstract.true.or	ci_hi	dec1	1		broke 6 verdicts on true statements (odds ratio 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 on false ones
+r:fulltext	16	fulltext.signor.glide.optimized.paper_vs_abstract.false.fixed	value	int			s on true statements (odds ratio 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 on false ones (5.9, 2.0 --
+r:fulltext	1	fulltext.signor.glide.optimized.paper_vs_abstract.false.broken	value	int			tements (odds ratio 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 on false ones (5.9, 2.0 -- 20.1); on co
+r:fulltext	5.9	fulltext.signor.glide.optimized.paper_vs_abstract.false.or	value	dec1	1		io 3.5, 1.6 -- 8.6) and fixed 16 and broke 1 on false ones (5.9, 2.0 -- 20.1); on connectomeDB2025, 12
+r:fulltext	2.0	fulltext.signor.glide.optimized.paper_vs_abstract.false.or	ci_lo	dec1	1		5, 1.6 -- 8.6) and fixed 16 and broke 1 on false ones (5.9, 2.0 -- 20.1); on connectomeDB2025, 12 and 1
+r:fulltext	20.1	fulltext.signor.glide.optimized.paper_vs_abstract.false.or	ci_hi	dec1	1		-- 8.6) and fixed 16 and broke 1 on false ones (5.9, 2.0 -- 20.1); on connectomeDB2025, 12 and 1 on true
+r:fulltext	12	fulltext.cdb.glide.optimized.paper_vs_abstract.true.fixed	value	int			ke 1 on false ones (5.9, 2.0 -- 20.1); on connectomeDB2025, 12 and 1 on true statements (4.7, 1.5 -- 1
+r:fulltext	1	fulltext.cdb.glide.optimized.paper_vs_abstract.true.broken	value	int			false ones (5.9, 2.0 -- 20.1); on connectomeDB2025, 12 and 1 on true statements (4.7, 1.5 -- 17.3) a
+r:fulltext	4.7	fulltext.cdb.glide.optimized.paper_vs_abstract.true.or	value	dec1	1		-- 20.1); on connectomeDB2025, 12 and 1 on true statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones
+r:fulltext	1.5	fulltext.cdb.glide.optimized.paper_vs_abstract.true.or	ci_lo	dec1	1		.1); on connectomeDB2025, 12 and 1 on true statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3
+r:fulltext	17.3	fulltext.cdb.glide.optimized.paper_vs_abstract.true.or	ci_hi	dec1	1		connectomeDB2025, 12 and 1 on true statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 --
+r:fulltext	3	fulltext.cdb.glide.optimized.paper_vs_abstract.false.fixed	value	int			eDB2025, 12 and 1 on true statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 -- 5.3).
+r:fulltext	2	fulltext.cdb.glide.optimized.paper_vs_abstract.false.broken	value	int			5, 12 and 1 on true statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 -- 5.3). As che
+r:fulltext	1.3	fulltext.cdb.glide.optimized.paper_vs_abstract.false.or	value	dec1	1		ue statements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 -- 5.3). As checks we used the pri
+r:fulltext	0.3	fulltext.cdb.glide.optimized.paper_vs_abstract.false.or	ci_lo	dec1	1		atements (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 -- 5.3). As checks we used the priors N
+r:fulltext	5.3	fulltext.cdb.glide.optimized.paper_vs_abstract.false.or	ci_hi	dec1	1		s (4.7, 1.5 -- 17.3) and 3 and 2 on false ones (1.3, 0.3 -- 5.3). As checks we used the priors Normal(0
+r:fulltext	0					definition: mean of the check prior Normal(0, 0.5) on the log odds ratio	ones (1.3, 0.3 -- 5.3). As checks we used the priors Normal(0, 0.5) and Normal(0, 2.5), a mixed model
+r:fulltext	0.5	settings.fulltext.check_prior_sd	lo	s2			s (1.3, 0.3 -- 5.3). As checks we used the priors Normal(0, 0.5) and Normal(0, 2.5), a mixed model on a
+r:fulltext	0					definition: mean of the check prior Normal(0, 2.5) on the log odds ratio	.3). As checks we used the priors Normal(0, 0.5) and Normal(0, 2.5), a mixed model on all paired verd
+r:fulltext	2.5	settings.fulltext.check_prior_sd	hi	s2			. As checks we used the priors Normal(0, 0.5) and Normal(0, 2.5), a mixed model on all paired verdicts
+r:fulltext	3.2	fulltext.signor.glide.optimized.paper_vs_abstract.prior_0_5.or	value	dec1	1		e two priors and the mixed model gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.
+r:fulltext	1.8	fulltext.signor.glide.optimized.paper_vs_abstract.prior_0_5.or	ci_lo	dec1	1		priors and the mixed model gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.
+r:fulltext	6.0	fulltext.signor.glide.optimized.paper_vs_abstract.prior_0_5.or	ci_hi	dec1	1		and the mixed model gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.
+r:fulltext	7.0	fulltext.signor.glide.optimized.paper_vs_abstract.prior_2_5.or	value	dec1	1		he mixed model gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), an
+r:fulltext	3.0	fulltext.signor.glide.optimized.paper_vs_abstract.prior_2_5.or	ci_lo	dec1	1		xed model gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and con
+r:fulltext	25.5	fulltext.signor.glide.optimized.paper_vs_abstract.prior_2_5.or	ci_hi	dec1	1		el gave SIGNOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeD
+r:fulltext	4.6	fulltext.signor.glide.optimized.paper_vs_abstract.mixed_model.or	value	dec1	1		NOR odds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1
+r:fulltext	2.4	fulltext.signor.glide.optimized.paper_vs_abstract.mixed_model.or	ci_lo	dec1	1		dds ratios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97
+r:fulltext	9.2	fulltext.signor.glide.optimized.paper_vs_abstract.mixed_model.or	ci_hi	dec1	5		ios of 3.2 (1.8 -- 6.0), 7.0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4
+r:fulltext	2.1	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_0_5.or	value	dec1	1		0 (3.0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2
+r:fulltext	0.97	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_0_5.or	ci_lo	dec2	1		0 -- 25.5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.
+r:fulltext	4.4	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_0_5.or	ci_hi	dec1	1		5), and 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.
+r:fulltext	5.9	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_2_5.or	value	dec1	1		d 4.6 (2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); Mc
+r:fulltext	1.7	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_2_5.or	ci_lo	dec1	1		(2.4 -- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar
+r:fulltext	32.5	fulltext.cdb.glide.optimized.paper_vs_abstract.prior_2_5.or	ci_hi	dec1	1		- 9.2), and connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\
+r:fulltext	2.9	fulltext.cdb.glide.optimized.paper_vs_abstract.mixed_model.or	value	dec1	1		connectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-
+r:fulltext	1.3	fulltext.cdb.glide.optimized.paper_vs_abstract.mixed_model.or	ci_lo	dec1	1		ectomeDB2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-7}$ a
+r:fulltext	7.0	fulltext.cdb.glide.optimized.paper_vs_abstract.mixed_model.or	ci_hi	dec1	5		B2025 2.1 (0.97 -- 4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-7}$ and 0.00
+r:fulltext	6	fulltext.signor.glide.optimized.paper_vs_abstract.mcnemar_p	value	sci_mantissa			4.4), 5.9 (1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-7}$ and 0.008. By the paired
+r:fulltext	-7	fulltext.signor.glide.optimized.paper_vs_abstract.mcnemar_p	value	sci_exponent			1.7 -- 32.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-7}$ and 0.008. By the paired bootstrap, t
+r:fulltext	0.008	fulltext.cdb.glide.optimized.paper_vs_abstract.mcnemar_p	value	dec3			.5), and 2.9 (1.3 -- 7.0); McNemar $p = 6\times10^{-7}$ and 0.008. By the paired bootstrap, the paper rai
+r:fulltext	9.2	fulltext.signor.glide.optimized.paper_vs_abstract.diff	value	pct1_abs			.008. By the paired bootstrap, the paper raised accuracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3
+r:fulltext	5.9	fulltext.signor.glide.optimized.paper_vs_abstract.diff	ci_lo	pct1			paired bootstrap, the paper raised accuracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3 (2.9 -- 14.7
+r:fulltext	12.7	fulltext.signor.glide.optimized.paper_vs_abstract.diff	ci_hi	pct1			bootstrap, the paper raised accuracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3 (2.9 -- 14.7) on con
+r:fulltext	8.3	fulltext.cdb.glide.optimized.paper_vs_abstract.diff	value	pct1_abs			r raised accuracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3 (2.9 -- 14.7) on connectomeDB2025. No f
+r:fulltext	2.9	fulltext.cdb.glide.optimized.paper_vs_abstract.diff	ci_lo	pct1			sed accuracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3 (2.9 -- 14.7) on connectomeDB2025. No fit ha
+r:fulltext	14.7	fulltext.cdb.glide.optimized.paper_vs_abstract.diff	ci_hi	pct1			uracy by 9.2 points (5.9 -- 12.7) on SIGNOR and 8.3 (2.9 -- 14.7) on connectomeDB2025. No fit had diverg
+r:fulltext	1.002	fulltext.cdb.glide.optimized.paper_vs_abstract.rhat_max	value	dec3	1		d divergences, and $\hat{R}$ of the odds ratios was at most 1.002.
+r:belief	0.6	settings.indra.belief_share_cut	value	s2			ated pair ( ): a quarter of these have a belief of at least 0.6, against 4\% of the new interactions (S
+r:belief	4	indra.status.new.share_at_cut	value	pct0			: a quarter of these have a belief of at least 0.6, against 4\% of the new interactions (Supplementar
+r:belief	69	indra.new.one_sentence.share	value	pct0			Fig. a). Most new interactions rest on a single sentence (69\%; Supplementary Fig. b). Of the 1,267
+r:belief	1,267	indra.new.one_sentence.reach_activations	value	int			on a single sentence (69\%; Supplementary Fig. b). Of the 1,267 activations that REACH extracted from
+r:belief	1,184	indra.new.one_sentence.value1.interactions	value	int			7 activations that REACH extracted from a single sentence, 1,184 have a belief of 0.37, and four such va
+r:belief	0.37	indra.new.one_sentence.value1	value	dec2			H extracted from a single sentence, 1,184 have a belief of 0.37, and four such values cover 70\% of the
+r:belief	70	indra.new.one_sentence.four_values_share	value	pct0			ce, 1,184 have a belief of 0.37, and four such values cover 70\% of the single-sentence interactions (
+r:belief	60	indra.review.reviewed	value	int			reads the evidence text (Methods, sections and ). On the 60 new interactions that a domain expert j
+r:belief	95					label: 95% confidence level	ed from the others, whereas belief did not (Fig. d,e): the 95\% confidence interval of the area under
+r:belief	0.88	indra.review.auroc.glide	ci_lo	dec2			5\% confidence interval of the area under the ROC curve was 0.88 -- 1.00 for the decision model and 0.42
+r:belief	1.00	indra.review.auroc.glide	ci_hi	dec2			idence interval of the area under the ROC curve was 0.88 -- 1.00 for the decision model and 0.42 -- 0.71
+r:belief	0.42	indra.review.auroc.belief	ci_lo	dec2			r the ROC curve was 0.88 -- 1.00 for the decision model and 0.42 -- 0.71 for belief.
+r:belief	0.71	indra.review.auroc.belief	ci_hi	dec2			C curve was 0.88 -- 1.00 for the decision model and 0.42 -- 0.71 for belief.
+r:belief	0.5	settings.indra.accept	value	s2			se. The first sample (best decision-model probability below 0.5) held 6 interactions of AQP4, 5 of PCK2
+r:belief	6	indra.review.low.gene.aqp4	value	int			rst sample (best decision-model probability below 0.5) held 6 interactions of AQP4, 5 of PCK2, 4 each
+r:belief	5	indra.review.low.gene.pck2	value	int			n-model probability below 0.5) held 6 interactions of AQP4, 5 of PCK2, 4 each of HOXA1 and JAK3, 3 of
+r:belief	4	indra.review.low.gene.hoxa1	value	int			bability below 0.5) held 6 interactions of AQP4, 5 of PCK2, 4 each of HOXA1 and JAK3, 3 of CXCL16, 2
+r:belief	3	indra.review.low.gene.cxcl16	value	int			interactions of AQP4, 5 of PCK2, 4 each of HOXA1 and JAK3, 3 of CXCL16, 2 each of PLN, NKX6-1, and F
+r:belief	2	indra.review.low.gene.pln	value	int			of AQP4, 5 of PCK2, 4 each of HOXA1 and JAK3, 3 of CXCL16, 2 each of PLN, NKX6-1, and FOXC2, 1 each
+r:belief	1					name: NKX6-1 (gene symbol)	4 each of HOXA1 and JAK3, 3 of CXCL16, 2 each of PLN, NKX6-1, and FOXC2, 1 each of UCP3 and IL31, an
+r:belief	1	indra.review.low.gene.ucp3	value	int			A1 and JAK3, 3 of CXCL16, 2 each of PLN, NKX6-1, and FOXC2, 1 each of UCP3 and IL31, and none of MMP7
+r:belief	5	indra.review.high.gene.mmp7	value	int			1 each of UCP3 and IL31, and none of MMP7; the second held 5 of MMP7, 4 each of HOXA1 and JAK3, 3 ea
+r:belief	4	indra.review.high.gene.hoxa1	value	int			UCP3 and IL31, and none of MMP7; the second held 5 of MMP7, 4 each of HOXA1 and JAK3, 3 each of NKX6-
+r:belief	3	indra.review.high.gene.nkx6-1	value	int			MMP7; the second held 5 of MMP7, 4 each of HOXA1 and JAK3, 3 each of NKX6-1, CXCL16, and FOXC2, 2 ea
+r:belief	1					name: NKX6-1 (gene symbol)	nd held 5 of MMP7, 4 each of HOXA1 and JAK3, 3 each of NKX6-1, CXCL16, and FOXC2, 2 each of PCK2, UCP
+r:belief	2	indra.review.high.gene.pck2	value	int			ach of HOXA1 and JAK3, 3 each of NKX6-1, CXCL16, and FOXC2, 2 each of PCK2, UCP3, and IL31, and 1 eac
+r:belief	1	indra.review.high.gene.pln	value	int			6-1, CXCL16, and FOXC2, 2 each of PCK2, UCP3, and IL31, and 1 each of PLN and AQP4.
+r:belief	16	indra.timing.pln.requests_in_flight	value	int			heck text-mined interactions.} On one NVIDIA H200 GPU, with 16 requests in flight and no cached answer
+r:belief	4,725	indra.retrieval.pln.items	value	int			ght and no cached answers, the decision model checked PLN's 4,725 sentences in 17 minutes (about 16,400 a
+r:belief	17	indra.timing.pln.minutes	value	int			nswers, the decision model checked PLN's 4,725 sentences in 17 minutes (about 16,400 an hour). At this
+r:belief	16,400	indra.timing.pln.per_hour	value	int_100			on model checked PLN's 4,725 sentences in 17 minutes (about 16,400 an hour). At this rate, checking one ev
+r:belief	5.9	external.indra.extracted_interactions_million	value	s2			. At this rate, checking one evidence sentence each for the 5.9 million statements assembled by INDRA f
+r:belief	570,000	external.indra.articles	value	int			million statements assembled by INDRA from a corpus of some 570,000 articles, released in Bachman et al. ,
+r:belief	360	indra.timing.all_interactions.gpu_hours	value	s2			000 articles, released in Bachman et al. , would take about 360 GPU-hours, or 15 days on one GPU.
+r:belief	15	indra.timing.all_interactions.days	value	int			ased in Bachman et al. , would take about 360 GPU-hours, or 15 days on one GPU.
+sn:names	4					name: aquaporin-4	paces, the word ``protein'', and qualifiers, so ``aquaporin-4'' names AQP4 (``aquaporin 4''), and a n
+sn:names	4					name: aquaporin 4	and qualifiers, so ``aquaporin-4'' names AQP4 (``aquaporin 4''), and a name shared by a family's gen
+sn:names	20	settings.indra.similar_papers	value	int			eadings with PubMedBERT and took as its similar papers the 20 others with the highest cosine similari
+sn:names	20	settings.indra.similar_papers	value	int			t cosine similarity. The facts give how many of the paper's 20 similar papers define the name in their
+r:pln	604	pln.partners	value	int			e or pseudolysin. INDRA's text-mined sentences for PLN name 604 partners. Of these, 17 are curated, inc
+r:pln	17	pln.partners.curated	value	int			s text-mined sentences for PLN name 604 partners. Of these, 17 are curated, including 12 of PLN's 13 c
+r:pln	12	pln.omnipath.curated_in_indra	value	int			PLN name 604 partners. Of these, 17 are curated, including 12 of PLN's 13 curated partners (Supplemen
+r:pln	13	pln.omnipath.curated	value	int			4 partners. Of these, 17 are curated, including 12 of PLN's 13 curated partners (Supplementary Fig. a
+r:pln	576	pln.papers.defining	value	int			something else in the paper (Supplementary Fig. ). Of the 576 papers with INDRA evidence for PLN that
+r:pln	428	pln.check.gene	value	int			for PLN that define PLB or PLN in their title or abstract, 428 mean phospholamban and 148 something el
+r:pln	148	pln.check.other	value	int			PLN in their title or abstract, 428 mean phospholamban and 148 something else, such as plumbagin for P
+r:pln	32	pln.definitions.plb.plumbagin	value	int			holamban and 148 something else, such as plumbagin for PLB (32 papers) or lymph nodes for PLN (54). Wi
+r:pln	54	pln.definitions.pln.lymph_node	value	int			ch as plumbagin for PLB (32 papers) or lymph nodes for PLN (54). With a paper's own definition hidden,
+r:pln	20	settings.indra.similar_papers	value	int			des for PLN (54). With a paper's own definition hidden, its 20 most similar papers ( ) gave the correc
+r:pln	428	pln.check.similar.gene	value	int			20 most similar papers ( ) gave the correct meaning for all 428 and for 134 of the 148 (Supplementary F
+r:pln	134	pln.check.similar.other	value	int			lar papers ( ) gave the correct meaning for all 428 and for 134 of the 148 (Supplementary Fig. ).
+r:pln	148	pln.check.other	value	int			( ) gave the correct meaning for all 428 and for 134 of the 148 (Supplementary Fig. ).
+r:pln	0.8	settings.indra.cut	value	s2			At a cut-off of 0.8, the decision model kept 66 of the 604
+r:pln	66	pln.kept.glide	value	int			At a cut-off of 0.8, the decision model kept 66 of the 604 partners (Supplementary Fig.
+r:pln	604	pln.partners	value	int			At a cut-off of 0.8, the decision model kept 66 of the 604 partners (Supplementary Fig. b,c): 16
+r:pln	16	pln.kept.glide.curated	value	int			odel kept 66 of the 604 partners (Supplementary Fig. b,c): 16 of the 17 curated partners that INDRA m
+r:pln	17	pln.partners.curated	value	int			66 of the 604 partners (Supplementary Fig. b,c): 16 of the 17 curated partners that INDRA mentions an
+r:pln	50	pln.kept.glide.not_curated	value	int			b,c): 16 of the 17 curated partners that INDRA mentions and 50 that are not curated. A belief cut-off
+r:pln	0.8	settings.indra.cut	value	s2			A mentions and 50 that are not curated. A belief cut-off of 0.8 kept 19 partners, 13 of them curated. T
+r:pln	19	pln.kept.belief	value	int			s and 50 that are not curated. A belief cut-off of 0.8 kept 19 partners, 13 of them curated. The 0.8 c
+r:pln	13	pln.kept.belief.curated	value	int			are not curated. A belief cut-off of 0.8 kept 19 partners, 13 of them curated. The 0.8 cut-off keeps
+r:pln	0.8	settings.indra.cut	value	s2			ef cut-off of 0.8 kept 19 partners, 13 of them curated. The 0.8 cut-off keeps lists of different length
+r:pln	66	pln.first_kept	value	int			rated partners alike (Supplementary Fig. ): of their first 66 partners, as many as the decision model
+r:pln	16	pln.first_kept.curated.glide	value	int			eir first 66 partners, as many as the decision model keeps, 16 of the decision model's and 15 of belie
+r:pln	15	pln.first_kept.curated.belief	value	int			as the decision model keeps, 16 of the decision model's and 15 of belief's are curated, and of their f
+r:pln	20					label: the top 20 of each ranking (FIRST in analysis/pln.py; the counts are pln.first20.*)	model's and 15 of belief's are curated, and of their first 20, 8 of the decision model's and 13 of be
+r:pln	8	pln.first20.curated.glide	value	int			el's and 15 of belief's are curated, and of their first 20, 8 of the decision model's and 13 of belie
+r:pln	13	pln.first20.curated.belief	value	int			rated, and of their first 20, 8 of the decision model's and 13 of belief's.
+r:errors	84.0	errors.cdb.glide.optimized.confusion.true_accepted.share	value	pct1			s are both curators' decisions, the decision model accepted 84.0\% of the statements curators accepted a
+r:errors	85.1	errors.cdb.glide.optimized.confusion.false_rejected.share	value	pct1			ted 84.0\% of the statements curators accepted and rejected 85.1\% of those they rejected (Supplementary
+r:errors	94.1	errors.signor.glide.optimized.confusion.false_rejected.share	value	pct1			upplementary Fig. b). On the SIGNOR test half, it rejected 94.1\% of the decoys but accepted only 83.1\
+r:errors	83.1	errors.signor.glide.optimized.confusion.true_accepted.share	value	pct1			st half, it rejected 94.1\% of the decoys but accepted only 83.1\% of the true statements (Supplementary
+r:errors	95	errors.proclaim.glide.optimized.right.all.n	value	int			First, the 95 ProClaim-eval statements we used ( ) a
+r:errors	60	errors.proclaim.statements.signor_records	value	int			First, the 95 ProClaim-eval statements we used ( ) are 60 SIGNOR records that experts judged true
+r:errors	26	errors.proclaim.glide.optimized.right.signor_record_unsupported.n	value	int			) are 60 SIGNOR records that experts judged true or false, 26 of them false, and 35 statements that r
+r:errors	35	errors.proclaim.statements.reversed	value	int			ds that experts judged true or false, 26 of them false, and 35 statements that reverse the effect of a
+r:errors	91	errors.proclaim.statements.without_fulltext	value	int			and 35 statements that reverse the effect of a record. For 91 of the 95, there is no open-access full
+r:errors	95	errors.proclaim.glide.optimized.right.all.n	value	int			atements that reverse the effect of a record. For 91 of the 95, there is no open-access full text, so
+r:errors	24	errors.proclaim.glide.optimized.right.signor_record_unsupported.k	value	int			, so the decision model read only the abstract. It rejected 24 of the 26 records judged false and 30 o
+r:errors	26	errors.proclaim.glide.optimized.right.signor_record_unsupported.n	value	int			ecision model read only the abstract. It rejected 24 of the 26 records judged false and 30 of the 32 r
+r:errors	30	errors.proclaim.glide.optimized.right.reversed_unsupported.k	value	int			abstract. It rejected 24 of the 26 records judged false and 30 of the 32 reversed statements labelled
+r:errors	32	errors.proclaim.glide.optimized.right.reversed_unsupported.n	value	int			It rejected 24 of the 26 records judged false and 30 of the 32 reversed statements labelled false, but
+r:errors	21	errors.proclaim.glide.optimized.right.true_statements.k	value	int			he 32 reversed statements labelled false, but accepted only 21 of the 37 true statements. Some of the
+r:errors	37	errors.proclaim.glide.optimized.right.true_statements.n	value	int			rsed statements labelled false, but accepted only 21 of the 37 true statements. Some of the other 16 m
+r:errors	16	errors.proclaim.glide.optimized.true_rejected	value	int			cepted only 21 of the 37 true statements. Some of the other 16 may be true and yet not shown by the pa
+r:errors	84	models.proclaim.language_models.shown.right.false_statements	lo	pct0			e accurate prompt, likewise rejected most false statements (84 -- 93\%) and accepted fewer of the true
+r:errors	93	models.proclaim.language_models.shown.right.false_statements	hi	pct0			rate prompt, likewise rejected most false statements (84 -- 93\%) and accepted fewer of the true ones
+r:errors	51	models.proclaim.language_models.shown.right.true_statements	lo	pct0			tatements (84 -- 93\%) and accepted fewer of the true ones (51 -- 62\%; Supplementary Table ).
+r:errors	62	models.proclaim.language_models.shown.right.true_statements	hi	pct0			nts (84 -- 93\%) and accepted fewer of the true ones (51 -- 62\%; Supplementary Table ).
+r:errors	886	errors.excluded.glide.optimized.excluded_records_all.n	value	int			e built the benchmark, language models flagged and excluded 886 curated SIGNOR records because the text
+r:errors	36	errors.excluded.glide.optimized.histogram.excluded.accepted	value	pct0			ive errors, not confirmed ones. The decision model accepted 36\% of them, far fewer than the true stat
+r:errors	83	errors.excluded.glide.optimized.histogram.true.accepted	value	pct0			them, far fewer than the true statements of the test half (83\%) and more than its decoys (6\%; Suppl
+r:errors	6	errors.excluded.glide.optimized.histogram.decoy.accepted	value	pct0			tatements of the test half (83\%) and more than its decoys (6\%; Supplementary Fig. c). For every re
+r:errors	20	errors.excluded.glide.optimized.evidence_not_found_in_the_text.accepted	value	pct0			g. c). For every reason for exclusion but one, it accepted 20 -- 25\% of the records; where a protein
+r:errors	25	errors.excluded.glide.optimized.conflict_with_the_text.accepted	value	pct0			. For every reason for exclusion but one, it accepted 20 -- 25\% of the records; where a protein's nam
+r:errors	56	errors.excluded.glide.optimized.a_protein_not_named_in_the_text.accepted	value	pct0			ere a protein's name was not found in the text, it accepted 56\%, and a missing name is weaker evidenc
+r:errors	95	errors.proclaim.glide.optimized.right.all.n	value	int			\emph{ProClaim-eval}. Of the 95 ProClaim-eval statements, 9 share a pap
+r:errors	9	errors.proclaim.statements.in_test_half	value	int			\emph{ProClaim-eval}. Of the 95 ProClaim-eval statements, 9 share a paper or a protein pair with ou
+r:errors	86	errors.proclaim.glide.optimized.right.not_in_test_half.n	value	int			rotein pair with our SIGNOR test half ( ). Without them, on 86 statements, the optimised prompt was co
+r:errors	76.7	errors.proclaim.glide.optimized.right.not_in_test_half	value	pct1			them, on 86 statements, the optimised prompt was correct on 76.7\% (67.5 -- 85.4) and the plain question
+r:errors	67.5	errors.proclaim.glide.optimized.right.not_in_test_half	ci_lo	pct1			86 statements, the optimised prompt was correct on 76.7\% (67.5 -- 85.4) and the plain question on 69.8
+r:errors	85.4	errors.proclaim.glide.optimized.right.not_in_test_half	ci_hi	pct1			ements, the optimised prompt was correct on 76.7\% (67.5 -- 85.4) and the plain question on 69.8\% (61.6
+r:errors	69.8	errors.proclaim.glide.plain.right.not_in_test_half	value	pct1			correct on 76.7\% (67.5 -- 85.4) and the plain question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5
+r:errors	61.6	errors.proclaim.glide.plain.right.not_in_test_half	ci_lo	pct1			on 76.7\% (67.5 -- 85.4) and the plain question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8)
+r:errors	77.4	errors.proclaim.glide.plain.right.not_in_test_half	ci_hi	pct1			\% (67.5 -- 85.4) and the plain question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.
+r:errors	78.9	errors.proclaim.glide.optimized.right.all	value	pct1			4) and the plain question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79
+r:errors	70.5	errors.proclaim.glide.optimized.right.all	ci_lo	pct1			he plain question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on a
+r:errors	86.8	errors.proclaim.glide.optimized.right.all	ci_hi	pct1			question on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on all 95 (S
+r:errors	71.6	errors.proclaim.glide.plain.right.all	value	pct1			on 69.8\% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on all 95 (Supplementa
+r:errors	63.5	errors.proclaim.glide.plain.right.all	ci_lo	pct1			% (61.6 -- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on all 95 (Supplementary Table
+r:errors	79.1	errors.proclaim.glide.plain.right.all	ci_hi	pct1			-- 77.4), against 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on all 95 (Supplementary Table ); GPT
+r:errors	95	errors.proclaim.glide.optimized.right.all.n	value	int			inst 78.9\% (70.5 -- 86.8) and 71.6\% (63.5 -- 79.1) on all 95 (Supplementary Table ); GPT-6.1 sol wi
+r:errors	6.1					name: GPT-6.1 sol	1.6\% (63.5 -- 79.1) on all 95 (Supplementary Table ); GPT-6.1 sol with the plain question was correct
+r:errors	79.1	models.proclaim.sol.plain.right.not_in_test_half	value	pct1			able ); GPT-6.1 sol with the plain question was correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2
+r:errors	70.2	models.proclaim.sol.plain.right.not_in_test_half	ci_lo	pct1			GPT-6.1 sol with the plain question was correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2 -- 88.4)
+r:errors	87.4	models.proclaim.sol.plain.right.not_in_test_half	ci_hi	pct1			sol with the plain question was correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2 -- 88.4).
+r:errors	81.1	models.proclaim.sol.plain.accuracy	value	pct1			lain question was correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2 -- 88.4).
+r:errors	73.2	models.proclaim.sol.plain.accuracy	ci_lo	pct1			stion was correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2 -- 88.4).
+r:errors	88.4	models.proclaim.sol.plain.accuracy	ci_hi	pct1			s correct on 79.1\% (70.2 -- 87.4), against 81.1\% (73.2 -- 88.4).
+r:errors	95	errors.proclaim.statements.all	value	int			2025 is an exception, and for SIGNOR ProClaim-eval provides 95 statements, too few to develop a prompt
+r:errors	5.5					name: Claude Opus 5.5	one located the evidence for each relation, and Claude Opus 5.5 wrote the decoys, which another model r
+r:errors	74,000	indra.omnipath.curated_pairs	value	int_1000			to be applied at the scale of the literature. Checking the 74,000 curated protein pairs in OmniPath ( ) a
+r:errors	350,000	indra.omnipath.curated_references	value	int_10000			rs in OmniPath ( ) against the papers cited for them, about 350,000 checks, would cost about US\$27 and tak
+r:errors	27	cost.omnipath.glide.optimized.usd	value	usd0			cited for them, about 350,000 checks, would cost about US\$27 and take about a day on one GPU. The ch
+fig:approach	21	prompts.signor.guideline.rules	value	int			guideline prompt adds curation rules to the plain question (21 for SIGNOR, 14 for connectomeDB2025); t
+fig:approach	14	prompts.cdb.guideline.rules	value	int			t adds curation rules to the plain question (21 for SIGNOR, 14 for connectomeDB2025); the optimised pr
+ed:benchmarks	1,200	benchmark.signor.construction.passed	value	int			he pipeline ( ). Relations are examined in rank order until 1,200 pass the evidence check, at most one pe
+ed:benchmarks	2,302	benchmark.signor.construction.checked	value	int			until 1,200 pass the evidence check, at most one per paper (2,302 relations from 1,491 papers examined);
+ed:benchmarks	1,491	benchmark.signor.construction.checked.papers	value	int			evidence check, at most one per paper (2,302 relations from 1,491 papers examined); a language model then
+ed:benchmarks	886	benchmark.excluded.all	value	int			amber, relations flagged as unsupported by their paper. The 886 flagged relations outside the test pape
+ed:benchmarks	95	errors.proclaim.glide.optimized.right.all.n	value	int			e 886 flagged relations outside the test papers ( ) and the 95 ProClaim-eval statements ( ) are tested
+ed:benchmarks	1,034	benchmark.signor.construction.with_decoy	value	int			ts ( ) are tested separately. \textbf{c}, The decoys of the 1,034 SIGNOR papers by kind, in each set; eve
+ed:unanswered	5.5					name: Claude Opus 5.5	2025, the guideline prompt on MedCPT passages). Claude Opus 5.5 declined them, except one reply on conn
+ed:unanswered	5.3					name: GLM-5.3	ne reply on connectomeDB2025 that gave no valid answer; GLM-5.3 reached its output limit while still re
+ed:unanswered	6.1					name: GPT-6.1 sol	on model returns a probability for every statement, and GPT-6.1 sol answered every one. Unanswered stat
+ed:unanswered	283	models.both.claude.optimized.resent	value	int			as wrong in every comparison of accuracy. When we sent the 283 statements that Claude Opus 5.5 had dec
+ed:unanswered	5.5					name: Claude Opus 5.5	accuracy. When we sent the 283 statements that Claude Opus 5.5 had declined with the optimised prompt
+ed:unanswered	234	models.both.claude.optimized.resent.declined_again	value	int			clined with the optimised prompt a second time, it declined 234 again, each with the refusal category f
+ed:unanswered	49	models.both.claude.optimized.resent.answered	value	int			h the refusal category for biological content, and answered 49; these answers are used nowhere. Supple
+ed:unanswered	5.5					name: Claude Opus 5.5	g. compares the four models on the statements Claude Opus 5.5 answered. Supplementary Note gives ho
+sf:answered	5.5					name: Claude Opus 5.5	on{\textbf{Accuracy on the test statements that Claude Opus 5.5 answered.} The decision model and the t
+sf:answered	776	models.signor.claude.optimized.n_answered	value	int			ree language models, each with the optimised prompt, on the 776 of the 842 SIGNOR (\textbf{a}) and the
+sf:answered	842	benchmark.signor.test_half.statements	value	int			e models, each with the optimised prompt, on the 776 of the 842 SIGNOR (\textbf{a}) and the 656 of the
+sf:answered	656	models.cdb.claude.optimized.n_answered	value	int			d prompt, on the 776 of the 842 SIGNOR (\textbf{a}) and the 656 of the 874 connectomeDB2025 (\textbf{b}
+sf:answered	874	benchmark.cdb.test_half.statements	value	int			n the 776 of the 842 SIGNOR (\textbf{a}) and the 656 of the 874 connectomeDB2025 (\textbf{b}) test stat
+sf:answered	5.5					name: Claude Opus 5.5	meDB2025 (\textbf{b}) test statements for which Claude Opus 5.5 gave a verdict, so that all four are co
+sf:answered	5.3					name: GLM-5.3	, so that all four are compared on the same statements; GLM-5.3 left 41 and 40 of them unanswered, whic
+sf:answered	41	models.signor.glm.optimized.unanswered_claude_answered	value	int			all four are compared on the same statements; GLM-5.3 left 41 and 40 of them unanswered, which count
+sf:answered	40	models.cdb.glm.optimized.unanswered_claude_answered	value	int			ur are compared on the same statements; GLM-5.3 left 41 and 40 of them unanswered, which count as wron
+sf:answered	95					label: the 95 of a 95% interval (confidence level; no settings key)	t 41 and 40 of them unanswered, which count as wrong. Bars, 95\% confidence intervals ( ); dashed line
+ed:thresholds	0.7	settings.thresholds.glide.t07	value	s2			h the optimised prompt; open circles, the decision model at 0.7, 0.8, and 0.9 and GPT-6.1 sol at 0.99;
+ed:thresholds	0.8	settings.thresholds.glide.t08	value	s2			optimised prompt; open circles, the decision model at 0.7, 0.8, and 0.9 and GPT-6.1 sol at 0.99; dots,
+ed:thresholds	0.9	settings.thresholds.glide.t09	value	s2			d prompt; open circles, the decision model at 0.7, 0.8, and 0.9 and GPT-6.1 sol at 0.99; dots, each mod
+ed:thresholds	6.1					name: GPT-6.1 sol	en circles, the decision model at 0.7, 0.8, and 0.9 and GPT-6.1 sol at 0.99; dots, each model's verdict
+ed:thresholds	0.99	settings.thresholds.sol	value	s2			the decision model at 0.7, 0.8, and 0.9 and GPT-6.1 sol at 0.99; dots, each model's verdicts. Unanswere
+ed:thresholds	6.1					name: GPT-6.1 sol	reshold. \textbf{c}, Verdicts of the decision model and GPT-6.1 sol on the same statements: all, true,
+ed:thresholds	84	confidence.signor.both.optimized.agreement.all.same_verdict.share	value	pct0			ach benchmark's test half. The two gave the same verdict on 84\% of the statements of each half. The t
+fig:curves	5.5					name: Claude Opus 5.5	ents count as wrong ( ); the dashed curve shows Claude Opus 5.5 on only the statements it answered.}
+fig:fulltext	370	fulltext.signor.glide.optimized.paper_vs_abstract.n	value	int			} Test statements whose paper has an open-access full text (370 for SIGNOR and 144 for connectomeDB2025
+fig:fulltext	144	fulltext.cdb.glide.optimized.paper_vs_abstract.n	value	int			hose paper has an open-access full text (370 for SIGNOR and 144 for connectomeDB2025), each judged twic
+fig:fulltext	95					label: 95% credible interval	ch benchmark: posterior distribution; line, median; shaded, 95\% credible interval; beside it, the ver
+fig:fulltext	185	fulltext.signor.glide.optimized.paper_vs_abstract.false.n	value	int			lementary Note ). Fig. c shows each benchmark without the 185 synthetic false statements of SIGNOR.}
+sf:indra	604	pln.partners	value	int			ructured.} A gene (here PLN) has partners (here PKA, one of 604), each partner has interactions, which
+sf:indra	30	indra.structure.partner_interactions	value	int			ach partner has interactions, which INDRA calls statements (30 for PKA), and each interaction has the
+fig:belief	1,073	indra.status.curated	value	int			resource in OmniPath that cites a small-scale study for it; 1,073) and of the new interactions, whose pai
+fig:belief	6,771	indra.status.new	value	int			of the new interactions, whose pair OmniPath does not list (6,771; ): kernel density estimates (bandwidt
+fig:belief	0.02	settings.indra.kde_bandwidth	value	s2			es not list (6,771; ): kernel density estimates (bandwidth 0.02, each of area 1), the part at or above
+fig:belief	1					definition: each kernel density estimate normalised to area 1	): kernel density estimates (bandwidth 0.02, each of area 1), the part at or above 0.6 shaded. Of t
+fig:belief	0.6	settings.indra.belief_share_cut	value	s2			ates (bandwidth 0.02, each of area 1), the part at or above 0.6 shaded. Of the 8,616 interactions with
+fig:belief	8,616	indra.status.interactions	value	int			2, each of area 1), the part at or above 0.6 shaded. Of the 8,616 interactions with at least one checked
+fig:belief	772	indra.status.other	value	int			cked sentence whose partners are all genes or families, the 772 whose pair OmniPath lists without curat
+fig:belief	10	settings.indra.max_sentences	value	int			xt-mined sentences that the decision model checked (at most 10 per interaction, so 10+ holds those wit
+fig:belief	10	settings.indra.max_sentences	value	int			the decision model checked (at most 10 per interaction, so 10+ holds those with 10 or more). Fig. d,
+fig:belief	10	settings.indra.max_sentences	value	int			hecked (at most 10 per interaction, so 10+ holds those with 10 or more). Fig. d,e compares belief wit
+sf:beliefvalues	6,771	indra.status.new	value	int			randomly sampled genes, the belief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or mor
+sf:beliefvalues	1					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	d genes, the belief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mine
+sf:beliefvalues	2					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	enes, the belief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mined s
+sf:beliefvalues	3					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	s, the belief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mined sent
+sf:beliefvalues	4					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	the belief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mined sentenc
+sf:beliefvalues	9					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	elief of the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mined sentences th
+sf:beliefvalues	10					definition: sentence-count row of the histogram (SENTENCE_ROWS in analysis/indra.py: 1, 2, 3, 4-9, 10+)	f the new interactions (6,771; ) with 1, 2, 3, 4 to 9, and 10 or more text-mined sentences that the d
+sf:beliefvalues	10	settings.indra.max_sentences	value	int			xt-mined sentences that the decision model checked (at most 10 per interaction; Supplementary Fig. b)
+sf:beliefvalues	0.005					definition: histogram bin width (HIST_BIN in figures/belief_values.py)	nteraction; Supplementary Fig. b): histograms with bins of 0.005, each bar the share of its row, on one
+sf:beliefvalues	92	indra.new.one_sentence.value_share_of_type_and_reader	lo	pct0			type, and the reader that extracted them; each value holds 92 -- 96\% of the single-sentence interact
+sf:beliefvalues	96	indra.new.one_sentence.value_share_of_type_and_reader	hi	pct0			and the reader that extracted them; each value holds 92 -- 96\% of the single-sentence interactions o
+ed:grounding	2,294	pln.papers	value	int			erature tells what its abbreviations mean.} \textbf{a}, The 2,294 papers with INDRA evidence for PLN (tex
+ed:grounding	576	pln.papers.defining	value	int			imensional UMAP projection , for display only). Filled, the 576 papers whose title or abstract defines
+ed:grounding	1,569	pln.papers.told_by_similar	value	int			ines PLB or PLN, coloured by the meaning defined; pale, the 1,569 that define neither, coloured by the me
+ed:grounding	20	settings.indra.similar_papers	value	int			he 1,569 that define neither, coloured by the meaning their 20 most similar papers define most often,
+ed:grounding	149	pln.papers.no_similar_definition	value	int			en, which is what the decision model is told ( ); open, the 149 for which none of the 20 defines either
+ed:grounding	20	settings.indra.similar_papers	value	int			sion model is told ( ); open, the 149 for which none of the 20 defines either. \textbf{b}, Titles and
+ed:grounding	314	pln.definitions.plb	value	int			ther. \textbf{b}, Titles and abstracts that define ``PLB'' (314) and ``PLN'' (262), by meaning; colours
+ed:grounding	262	pln.definitions.pln	value	int			Titles and abstracts that define ``PLB'' (314) and ``PLN'' (262), by meaning; colours as in \textbf{a},
+ed:grounding	576	pln.check.definitions	value	int			as in \textbf{a}, dark grey other meanings. \textbf{c}, The 576 defining papers with their own definiti
+ed:grounding	20	settings.indra.similar_papers	value	int			by the commonest definition over all the papers and by the 20 most similar papers, for papers in whic
+ed:grounding	428	pln.check.gene	value	int			, for papers in which the abbreviation means phospholamban (428) and something else (148).}
+ed:grounding	148	pln.check.other	value	int			abbreviation means phospholamban (428) and something else (148).}
+fig:pln	604	pln.partners	value	int			ath that cites a small-scale study for them; ) or not: all 604 that INDRA text-mined, those with an in
+fig:pln	10	settings.indra.max_sentences	value	int			paper facts and similar papers, on each interaction's first 10 text-mined sentences. Families and thei
+fig:pln	52	pln.families_merged.kept	value	int			ount as separate partners; merged, the decision model keeps 52 groups: all 9 curated and 43 not curate
+fig:pln	9	pln.families_merged.kept.curated	value	int			e partners; merged, the decision model keeps 52 groups: all 9 curated and 43 not curated.}
+fig:pln	43	pln.families_merged.kept.not_curated	value	int			rged, the decision model keeps 52 groups: all 9 curated and 43 not curated.}
+ed:example	12	pln.example.similar_define	value	int			PLB, the decision model accepts the interaction; told that 12 of the paper's 20 most similar papers a
+ed:example	20	pln.example.similar_papers	value	int			model accepts the interaction; told that 12 of the paper's 20 most similar papers among PLN's papers
+ed:example	11	pln.example.similar_define_as.plumbagin	value	int			per's 20 most similar papers among PLN's papers define PLB, 11 as plumbagin and one as palbociclib, it
+ed:recovery	604	pln.partners	value	int			ers along each ranking.} Curated partners ( ) among INDRA's 604 PLN partners as they are ranked by best
+fig:verdicts	886	errors.excluded.glide.optimized.histogram.excluded.n	value	int			true statements and decoys of the SIGNOR test half and for 886 curated SIGNOR records that the pipelin
+st:models	95					label: the 95 of a 95% interval (confidence level; no settings key)	t halves of both benchmarks together. In grey, where given, 95\% intervals from a bootstrap over paper
+st:proclaimmodels	95					label: the 95 of a 95% interval (confidence level; no settings key)	s.} Statements judged correctly, number and share, with the 95\% interval of the share from a bootstra
+st:proclaimmodels	5.5					name: Claude Opus 5.5	y; a statement left unanswered counts as wrong (Claude Opus 5.5 declined them, except one reply to the
+st:proclaimmodels	5.3					name: GLM-5.3	e reply to the optimised prompt without a valid answer; GLM-5.3 reached its output limit). Difference:
+st:proclaimmodels	61.1	errors.proclaim.reject_all.accuracy	value	pct1			mised prompt in a tie ( ). Rejecting every statement scores 61.1\%.}
+ed:paired	95					label: the 95 of a 95% interval (confidence level; no settings key)	ption{\textbf{Paired differences in accuracy.} Points, with 95\% intervals from a bootstrap over paper
+ed:paired	4					label: training folds 4--5	on the test halves, on the validation sets (training folds 4 -- 5), and on the 95 ProClaim-eval stat
+ed:paired	5					label: training folds 4--5	he test halves, on the validation sets (training folds 4 -- 5), and on the 95 ProClaim-eval statement
+ed:paired	95	errors.proclaim.glide.optimized.right.all.n	value	int			on the validation sets (training folds 4 -- 5), and on the 95 ProClaim-eval statements; on connectome
+ed:metrics	1					definition: the 1 of 1-P, the score statements are ranked by for rejection	ecision -- recall curve of rejection (statements ranked by $1-P$); AUROC; Brier score, summed over th
+ed:metrics	0					definition: Brier score range, 0 best	by $1-P$); AUROC; Brier score, summed over the two labels (0 best, 2 worst). Validation: the validat
+ed:metrics	2					definition: Brier score range, 2 worst	$); AUROC; Brier score, summed over the two labels (0 best, 2 worst). Validation: the validation sets
+ed:metrics	4					label: training folds 4--5	, 2 worst). Validation: the validation sets (training folds 4 -- 5), on which every fix was judged, s
+ed:metrics	5					label: training folds 4--5	orst). Validation: the validation sets (training folds 4 -- 5), on which every fix was judged, so the
+ed:metrics	95					label: the 95 of a 95% interval (confidence level; no settings key)	is wrong at every threshold. After each value, in grey, its 95\% interval from a bootstrap over papers
+st:calibration	1,811	benchmark.all.statements	value	int			th the optimised prompt, on the statements it answered: all 1,811 statements of Fig. c, and the two test
+st:calibration	95					label: the 95 of a 95% interval (confidence level; no settings key)	same statements as each language model's; differences with 95\% intervals from 2,000 resamples of pap
+st:calibration	2,000	settings.bootstrap.resamples	value	int			each language model's; differences with 95\% intervals from 2,000 resamples of papers.}
+st:tokens	95					label: the 95 of a 95% interval (confidence level; no settings key)	seconds per statement, one request at a time ( ). In grey, 95\% intervals from a bootstrap over paper
+st:proclaim	95					label: the 95 of a 95% interval (confidence level; no settings key)	t.} Statements judged correctly, number and share, with the 95\% interval of the share, from a bootstr
+st:proclaim	61.1	errors.proclaim.reject_all.accuracy	value	pct1			with the opposite effect. Rejecting every statement scores 61.1\%.}
+st:fixes	4					label: training folds 4--5	d by the self-improvement loop.} Accuracy on training folds 4 -- 5 before and after each fix, and the
+st:fixes	5					label: training folds 4--5	the self-improvement loop.} Accuracy on training folds 4 -- 5 before and after each fix, and their di
+st:fixes	95					label: the 95 of a 95% interval (confidence level; no settings key)	5 before and after each fix, and their difference with its 95\% interval from a bootstrap over papers
+st:fixes	95					label: the 95 of the keep rule's one-sided 95% lower bound (level; no settings key)	rap over papers, in grey; a fix was kept when the one-sided 95\% lower bound of its gain was above zer
+st:fulltext	95					label: the 95 of a 95% interval (confidence level; no settings key)	mised prompt; the two groups are different papers. In grey, 95\% intervals from a bootstrap over paper
+st:indracat	10	settings.indra.max_sentences	value	int			ed genes: the sentences the decision model checked (at most 10 text-mined sentences per interaction),
+st:indracat	0.5	settings.indra.accept	value	s2			s per interaction), the number it rejected (P(accept) below 0.5) and, for each of INDRA's curation erro
+st:excluded	95					label: the 95 of a 95% interval (confidence level; no settings key)	records that the decoy writer judged unsupported. In grey, 95\% intervals from a bootstrap over paper

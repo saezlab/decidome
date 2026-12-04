@@ -1,0 +1,17 @@
+% written by analysis/tables.py; do not edit
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}lrrlrl@{}}
+\toprule
+Fix & Kind & Before (\%) & After (\%) & Difference (points) & Lower bound & Kept \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{SIGNOR}} \\
+A binding is recorded with the effect implied by the role the paper gives it & sentence & 87.4 & 91.6 & \ci{+4.2}{2.3--6.1} & +2.5 & yes \\
+A modification is recorded with the effect the paper attributes to it & sentence & 91.6 & 92.1 & \ci{+0.4}{$-$0.4--1.3} & $-$0.2 & no \\
+Names of the two proteins found in the paper (HGNC) & code & 91.6 & 91.4 & \ci{$-$0.2}{$-$2.3--1.9} & $-$1.9 & no \\
+Binding is mutual: the target binding the regulator, or both in one complex, counts & sentence & 91.6 & 91.4 & \ci{$-$0.2}{$-$1.0--0.4} & $-$0.8 & no \\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\textbf{connectomeDB2025}} \\
+Names of the two genes found in the paper (HGNC, UniProt) & code & 83.8 & 82.8 & \ci{$-$1.0}{$-$2.7--0.5} & $-$2.5 & no \\
+An effect that needs the receptor does not show that the pair binds & sentence & 83.8 & 84.2 & \ci{+0.5}{$-$2.3--3.9} & $-$2.0 & no \\
+An integrin named by its heterodimer counts for both subunits & sentence & 83.8 & 82.8 & \ci{$-$1.0}{$-$2.7--0.5} & $-$2.5 & no \\
+\bottomrule
+\end{tabular}

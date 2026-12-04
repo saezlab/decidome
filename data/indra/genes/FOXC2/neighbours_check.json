@@ -1,0 +1,26 @@
+{
+ "gene": "FOXC2",
+ "short_names": {
+  "FOXC2": 45,
+  "MFH-1": 1
+ },
+ "k": 20,
+ "cases": 46,
+ "methods": {
+  "corpus": {
+   "accuracy": 1.0,
+   "gene_found": 46,
+   "gene": 46,
+   "other_found": 0,
+   "other": 0
+  },
+  "nearest": {
+   "accuracy": 1.0,
+   "gene_found": 46,
+   "gene": 46,
+   "other_found": 0,
+   "other": 0,
+   "with_local_definitions": 44
+  }
+ }
+}

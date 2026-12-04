@@ -1,0 +1,51 @@
+# Install with uv (https://docs.astral.sh/uv/), through the Makefile (docs/setup.md):
+#
+#   make setup            uv sync --locked: tables, figures and numbers from the shipped answers (level a)
+#   make setup-rebuild    uv sync --locked --extra rebuild: also rebuild texts, passages and benchmarks (level b)
+#   make setup-models     uv sync --locked --extra rebuild --extra models: also re-run the models (level c)
+#
+# Commands outside the Makefile run through the same environment, for example `uv run python -m analysis --help`.
+# uv.lock pins every package, direct and indirect, to the versions the paper's results were computed with.
+# The decision models are served from their own environments (serving/*/setup.sh), not from this one.
+
+[project]
+name = "decidome"
+version = "1.0.0"
+description = "Verifying curated and text-mined molecular interactions with a fast decision model"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pyyaml==6.0.3",
+    "numpy==2.4.6",
+    "scipy==1.15.3",
+    "matplotlib==3.10.0",
+    "pymc==5.28.4",        # mixed model of abstract against full paper (analysis/fulltext.py)
+    "arviz==0.23.4",
+    "pymupdf==1.26.0",     # puts the panels of Figs. 1 and 2 on one page (figures/compose.py)
+]
+
+[project.optional-dependencies]
+rebuild = [
+    "nltk==3.9.1",          # sentence splitting of the papers (build/passages.py)
+    "torch==2.7.0",         # MedCPT passage scoring and embeddings
+    "transformers==4.52.3",
+    "tokenizers==0.21.4",
+    "openpyxl==3.1.5",      # connectomeDB2025 spreadsheets
+    "umap-learn==0.5.12",   # map of the PLN literature
+]
+models = [
+    "anthropic==0.77.0",    # Claude Opus 5.5 as a language model; the SIGNOR construction agents
+    "tokenizers==0.21.4",   # cutting papers to the decision models' context
+]
+
+[dependency-groups]
+dev = [
+    "pytest==8.4.2",
+    "scikit-learn==1.6.1",  # the tests check the scoring code against it
+]
+
+[tool.uv]
+package = false             # run from the repository root; nothing is installed as a package
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,33 @@
+# Where INDRA's curation question (curation_question.json) comes from. The question file is sent as it is, two
+# questions: `decision` (accept or reject the interaction given its evidence sentence; P(accepted) is the score) and
+# `rejectionReason` (for a rejection, the primary error category, or none). It was not changed during the study.
+#
+# Provenance: copied verbatim from an in-house curation application of the authors' group, where it condenses that
+# application's earlier language-model curation prompt; it predates this study and is identical to its source.
+# Sources cited below: INDRA's curation guide (the "Curation Guidelines" of INDRA's documentation, html_curation.rst:
+# its question, section 1.1; its error types, 1.2; their order, 1.3) and Bachman, Gyori and Sorger, Mol Syst Biol 2023
+# (doi:10.15252/msb.202211325; "fully supported", 2.1).
+decision:
+  - text: "Does the evidence support every material part of the original INDRA statement?"
+    source: the curation guide's question (1.1) and "fully supported" (2.1); "original" from the application's feature that lets a model suggest a revised statement
+  - text: "Accept only when the named entities, relationship, direction, activity versus amount, conditions, and modification site are supported."
+    source: "a summary of the guide's error types (1.2): entities = Entity Boundaries, Grounding; relationship = No Relation, Wrong Relation Type; direction = Polarity; conditions = Agent Conditions"
+  - text: "Reject when support is absent, ambiguous, contradicted, or hypothetical."
+    source: absent = No Relation, contradicted = Negative Result, hypothetical = Hypothesis (1.2); "ambiguous" is not in INDRA's sources
+  - text: "A pathogenic variant's effect must not be attributed to the wild-type protein."
+    source: the guide's Agent Conditions example, a mutant protein's effect (1.2)
+  - text: "A pathogenic variant can support a protein-to-disease relation when it establishes disease promotion."
+    source: the application only; not in INDRA's sources
+  - text: "rejected: ... this does not assert that the biology is false."
+    source: the application only
+rejectionReason:
+  source: >-
+    INDRA's eleven error types (1.2), none dropped or merged, "Wrong Relation Type" shortened to "Wrong Relation", and
+    "none" added. The definitions are reworded and differ from the guide for Polarity ("direction or sign"; the guide:
+    sign only), Negative Result (limited to experimental results), Agent Conditions (adds treatment and cell state),
+    Modification Site ("unsupported"; the guide: missing or incorrect) and No Relation (the guide: no relationship
+    between the agents at all). The guide's order of errors (1.3) is not given.
+fields: >-
+  The model sees the interaction's names only (type, agent names, residue, position, as build/indra.py writes them): no
+  identifiers, text span or agent conditions, so Grounding, Entity Boundaries and Agent Conditions cannot be read from
+  the statement field itself.

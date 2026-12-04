@@ -1,0 +1,699 @@
+{
+"ADCY1": [
+"ADCY1",
+"Adenylate cyclase type 1",
+"ATP pyrophosphate-lyase 1",
+"Adenylate cyclase type I",
+"Adenylyl cyclase 1",
+"Ca(2+)/calmodulin-activated adenylyl cyclase"
+],
+"AKT1": [
+"AKT1",
+"PKB",
+"RAC",
+"RAC-alpha serine/threonine-protein kinase",
+"Protein kinase B",
+"Protein kinase B alpha",
+"PKB alpha",
+"Proto-oncogene c-Akt",
+"RAC-PK-alpha"
+],
+"AKT2": [
+"AKT2",
+"RAC-beta serine/threonine-protein kinase",
+"Protein kinase Akt-2",
+"Protein kinase B beta",
+"PKB beta",
+"RAC protein kinase beta",
+"RAC-PK-beta"
+],
+"ALOX5": [
+"ALOX5",
+"LOG5",
+"Polyunsaturated fatty acid 5-lipoxygenase",
+"Arachidonate 5-lipoxygenase",
+"5-LO",
+"5-lipoxygenase"
+],
+"AR": [
+"AR",
+"DHTR",
+"NR3C4",
+"Androgen receptor",
+"Dihydrotestosterone receptor",
+"Nuclear receptor subfamily 3 group C member 4"
+],
+"ATR": [
+"ATR",
+"FRP1",
+"Serine/threonine-protein kinase ATR",
+"Ataxia telangiectasia and Rad3-related protein",
+"FRAP-related protein 1"
+],
+"ATXN1": [
+"ATXN1",
+"Ataxin-1",
+"Spinocerebellar ataxia type 1 protein",
+"ATX1",
+"SCA1"
+],
+"AURKA": [
+"AURKA",
+"AIK",
+"AIRK1",
+"ARK1",
+"AURA",
+"AYK1",
+"BTAK",
+"IAK1",
+"STK15",
+"STK6",
+"Aurora kinase A",
+"Aurora 2",
+"Aurora/IPL1-related kinase 1",
+"ARK-1",
+"Aurora-related kinase 1",
+"Breast tumor-amplified kinase",
+"Ipl1- and aurora-related kinase 1",
+"Serine/threonine-protein kinase 15",
+"Serine/threonine-protein kinase 6",
+"Serine/threonine-protein kinase Ayk1",
+"Serine/threonine-protein kinase aurora-A"
+],
+"BAD": [
+"BAD",
+"BBC6",
+"BCL2L8",
+"Bcl2-associated agonist of cell death",
+"Bcl-2-binding component 6",
+"Bcl-2-like protein 8",
+"Bcl2-L-8",
+"Bcl-xL/Bcl-2-associated death promoter",
+"Bcl2 antagonist of cell death"
+],
+"BCL2L1": [
+"BCL2L1",
+"BCL2L",
+"BCLX",
+"Bcl-2-like protein 1",
+"Bcl2-L-1",
+"Apoptosis regulator Bcl-X"
+],
+"BCL2L11": [
+"BCL2L11",
+"BIM",
+"Bcl-2-like protein 11",
+"Bcl2-L-11",
+"Bcl2-interacting mediator of cell death"
+],
+"BCR": [
+"BCR",
+"D22S662",
+"CML",
+"PHL",
+"ALL",
+"BCR activator of RhoGEF and GTPase"
+],
+"BDNF": [
+"BDNF",
+"Neurotrophic factor BDNF precursor form",
+"proBDNF",
+"Abrineurin",
+"Brain-derived neurotrophic factor"
+],
+"BMI1": [
+"BMI1",
+"Polycomb complex protein BMI-1",
+"Polycomb group RING finger protein 4",
+"RING finger protein 51",
+"PCGF4",
+"RNF51"
+],
+"BRCA1": [
+"BRCA1",
+"RNF53",
+"Breast cancer type 1 susceptibility protein",
+"RING finger protein 53",
+"RING-type E3 ubiquitin transferase BRCA1"
+],
+"CASP3": [
+"CASP3",
+"Caspase-3",
+"CASP-3",
+"Apopain",
+"Cysteine protease CPP32",
+"CPP-32",
+"Protein Yama",
+"SREBP cleavage activity 1",
+"SCA-1",
+"CPP32"
+],
+"CDK1": [
+"CDK1",
+"CDC2",
+"CDC28A",
+"CDKN1",
+"P34CDC2",
+"Cyclin-dependent kinase 1",
+"Cell division control protein 2 homolog",
+"Cell division protein kinase 1",
+"p34 protein kinase"
+],
+"CDK2": [
+"CDK2",
+"CDKN2",
+"Cyclin-dependent kinase 2",
+"Cell division protein kinase 2",
+"p33 protein kinase"
+],
+"CDK7": [
+"CDK7",
+"Cyclin-dependent kinase 7",
+"39 kDa protein kinase",
+"p39 Mo15",
+"CDK-activating kinase 1",
+"Cell division protein kinase 7",
+"Serine/threonine-protein kinase 1",
+"TFIIH basal transcription factor complex kinase subunit",
+"CAK",
+"CAK1",
+"CDKN7",
+"MO15",
+"STK1"
+],
+"CEP192": [
+"CEP192",
+"Centrosomal protein of 192 kDa",
+"Cep192",
+"Cep192/SPD-2",
+"KIAA1569"
+],
+"CHEK1": [
+"CHEK1",
+"CHK1",
+"Serine/threonine-protein kinase Chk1",
+"CHK1 checkpoint homolog",
+"Cell cycle checkpoint kinase",
+"Checkpoint kinase-1"
+],
+"CHUK": [
+"CHUK",
+"IKKA",
+"TCF16",
+"Inhibitor of nuclear factor kappa-B kinase subunit alpha",
+"I-kappa-B kinase alpha",
+"IKK-A",
+"IKK-alpha",
+"IkBKA",
+"IkappaB kinase",
+"Conserved helix-loop-helix ubiquitous kinase",
+"I-kappa-B kinase 1",
+"IKK-1",
+"IKK1",
+"Nuclear factor NF-kappa-B inhibitor kinase alpha",
+"NFKBIKA",
+"Transcription factor 16",
+"TCF-16"
+],
+"CREB1": [
+"CREB1",
+"Cyclic AMP-responsive element-binding protein 1",
+"CREB-1",
+"cAMP-responsive element-binding protein 1"
+],
+"CSK": [
+"CSK",
+"Tyrosine-protein kinase CSK",
+"C-Src kinase",
+"Protein-tyrosine kinase CYL"
+],
+"CTTN": [
+"CTTN",
+"Src substrate cortactin",
+"Amplaxin",
+"Oncogene EMS1",
+"EMS1"
+],
+"DZIP3": [
+"DZIP3",
+"E3 ubiquitin-protein ligase DZIP3",
+"DAZ-interacting protein 3",
+"RING-type E3 ubiquitin transferase DZIP3",
+"RNA-binding ubiquitin ligase of 138 kDa",
+"hRUL138",
+"KIAA0675"
+],
+"FER": [
+"FER",
+"TYK3",
+"Tyrosine-protein kinase Fer",
+"Feline encephalitis virus-related kinase FER",
+"Fujinami poultry sarcoma/Feline sarcoma-related protein Fer",
+"Proto-oncogene c-Fer",
+"Tyrosine kinase 3",
+"p94-Fer"
+],
+"FES": [
+"FES",
+"Tyrosine-protein kinase Fes/Fps",
+"Feline sarcoma/Fujinami avian sarcoma oncogene homolog",
+"Proto-oncogene c-Fes",
+"Proto-oncogene c-Fps",
+"p93c-fes",
+"FPS"
+],
+"GNAI1": [
+"GNAI1",
+"Guanine nucleotide-binding protein G(i) subunit alpha-1",
+"Adenylate cyclase-inhibiting G alpha protein"
+],
+"GNAO1": [
+"GNAO1",
+"Guanine nucleotide-binding protein G(o) subunit alpha"
+],
+"GNAS": [
+"GNAS",
+"GNAS1",
+"Guanine nucleotide-binding protein G(s) subunit alpha isoforms XLas",
+"Adenylate cyclase-stimulating G alpha protein",
+"Extra large alphas protein",
+"XLalphas"
+],
+"GNAT1": [
+"GNAT1",
+"Guanine nucleotide-binding protein G(t) subunit alpha-1",
+"Rod transducin",
+"Transducin alpha-1 chain",
+"GNATR"
+],
+"GSK3A": [
+"GSK3A",
+"Glycogen synthase kinase-3 alpha",
+"GSK-3 alpha",
+"Serine/threonine-protein kinase GSK3A"
+],
+"GSN": [
+"GSN",
+"Gelsolin",
+"AGEL",
+"Actin-depolymerizing factor",
+"ADF",
+"Brevin"
+],
+"H2AB1": [
+"H2AB1",
+"Histone H2A-Bbd type 1",
+"H2A Barr body-deficient",
+"H2A.B",
+"H2A.Bbd",
+"H2AFB1"
+],
+"H2AB2": [
+"H2AB2",
+"Histone H2A-Bbd type 2/3",
+"H2A Barr body-deficient",
+"H2A.Bbd",
+"H2AFB2",
+"H2ABBD",
+"H2AFB",
+"H2AFB3"
+],
+"H2AX": [
+"H2AX",
+"H2AFX",
+"Histone H2AX",
+"H2a/x",
+"Histone H2A.X"
+],
+"H3-3A": [
+"H3-3A",
+"Histone H3.3",
+"H3.3A",
+"H3F3",
+"H3F3A",
+"H3.3B",
+"H3F3B"
+],
+"HCK": [
+"HCK",
+"Tyrosine-protein kinase HCK",
+"Hematopoietic cell kinase",
+"Hemopoietic cell kinase",
+"p59-HCK/p60-HCK",
+"p59Hck",
+"p61Hck"
+],
+"HRAS": [
+"HRAS",
+"GTPase HRas",
+"H-Ras-1",
+"Ha-Ras",
+"Transforming protein p21",
+"c-H-ras",
+"p21ras",
+"HRAS1"
+],
+"IGF1R": [
+"IGF1R",
+"Insulin-like growth factor 1 receptor",
+"Insulin-like growth factor I receptor",
+"IGF-I receptor"
+],
+"KRAS": [
+"KRAS",
+"KRAS1",
+"K-Ras4B",
+"KRas proto-oncogene, GTPase"
+],
+"MAP2K1": [
+"MAP2K1",
+"MEK1",
+"PRKMK1",
+"Dual specificity mitogen-activated protein kinase kinase 1",
+"MAP kinase kinase 1",
+"MAPKK 1",
+"MKK1",
+"ERK activator kinase 1",
+"MAPK/ERK kinase 1",
+"MEK 1"
+],
+"MAP3K14": [
+"MAP3K14",
+"NIK",
+"Mitogen-activated protein kinase kinase kinase 14",
+"NF-kappa-beta-inducing kinase",
+"HsNIK",
+"Serine/threonine-protein kinase NIK"
+],
+"MAPK1": [
+"MAPK1",
+"ERK2",
+"PRKM1",
+"PRKM2",
+"Mitogen-activated protein kinase 1",
+"MAP kinase 1",
+"MAPK 1",
+"ERT1",
+"Extracellular signal-regulated kinase 2",
+"ERK-2",
+"MAP kinase isoform p42",
+"p42-MAPK",
+"Mitogen-activated protein kinase 2",
+"MAP kinase 2",
+"MAPK 2"
+],
+"MAPK3": [
+"MAPK3",
+"ERK1",
+"PRKM3",
+"Mitogen-activated protein kinase 3",
+"MAP kinase 3",
+"MAPK 3",
+"ERT2",
+"Extracellular signal-regulated kinase 1",
+"ERK-1",
+"Insulin-stimulated MAP2 kinase",
+"MAP kinase isoform p44",
+"p44-MAPK",
+"Microtubule-associated protein 2 kinase",
+"p44-ERK1"
+],
+"MAPK8": [
+"MAPK8",
+"JNK1",
+"PRKM8",
+"SAPK1",
+"SAPK1C",
+"Mitogen-activated protein kinase 8",
+"MAP kinase 8",
+"MAPK 8",
+"JNK-46",
+"Stress-activated protein kinase 1c",
+"SAPK1c",
+"Stress-activated protein kinase JNK1",
+"c-Jun N-terminal kinase 1"
+],
+"MAPK8IP2": [
+"MAPK8IP2",
+"C-Jun-amino-terminal kinase-interacting protein 2",
+"JIP-2",
+"JNK-interacting protein 2",
+"Islet-brain-2",
+"IB-2",
+"JNK MAP kinase scaffold protein 2",
+"Mitogen-activated protein kinase 8-interacting protein 2",
+"IB2",
+"JIP2",
+"PRKM8IPL"
+],
+"MAPK9": [
+"MAPK9",
+"JNK2",
+"PRKM9",
+"SAPK1A",
+"Mitogen-activated protein kinase 9",
+"MAP kinase 9",
+"MAPK 9",
+"JNK-55",
+"Stress-activated protein kinase 1a",
+"SAPK1a",
+"Stress-activated protein kinase JNK2",
+"c-Jun N-terminal kinase 2"
+],
+"MAPT": [
+"MAPT",
+"MAPTL",
+"MTBT1",
+"TAU",
+"Microtubule-associated protein tau",
+"Neurofibrillary tangle protein",
+"Paired helical filament-tau",
+"PHF-tau"
+],
+"MTCP1": [
+"MTCP1",
+"Cx9C motif-containing protein 4",
+"Mature T-cell proliferation 1 neighbor protein",
+"Mature T-cell proliferation-1 type A",
+"MTCP-1 type A",
+"Protein p8 MTCP-1",
+"p8MTCP1",
+"C6.1B",
+"MTCP1NB"
+],
+"MYC": [
+"MYC",
+"BHLHE39",
+"Myc proto-oncogene protein",
+"Class E basic helix-loop-helix protein 39",
+"bHLHe39",
+"Proto-oncogene c-Myc",
+"Transcription factor p64"
+],
+"NF1": [
+"NF1",
+"Neurofibromin",
+"Neurofibromatosis-related protein NF-1"
+],
+"NFKBIA": [
+"NFKBIA",
+"IKBA",
+"MAD3",
+"NFKBI",
+"NF-kappa-B inhibitor alpha",
+"I-kappa-B-alpha",
+"IkB-alpha",
+"IkappaBalpha",
+"Major histocompatibility complex enhancer-binding protein MAD3"
+],
+"PCK1": [
+"PCK1",
+"PEPCK1",
+"Phosphoenolpyruvate carboxykinase, cytosolic [GTP]",
+"PEPCK-C",
+"Serine-protein kinase PCK1"
+],
+"PDE6G": [
+"PDE6G",
+"Rod cGMP 3',5'-cyclic phosphodiesterase subunit gamma",
+"Rod GMP-PDE gamma",
+"PDEG"
+],
+"PIK3CG": [
+"PIK3CG",
+"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit gamma isoform",
+"PI3-kinase subunit gamma",
+"PI3K-gamma",
+"PI3Kgamma",
+"PtdIns-3-kinase subunit gamma",
+"Phosphatidylinositol 4,5-bisphosphate 3-kinase 110 kDa catalytic subunit gamma",
+"PtdIns-3-kinase subunit p110-gamma",
+"p110gamma",
+"Phosphoinositide-3-kinase catalytic gamma polypeptide",
+"Serine/threonine protein kinase PIK3CG",
+"p120-PI3K"
+],
+"PLK1": [
+"PLK1",
+"PLK",
+"Serine/threonine-protein kinase PLK1",
+"Polo-like kinase 1",
+"PLK-1",
+"Serine/threonine-protein kinase 13",
+"STPK13"
+],
+"PPARG": [
+"PPARG",
+"NR1C3",
+"Peroxisome proliferator-activated receptor gamma",
+"PPAR-gamma",
+"Nuclear receptor subfamily 1 group C member 3"
+],
+"PPP1CA": [
+"PPP1CA",
+"PPP1A",
+"Serine/threonine-protein phosphatase PP1-alpha catalytic subunit",
+"PP-1A"
+],
+"PPP1R8": [
+"PPP1R8",
+"Nuclear inhibitor of protein phosphatase 1",
+"NIPP-1",
+"Protein phosphatase 1 regulatory inhibitor subunit 8",
+"ARD1",
+"NIPP1"
+],
+"PRKACA": [
+"PRKACA",
+"PKACA",
+"cAMP-dependent protein kinase catalytic subunit alpha",
+"PKA C-alpha"
+],
+"PRKDC": [
+"PRKDC",
+"HYRC",
+"HYRC1",
+"DNA-dependent protein kinase catalytic subunit",
+"DNA-PK catalytic subunit",
+"DNA-PKcs",
+"DNPK1",
+"Ser-473 kinase",
+"S473K",
+"p460"
+],
+"RAF1": [
+"RAF1",
+"RAF",
+"RAF proto-oncogene serine/threonine-protein kinase",
+"Proto-oncogene c-RAF",
+"cRaf",
+"Raf-1"
+],
+"RPS6KA5": [
+"RPS6KA5",
+"MSK1",
+"Ribosomal protein S6 kinase alpha-5",
+"S6K-alpha-5",
+"90 kDa ribosomal protein S6 kinase 5",
+"Nuclear mitogen- and stress-activated protein kinase 1",
+"RSK-like protein kinase",
+"RSKL"
+],
+"SET": [
+"SET",
+"Protein SET",
+"HLA-DR-associated protein II",
+"Inhibitor of granzyme A-activated DNase",
+"IGAAD",
+"PHAPII",
+"Phosphatase 2A inhibitor I2PP2A",
+"I-2PP2A",
+"Template-activating factor I",
+"TAF-I"
+],
+"SETD1B": [
+"SETD1B",
+"Histone-lysine N-methyltransferase SETD1B",
+"Lysine N-methyltransferase 2G",
+"SET domain-containing protein 1B",
+"hSET1B",
+"KIAA1076",
+"KMT2G",
+"SET1B"
+],
+"SLBP": [
+"SLBP",
+"Histone RNA hairpin-binding protein",
+"Histone stem-loop-binding protein",
+"HBP"
+],
+"SMO": [
+"SMO",
+"SMOH",
+"Protein smoothened",
+"Protein Gx"
+],
+"SOS1": [
+"SOS1",
+"Son of sevenless homolog 1",
+"SOS-1"
+],
+"SRC": [
+"SRC",
+"SRC1",
+"Proto-oncogene tyrosine-protein kinase Src",
+"Proto-oncogene c-Src",
+"pp60c-src",
+"p60-Src"
+],
+"STAT5A": [
+"STAT5A",
+"STAT5",
+"Signal transducer and activator of transcription 5A"
+],
+"TCF3": [
+"TCF3",
+"BHLHB21",
+"E2A",
+"ITF1",
+"Transcription factor E2-alpha",
+"Class B basic helix-loop-helix protein 21",
+"bHLHb21",
+"Immunoglobulin enhancer-binding factor E12/E47",
+"Immunoglobulin transcription factor 1",
+"Kappa-E2-binding factor",
+"Transcription factor 3",
+"TCF-3",
+"Transcription factor ITF-1"
+],
+"TP53": [
+"TP53",
+"P53",
+"Cellular tumor antigen p53",
+"Antigen NY-CO-13",
+"Phosphoprotein p53",
+"Tumor suppressor p53"
+],
+"TRIM21": [
+"TRIM21",
+"E3 ubiquitin-protein ligase TRIM21",
+"52 kDa Ro protein",
+"52 kDa ribonucleoprotein autoantigen Ro/SS-A",
+"RING finger protein 81",
+"Ro(SS-A)",
+"Sjoegren syndrome type A antigen",
+"SS-A",
+"Tripartite motif-containing protein 21",
+"RNF81",
+"RO52",
+"SSA1"
+],
+"UBAP2L": [
+"UBAP2L",
+"Ubiquitin-associated protein 2-like",
+"Protein NICE-4",
+"RNA polymerase II degradation factor UBAP2L",
+"KIAA0144",
+"NICE4"
+]
+}

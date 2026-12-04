@@ -1,0 +1,25 @@
+{
+ "gene": "UCP3",
+ "short_names": {
+  "UCP3": 129
+ },
+ "k": 20,
+ "cases": 129,
+ "methods": {
+  "corpus": {
+   "accuracy": 1.0,
+   "gene_found": 129,
+   "gene": 129,
+   "other_found": 0,
+   "other": 0
+  },
+  "nearest": {
+   "accuracy": 1.0,
+   "gene_found": 129,
+   "gene": 129,
+   "other_found": 0,
+   "other": 0,
+   "with_local_definitions": 127
+  }
+ }
+}

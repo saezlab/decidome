@@ -1,0 +1,1 @@
+{"call": 0, "seconds": 407, "turns": 46, "subtype": "success", "error": false, "cost_equiv_usd": 1.9, "input": 2050546, "output": 24845, "tools": {"Bash": 13, "Grep": 10, "Glob": 1, "Read": 13, "Write": 4, "Edit": 4}, "denied": ["Bash"]}

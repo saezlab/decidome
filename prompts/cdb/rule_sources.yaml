@@ -1,0 +1,109 @@
+# Where each line of the guideline prompt comes from: one entry per line of the question, in order.
+#   line    the line's number in the question (prompts/cdb/guideline_prompt.yaml)
+#   rule    the rule's id, used in the prompt notes and the self-improvement records
+#   role    question (line 1, the question itself), wording (SIGNOR line 4: how the benchmark's statements are worded) or
+#           rule (a curation rule): SIGNOR has 21 rules in 23 lines, connectomeDB2025 14 in 15
+#   source  the source, with the quoted passages it restates
+#   kind    verbatim: the line restates the source in plain wording; reading: our consequence of the source for judging;
+#           fit: the line describes the benchmark's statements, not a source rule. For connectomeDB2025 also whether the
+#           rule is stated in the papers' text or inferred from a rejection category, a curator comment or an example.
+# As printed in the Supplementary Note on the benchmarks' prompts, where tools/prompt_notes.py typesets the
+# annotations from this file. The answers' wording is a reading of the rule cited under `answers`. No line is read by
+# code that builds a request.
+prompt: prompts/cdb/guideline_prompt.yaml
+sources:
+  §1: 'the connectomeDB2025 paper: Liu et al., Nucleic Acids Research 2025, doi:10.1093/nar/gkaf1108 (liu2026connectomedb)'
+  §2: the rejection categories and curator comments of the connectomeDB2025 paper's Supplementary Table 1, with the number
+    of rejected interactions in parentheses
+  §3: 'the connectomeDB2020 paper: Hou et al., Nature Communications 2020 (PMC7538930)'
+  §4: 'the connectomeDB 2015 paper: Ramilowski et al., Nature Communications 2015 (PMC4525178)'
+lines:
+- line: 1
+  rule: C1
+  role: question
+  source: our definition of the task; statements use human gene symbols (mouse symbols mapped to their human orthologue).
+  kind: fit.
+- line: 2
+  rule: C2
+  role: rule
+  source: '§1: “each pair requires primary experimental evidence in a research article or preprint”; “an assertion that a
+    specific publication provides primary evidence”; §2 “No primary evidence” (2929).'
+  kind: verbatim (“itself” from “a specific publication provides”). Stated.
+- line: 3
+  rule: C3
+  role: rule
+  source: '§1: “references were screened to exclude review articles”; §1 search prompt “Exclude reviews ...”; §2 the table’s
+    Review: Yes/No column.'
+  kind: verbatim. Stated.
+- line: 4
+  rule: C4
+  role: rule
+  source: '§1: “high-throughput protein–protein interaction data without direct experimental validation should be approached
+    with caution”; §2 comment “High throughput” (154) under “No primary literature support”; §4: such pairs only “putative”.'
+  kind: reading (the papers say “with caution”; the rejections are what the curators did). Inferred (rejection category),
+    backed by stated caution.
+- line: 5
+  rule: C5
+  role: rule
+  source: '§1 curators’ search prompt: “primary evidence that {ligand} and {receptor} directly bind to or interact with each
+    other as a ligand-receptor pair”; §1 “failed to uncover direct experimental evidence”.'
+  kind: verbatim. Stated (search prompt).
+- line: 6
+  rule: C7
+  role: rule
+  source: '§1 (background, 2025 paper): “ligand–receptor interactions, in which a ligand produced by one cell binds to a receptor
+    on another, triggering intracellular signalling cascades”; §1 “did not represent a true ligand–receptor relationship”;
+    §2 “Not a ligand-receptor pair” (191); §4 “not a genuine ligand or receptor”.'
+  kind: verbatim (attributed as the papers’ description, not as a curation criterion). Stated.
+- line: 7
+  rule: C7b
+  role: rule
+  source: §1 search prompt asks only that the two “directly bind to or interact with each other as a ligand-receptor pair”;
+    no §2 rejection category is about signalling not shown.
+  kind: reading. Inferred (from the criterion and the absence of a rejection category).
+- line: 8
+  rule: C8
+  role: rule
+  source: §2 comment “Intracellular interaction” (289) under “Not a ligand-receptor pair”; §1 FGF11–FGF14 “intracellular proteins
+    not involved in cell–cell signalling”.
+  kind: reading. Inferred (rejection category, with a stated example).
+- line: 9
+  rule: C9
+  role: rule
+  source: §2 comment “In-cis interaction” (64) under “Not a ligand-receptor pair”; §1 description “one cell ... another”.
+  kind: reading. Inferred (rejection category).
+- line: 10
+  rule: C10
+  role: rule
+  source: '§1: “peptide-based ligand–receptor pairs”; “does not model signalling via non-peptide ligands”; §2 comment “Not
+    a protein-protein interaction” (25).'
+  kind: verbatim (scope) + reading (“must interact as proteins”). Stated (scope) + inferred (rejection comment).
+- line: 11
+  rule: C11
+  role: rule
+  source: '§1: “simplex directional interactions”; §2 comment “Wrong direction” (15).'
+  kind: reading. Stated (directional model) + inferred (rejection comment).
+- line: 12
+  rule: C12
+  role: rule
+  source: '§1: “In the case of bidirectional signalling, where signals are triggered in both cells, the pair is modelled as
+    two directional interactions.”'
+  kind: verbatim + reading (after “so”). Stated.
+- line: 13
+  rule: C13
+  role: rule
+  source: '§1: “For heteromeric receptors and ligands, connectomeDB splits complexes into simplex pairs” and the TNFSF13:TNFSF13B
+    example; §3 (2020) excluded heteromers.'
+  kind: verbatim + reading (after the colon, from the example). Stated (2025).
+- line: 14
+  rule: C14
+  role: rule
+  source: '§1: “retaining only those derived from vertebrate species”; “1199 pairs were supported by cross-species experiments”;
+    “anchored to 3550 human ortholog pairs and 29 mouse-specific pairs”.'
+  kind: verbatim + reading (orthologues count). Stated.
+- line: 15
+  rule: C15
+  role: rule
+  source: '§1: “Other reasons included incorrect gene symbols”; §2 comments “Wrong gene symbol” (4), “Old paper without gene
+    symbol” (18).'
+  kind: reading. Stated (reason) + inferred (comments).

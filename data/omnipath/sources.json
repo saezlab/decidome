@@ -1,0 +1,17 @@
+{
+ "interactions": {
+  "url": "https://omnipathdb.org/interactions?genesymbols=yes&fields=sources,references,type&datasets=omnipath,pathwayextra,kinaseextra,ligrecextra,dorothea,collectri,tf_target",
+  "retrieved": "2026-11-11",
+  "rows": 271248
+ },
+ "enz_sub": {
+  "url": "https://omnipathdb.org/enz_sub?genesymbols=yes&fields=sources,references",
+  "retrieved": "2026-11-11",
+  "rows": 41505
+ },
+ "complexes": {
+  "url": "https://omnipathdb.org/complexes",
+  "retrieved": "2026-11-11",
+  "rows": 52085
+ }
+}

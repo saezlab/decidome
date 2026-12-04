@@ -1,0 +1,16 @@
+{"out": "brief_fig1",
+ "width_mm": 162, "height_mm": 145.9,
+ "panels": [
+  {"source": "panels/cost_accuracy_proclaim.pdf", "panel": "a", "letter": "a",
+   "clip": [2.3, 12.0, 231.9, 229.4], "at_mm": [1.85, 0]},
+  {"source": "panels/cost_accuracy_proclaim.pdf", "panel": "b", "letter": "b",
+   "clip": [231.9, 12.0, 454.0, 229.4], "at_mm": [82.85, 0]},
+  {"source": "panels/cost_accuracy_proclaim.pdf",
+   "clip": [12.2, 238.4, 306.2, 250.5], "at_mm": [5.35, 78.9]},
+  {"source": "panels/cost_accuracy_proclaim.pdf",
+   "clip": [9.8, 252.2, 193.0, 264.0], "at_mm": [4.5, 83.2]},
+  {"source": "panels/confidence.pdf", "panel": "d", "letter": "c",
+   "clip": [242.8, 172.4, 459.2, 328.0], "at_mm": [3.72, 91.0]},
+  {"source": "panels/confidence.pdf", "panel": "c", "letter": "d",
+   "clip": [8.8, 172.4, 230.3, 328.0], "at_mm": [83.9, 91.0]}
+ ]}

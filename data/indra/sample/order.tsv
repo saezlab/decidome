@@ -1,0 +1,2946 @@
+order	sampled	gene	curated_partners	gene_groups
+1	1	HOXA1	26	HOXL subclass homeoboxes
+2	1	UCP3	11	Solute carrier family 25
+3	1	AQP4	13	Aquaporins
+4	1	PCK2	28	Decarboxylases
+5	1	MMP7	48	M10 matrix metallopeptidases|Elastases
+6	1	NKX6-1	15	NKL subclass homeoboxes and pseudogenes
+7	1	JAK3	52	Jak family tyrosine kinases
+8	1	CXCL16	20	Chemokine ligands|Scavenger receptors
+9	1	FOXC2	23	Forkhead boxes
+10	1	IL31	23	Interleukins
+11	0	GYS1	26	Glycosyl transferases group 1 domain containing
+12	0	GTF2H4	17	Nucleotide excision repair|General transcription factor IIH complex subunits
+13	0	FH	11	Carbon-oxygen lyases
+14	0	PTPN7	13	Protein tyrosine phosphatases non-receptor type
+15	0	PXN	60	LIM domain containing
+16	0	PYCARD	18	Caspase recruitment domain containing|Pyrin domain containing
+17	0	GLO1	12	Glyoxalase domain containing
+18	0	PBK	24	PDZ binding kinase family
+19	0	MELK	21	MELK family kinases
+20	0	GCK	26	Hexokinase family
+21	0	FDPS	10	
+22	0	BIRC2	52	Ring finger proteins|Baculoviral IAP repeat containing|Caspase recruitment domain containing|RING finger E3 ubiquitin protein ligases
+23	0	PTCH1	24	Solute carrier family 65
+24	0	BARD1	21	Ring finger proteins|Ankyrin repeat domain containing|BRCA1 B complex|RING finger E3 ubiquitin protein ligases
+25	0	CIITA	62	NLR family
+26	0	CYP11B2	10	Cytochrome P450 family 11
+27	0	HSPA8	37	Heat shock 70kDa proteins|Spliceosomal C complex|Spliceosomal P complex
+28	0	SORT1	15	
+29	0	PTPRB	14	Fibronectin type III domain containing|Protein tyrosine phosphatases receptor type
+30	0	CDC6	35	
+31	0	SOX11	13	SRY-box transcription factors
+32	0	WEE1	59	WEE family tyrosine specific kinases
+33	0	NEUROD2	11	Basic helix-loop-helix proteins
+34	0	DLG3	19	Protein phosphatase 1 regulatory subunits|Membrane associated guanylate kinases|PDZ domain containing|SH3 domain containing
+35	0	RETN	17	
+36	0	IHH	20	Hedgehog signaling molecule family|MicroRNA protein coding host genes
+37	0	RPS6KA2	34	MAPK activated protein kinases|MicroRNA protein coding host genes|Ribosomal protein S6 kinase family
+38	0	LATS2	29	Large tumor suppressor kinase family
+39	0	PTTG1	55	
+40	0	RINT1	10	NRZ tethering complex
+41	0	EFNB2	22	Ephrins
+42	0	UGT2B15	25	UDP glucuronosyltransferases
+43	0	ACKR3	11	Atypical chemokine receptors
+44	0	BATF	23	Basic leucine zipper ATF-like transcription factor family
+45	0	IER3	31	
+46	0	MFGE8	10	
+47	0	PSMD4	12	Proteasome
+48	0	MCM6	15	MCM family|minichromosome maintenance 2-7 complex
+49	0	APOM	26	Apolipoproteins|Lipocalins
+50	0	MMP26	23	M10 matrix metallopeptidases
+51	0	SPHK1	38	Sphingosine kinase family
+52	0	OPRK1	15	Opioid receptors
+53	0	AIFM1	13	Flavoproteins|AIF family
+54	0	PIAS4	22	Zinc fingers MIZ-type
+55	0	CYP2C9	16	Cytochrome P450 family 2
+56	0	HOOK2	14	FHF complex|HOOK family
+57	0	SSTR2	17	Somatostatin receptors
+58	0	FGF21	20	Fibroblast growth factor family
+59	0	FOXF2	15	Forkhead boxes
+60	0	MCM2	24	MCM family|minichromosome maintenance 2-7 complex
+61	0	INSIG1	11	
+62	0	BRD4	30	Bromodomain and extra-terminal domain family|Bromodomain containing
+63	0	CD3D	17	CD molecules|CD3 subunits of T-cell receptor complex
+64	0	TSHR	23	Glycoprotein hormone receptors
+65	0	CDK5R1	26	Cyclin dependent kinase 5 regulatory subunit family
+66	0	RGS2	11	Receptor ligands|Regulators of G-protein signaling
+67	0	CDK1	395	Cyclin dependent kinases|Centriolar satellite proteins
+68	0	SUFU	16	
+69	0	H2BC11	22	H2B histones
+70	0	IFNLR1	10	Interferon receptors
+71	0	HLA-E	28	Histocompatibility complex|C1-set domain containing
+72	0	MLH1	24	MutL homologs|BRCA1-associated genome surveillance complex
+73	0	NUP153	12	Zinc fingers RANBP2-type|Nucleoporins
+74	0	NELFCD	16	Armadillo like helical domain containing|Negative elongation factor complex members
+75	0	CTNND2	20	Armadillo repeat containing|p120 catenin family
+76	0	F8	21	Multicopper oxidase family|Coagulation factors
+77	0	MAGI2	14	Membrane associated guanylate kinases|PDZ domain containing
+78	0	GRIA1	25	Glutamate ionotropic receptor AMPA type subunits
+79	0	DAG1	27	
+80	0	GCH1	14	MicroRNA protein coding host genes
+81	0	IL15	33	Interleukins|Interleukin 2 family
+82	0	FAF1	18	UBX domain containing
+83	0	POU2AF1	10	
+84	0	NRP1	52	CD molecules|Neuropilin family
+85	0	CEBPD	88	CCAAT/enhancer binding proteins
+86	0	ATP2A2	26	ATPases Ca2+ transporting
+87	0	PDPK1	71	3-phosphoinositide dependent protein kinase 1 family
+88	0	RUVBL1	18	AAA ATPases|INO80 complex subunits|Helicases|SRCAP complex subunits|R2TP complex|Tip60/Nua4 histone acetyltransferase complex subunits|R2SP complex
+89	0	F5	10	Multicopper oxidase family|Coagulation factors
+90	0	ORM1	12	Lipocalins
+91	0	KLF2	49	Zinc fingers C2H2-type|KLF transcription factors
+92	0	REG3A	25	C-type lectin domain containing|Regenerating family
+93	0	OVOL1	12	Zinc fingers C2H2-type|SNAG transcriptional repressors
+94	0	DCC	30	Fibronectin type III domain containing|I-set domain containing|MicroRNA protein coding host genes
+95	0	FCGR1A	14	CD molecules|Immunoglobulin like domain containing|Fc receptors
+96	0	NPPB	48	Natriuretic peptides
+97	0	CDH3	16	Type I classical cadherins
+98	0	GLIS3	10	Zinc fingers C2H2-type
+99	0	CA9	16	Carbonic anhydrases
+100	0	ACHE	10	Blood group antigens|Cholinesterase family
+101	0	PRKAG1	56	Protein kinase AMP-activated non-catalytic subunit gamma family
+102	0	POU4F2	23	POU class homeoboxes and pseudogenes
+103	0	MAPKAP1	12	MTOR complex 2
+104	0	SYN1	28	Synapsins
+105	0	NUPR1	10	
+106	0	HOXC6	19	HOXL subclass homeoboxes
+107	0	GTF2H3	12	Nucleotide excision repair|General transcription factor IIH complex subunits
+108	0	DCK	11	Deoxyribonucleoside kinases
+109	0	SFTPA1	18	Collectins|C-type lectin domain containing
+110	0	JUND	322	Jun transcription factor family
+111	0	NOTCH2	37	Notch receptors
+112	0	AVP	15	Arginine vasopressin/oxytocin peptide family
+113	0	HLA-C	25	Histocompatibility complex|C1-set domain containing
+114	0	GTF2B	21	General transcription factors|Acyltransferases
+115	0	IGF2R	19	CD molecules|MRH domain containing
+116	0	PPP3CA	50	Protein phosphatase catalytic subunits|MicroRNA protein coding host genes|Calcineurin subunits
+117	0	INPPL1	10	SH2 domain containing|Sterile alpha motif domain containing|Phosphoinositide phosphatases
+118	0	ALOX12	11	Arachidonate lipoxygenases
+119	0	HSPA4	31	Heat shock 70kDa proteins
+120	0	NCOA2	29	Basic helix-loop-helix proteins|Lysine acetyltransferases|PAS domain containing
+121	0	CCL13	28	Chemokine ligands
+122	0	CREB1	512	CREB1 transcription factor family
+123	0	SUN1	17	SUN family
+124	0	TAGLN	38	Transgelin family
+125	0	GRB7	15	Pleckstrin homology domain containing|SH2 domain containing|Growth factor receptor bound protein 7 family
+126	0	PIAS1	38	Zinc fingers MIZ-type
+127	0	PDX1	76	HOXL subclass homeoboxes
+128	0	NXF1	12	MicroRNA protein coding host genes
+129	0	NFKB2	333	Ankyrin repeat domain containing|NF-kappa B complex subunits|IPT domain containing|NFKB inhibitor family
+130	0	NTF3	10	Neurotrophins
+131	0	SPN	11	CD molecules
+132	0	E2F7	13	E2F transcription factors
+133	0	LPIN1	11	Lipins|MicroRNA protein coding host genes
+134	0	NONO	13	Protein phosphatase 1 regulatory subunits|RNA binding motif containing
+135	0	GSC	17	PRD class homeoboxes and pseudogenes
+136	0	MIB1	12	Ring finger proteins|Zinc fingers ZZ-type|Ankyrin repeat domain containing|MicroRNA protein coding host genes|Centriolar satellite proteins|RING finger E3 ubiquitin protein ligases
+137	0	FBXW8	16	WD repeat domain containing|F-box and WD repeat domain containing
+138	0	ITPR2	10	Inositol 1,4,5-triphosphate receptors|Cilia and flagella associated
+139	0	PPARGC1A	107	RNA binding motif containing
+140	0	FYN	230	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+141	0	PPARD	137	Peroxisome proliferator activated receptors
+142	0	TP53RK	10	KEOPS complex|TP53 regulating kinase family
+143	0	LRP8	16	Low density lipoprotein receptors
+144	0	XBP1	52	Basic leucine zipper proteins
+145	0	RNF8	22	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+146	0	H3C1	31	H3 histones|Proteins encoded by multiple genes
+147	0	MEN1	21	
+148	0	UFD1	13	VCP-Ufd1-Npl4 complex subunits
+149	0	YWHAE	31	14-3-3 phospho-serine/phospho-threonine binding proteins
+150	0	NRG1	18	I-set domain containing|Neuregulins
+151	0	TRPV6	23	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily V
+152	0	HOXD13	14	HOXL subclass homeoboxes
+153	0	MAP3K10	21	Mitogen-activated protein kinase kinase kinases|Mixed lineage kinase family|SH3 domain containing
+154	0	CLDN1	23	Claudins
+155	0	VEGFC	21	VEGF family
+156	0	CANX	13	
+157	0	HOXB13	13	HOXL subclass homeoboxes
+158	0	MAPK1	405	Mitogen-activated protein kinase 3 and 1 (ERK1/2) family
+159	0	DOK1	25	Docking protein family
+160	0	CD2AP	18	SH3 domain containing
+161	0	APOA5	12	Apolipoproteins
+162	0	MAP3K4	23	Mitogen-activated protein kinase kinase kinases|STE11 kinase family
+163	0	CD163	13	CD molecules|Scavenger receptors|Scavenger receptor cysteine rich domain containing
+164	0	ATG9A	15	Autophagy related
+165	0	BACH1	32	BTB domain containing|BACH transcriptional regulator family
+166	0	IL6	139	Interleukins|Interleukin 6 type cytokine family
+167	0	MAP2	21	A-kinase anchoring proteins
+168	0	NEDD8	12	
+169	0	ESRRG	16	Estrogen related receptors
+170	0	SOX10	37	SRY-box transcription factors
+171	0	KRT18	22	Keratins, type I
+172	0	ZFYVE27	15	Zinc fingers FYVE-type
+173	0	PPM1B	16	Protein phosphatases, Mg2+/Mn2+ dependent
+174	0	GATA6	60	GATA zinc finger domain containing
+175	0	DLK1	19	
+176	0	PHLPP1	15	Pleckstrin homology domain containing|Protein phosphatases, Mg2+/Mn2+ dependent
+177	0	OSM	13	Interleukin 6 type cytokine family
+178	0	VLDLR	20	Low density lipoprotein receptors
+179	0	WNK4	37	WNK lysine deficient protein kinases
+180	0	AURKA	136	Protein phosphatase 1 regulatory subunits|Aurora kinase family
+181	0	IL13	60	Interleukins
+182	0	PREX1	28	Pleckstrin homology domain containing|Dbl family Rho GEFs|PDZ domain containing|DEP domain containing
+183	0	RIPK1	62	Ripoptosome|Receptor interacting serine/threonine kinase family
+184	0	LYZ	13	Lysozymes, c-type
+185	0	ITGA7	20	Integrin alpha subunits
+186	0	IL2RB	30	CD molecules|Interleukin receptors
+187	0	CEACAM5	11	CD molecules|V-set domain containing|I-set domain containing|CEA cell adhesion molecule family
+188	0	UBE2D3	11	Ubiquitin conjugating enzymes E2
+189	0	PAK6	20	p21 (RAC1) activated kinase family
+190	0	CCNC	13	Cyclins|Mediator complex
+191	0	RPS6KA3	77	MAPK activated protein kinases|Ribosomal protein S6 kinase family
+192	0	GP6	12	Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+193	0	NR2F6	17	Nuclear receptor subfamily 2 group F
+194	0	BCL11A	15	Zinc fingers C2H2-type|BAF complex subunits
+195	0	GRAP	23	SH2 domain containing|SH3 domain containing|Growth factor receptor bound protein 2 family
+196	0	COL5A2	10	MicroRNA protein coding host genes|Fibrillar collagens
+197	0	G3BP1	13	RNA binding motif containing|Endoribonucleases
+198	0	WNT9A	12	Wnt family|MicroRNA protein coding host genes
+199	0	EYA3	10	EYA transcriptional coactivator and phosphatases
+200	0	MCM5	16	MCM family|minichromosome maintenance 2-7 complex
+201	0	RYK	14	Pseudokinases|WNT binding RTK type pseudokinases
+202	0	SIK2	12	SIK family kinases
+203	0	PITX3	15	PRD class homeoboxes and pseudogenes
+204	0	YWHAZ	41	14-3-3 phospho-serine/phospho-threonine binding proteins
+205	0	GATA1	183	GATA zinc finger domain containing
+206	0	CTCF	66	Zinc fingers C2H2-type|Cilia and flagella associated
+207	0	F2RL1	23	F2R receptors
+208	0	HOXA7	15	HOXL subclass homeoboxes
+209	0	LAMA5	13	Laminin subunits|MicroRNA protein coding host genes
+210	0	GATA5	16	GATA zinc finger domain containing
+211	0	ZIC1	20	Zinc fingers C2H2-type|ZIC family zinc fingers
+212	0	NOTCH4	40	Notch receptors
+213	0	FOXQ1	12	Forkhead boxes
+214	0	CXCL12	74	Chemokine ligands
+215	0	DAPK2	16	Death associated protein kinases
+216	0	CD69	27	CD molecules|C-type lectin domain containing
+217	0	TTR	27	Gla domain containing
+218	0	F12	15	Serine proteases|Kringle domain containing|Coagulation factors
+219	0	PDGFB	24	PDGF family ligands
+220	0	HLA-F	14	Histocompatibility complex|C1-set domain containing
+221	0	GABARAP	15	Autophagy related|GABA type A receptor-associated protein family
+222	0	SELE	61	CD molecules|Selectins|Sushi domain containing|C-type lectin domain containing
+223	0	GADD45B	31	Growth arrest and DNA damage inducible family
+224	0	CD82	34	CD molecules|Tetraspanin family
+225	0	SKP2	67	F-box and leucine rich repeat proteins|E3 ubiquitin ligases
+226	0	PIK3C3	23	Phosphatidylinositol 3-kinase family|PIK3C3 complex subunits
+227	0	PPM1D	36	Protein phosphatases, Mg2+/Mn2+ dependent
+228	0	ID1	65	Basic helix-loop-helix proteins|Inhibitor of DNA binding family
+229	0	SHH	66	Hedgehog signaling molecule family
+230	0	MAPK8IP3	13	MicroRNA protein coding host genes
+231	0	DCX	10	Doublecortin superfamily
+232	0	GH1	53	Growth hormone family
+233	0	NR4A3	24	Nuclear receptor subfamily 4 group A
+234	0	ACVR2A	42	Type 2 receptor serine/threonine kinases|BMP receptors
+235	0	TIMM10	10	TIM22 complex
+236	0	PTH1R	15	Parathyroid hormone receptors
+237	0	CXCR2	41	CD molecules|Interleukin receptors|C-X-C motif chemokine receptors
+238	0	KDM5C	12	PHD finger proteins|AT-rich interaction domain containing|MicroRNA protein coding host genes|Lysine demethylase 5 family
+239	0	DAPK3	30	Death associated protein kinases|MicroRNA protein coding host genes
+240	0	ALB	38	Albuminoid family
+241	0	DYNC1H1	10	Dynein 1 complex subunits|Dynein heavy chains
+242	0	AMOTL1	10	
+243	0	NEDD4	45	Nedd4 family E3 ubiquitin protein ligases
+244	0	MAFB	32	Large MAF bZIP transcription factor family
+245	0	IL22RA1	10	Interleukin receptors
+246	0	REL	332	NF-kappa B complex subunits|IPT domain containing
+247	0	IFNAR1	29	Interferon receptors
+248	0	LAMB1	36	Laminin subunits
+249	0	FOXM1	141	Forkhead boxes|FOXM1-MMB complex subunits
+250	0	DSG4	11	Desmosomal cadherins
+251	0	ABCB1	102	CD molecules|ATP binding cassette subfamily B|ATPase phospholipid transporting
+252	0	HCFC1	18	Protein phosphatase 1 regulatory subunits|ATAC complex|NSL histone acetyltransferase complex
+253	0	SUPT5H	10	
+254	0	KDM4C	11	PHD finger proteins|Tudor domain containing|Lysine demethylase 4 family
+255	0	HK1	12	Hexokinase family
+256	0	PLD2	19	Phospholipases
+257	0	CTLA4	22	CD molecules|V-set domain containing
+258	0	CCNH	31	Cyclins|CDK activating kinase complex
+259	0	TAL1	59	Basic helix-loop-helix proteins
+260	0	CDCA8	11	Chromosomal passenger complex
+261	0	PRKAB1	64	Protein kinase AMP-activated non-catalytic subunit beta family
+262	0	KCNQ1	12	Potassium voltage-gated channels
+263	0	CAMK1	34	CAMK1 family
+264	0	RFC5	11	AAA ATPases|Replication factor C
+265	0	STK38	24	Serine/threonine kinase 38 family
+266	0	TLK1	12	Tousled like kinase family
+267	0	ICAM1	91	CD molecules|Receptor ligands|Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+268	0	PHKA1	12	Phosphorylase kinase subunits
+269	0	MZF1	23	Zinc fingers C2H2-type|SCAN domain containing
+270	0	ATP1A1	18	ATPase Na+/K+ transporting subunits
+271	0	S1PR1	18	Sphingosine 1-phosphate receptors|CD molecules
+272	0	KRT8	28	Keratins, type II
+273	0	WNT5A	40	Wnt family
+274	0	DHFR	16	Dihydrofolate reductase family
+275	0	RET	68	Cadherin related|Ret proto-oncogene family
+276	0	HK2	19	Hexokinase family
+277	0	GPRC5A	25	G protein-coupled receptors, Class C orphans
+278	0	WNT3	12	Wnt family
+279	0	SOX9	159	SRY-box transcription factors
+280	0	POLA1	17	DNA polymerases
+281	0	TRERF1	14	Zinc fingers C2H2-type|Myb/SANT domain containing
+282	0	CR2	36	CD molecules|Sushi domain containing|Complement system regulators and receptors
+283	0	SLC29A1	10	Blood group antigens|Solute carrier family 29
+284	0	RAB7A	10	RAB, member RAS oncogene GTPases
+285	0	S100A8	14	S100 calcium binding proteins|EF-hand domain containing
+286	0	PADI1	18	Peptidyl arginine deiminases
+287	0	KIF5C	12	Kinesins
+288	0	PSEN1	55	Presenilin family|Gamma-secretase complex subunits
+289	0	MET	111	IPT domain containing|MET proto-oncogene, receptor tyrosine kinase family
+290	0	IL5RA	14	CD molecules|Interleukin receptors
+291	0	GP9	10	CD molecules
+292	0	NECTIN2	12	CD molecules|V-set domain containing|C2-set domain containing|Nectins and nectin-like molecules
+293	0	PAX6	137	PRD class homeoboxes and pseudogenes|Paired boxes
+294	0	PGR	188	Nuclear receptor subfamily 3 group C
+295	0	COL1A1	68	Fibrillar collagens
+296	0	CD151	11	Blood group antigens|CD molecules|Tetraspanin family
+297	0	BRAF	53	Mitogen-activated protein kinase kinase kinases|RAF family
+298	0	VCP	42	AAA ATPases|VCP-Ufd1-Npl4 complex subunits
+299	0	HESX1	14	PRD class homeoboxes and pseudogenes
+300	0	CDC25C	46	Protein phosphatase 1 regulatory subunits|Class III Cys-based CDC25 phosphatases
+301	0	GAST	36	Neuropeptides
+302	0	THRA	51	Thyroid hormone receptors
+303	0	FGF19	12	Fibroblast growth factor family
+304	0	CTNNA1	14	Alpha catenins
+305	0	EFNB3	10	Ephrins
+306	0	MAPK7	30	Armadillo like helical domain containing|Mitogen-activated protein kinase 7 (ERK5) family
+307	0	HMGN1	18	Canonical high mobility group
+308	0	SSTR1	11	Somatostatin receptors
+309	0	NUP98	13	Nucleoporins
+310	0	MTTP	15	
+311	0	ATG5	18	Autophagy related|Atypical E3 ubiquitin ligases
+312	0	KAT6A	14	PHD finger proteins|MYST type domain containing lysine acetyltransferases|Zinc fingers MYST C2HC-type
+313	0	NPR1	16	Transmembrane guanylate cyclases
+314	0	LRP6	82	Low density lipoprotein receptors
+315	0	CENPA	11	H3 histones
+316	0	TGIF1	19	TALE class homeoboxes and pseudogenes
+317	0	FGF4	16	Receptor ligands|Fibroblast growth factor family
+318	0	RAMP3	12	Receptor (G protein-coupled) activity modifying proteins
+319	0	TARDBP	13	RNA binding motif containing
+320	0	SCARB1	29	Scavenger receptors
+321	0	CAPN1	46	EF-hand domain containing|Calpains
+322	0	CD1D	10	CD molecules|C1-set domain containing
+323	0	MEAF6	11	Tip60/Nua4 histone acetyltransferase complex subunits|MicroRNA protein coding host genes
+324	0	SOX3	19	SRY-box transcription factors
+325	0	CRX	20	Orthodenticle homeobox family
+326	0	IFNA1	29	Interferons|Proteins encoded by multiple genes
+327	0	IRAK2	13	Interleukin 1 receptor associated kinase family
+328	0	PFKFB2	13	6-phosphofructo-2-kinase/fructose-2,6-biphosphatase family
+329	0	DNMT3B	38	PWWP domain containing|7BS C5-cytosine DNA/RNA methyltransferases|DNA/RNA methyltransferases
+330	0	SFRP2	13	Secreted frizzled-related proteins
+331	0	SLC19A1	10	Minor histocompatibility antigens|Solute carrier family 19
+332	0	IGFBP5	18	Insulin like growth factor binding proteins
+333	0	CAMK4	33	CAMK1 family
+334	0	EFNA2	10	Ephrins
+335	0	FOXE1	11	Forkhead boxes
+336	0	HSD17B1	18	Short chain dehydrogenase/reductase superfamily
+337	0	CASP2	30	Caspases|Protein phosphatase 1 regulatory subunits|Caspase recruitment domain containing|Caspase-2 PIDDosome complex
+338	0	KLF11	22	Zinc fingers C2H2-type|KLF transcription factors
+339	0	TP53BP1	51	Tudor domain containing
+340	0	DBP	24	PAR bZIP family
+341	0	SLC7A11	27	Solute carrier family 7
+342	0	FOXA3	15	Forkhead boxes
+343	0	ETV4	68	ETS transcription factor family
+344	0	NEUROG3	32	Basic helix-loop-helix proteins
+345	0	SOD2	60	Superoxide dismutases
+346	0	PDCD4	22	MicroRNA protein coding host genes
+347	0	DIO2	29	Selenoproteins|Iodothyronine deiodinase family
+348	0	TUBG1	14	Tubulin gamma family
+349	0	PML	55	Ring finger proteins|Tripartite motif family|RING finger E3 ubiquitin protein ligases
+350	0	TNFSF13	12	CD molecules|Tumor necrosis factor superfamily
+351	0	CD40LG	64	CD molecules|Tumor necrosis factor superfamily
+352	0	CHEK2	75	Checkpoint kinase 2 family
+353	0	IL9	36	Interleukins|Interleukin 2 family
+354	0	CCND2	60	Cyclins
+355	0	RGCC	13	
+356	0	ATG16L1	15	WD repeat domain containing|Autophagy related
+357	0	GNB2	44	WD repeat domain containing|G protein subunits beta
+358	0	LIG1	12	DNA ligases|Nucleotide excision repair
+359	0	EPHA7	14	Sterile alpha motif domain containing|EPH receptors
+360	0	SH3BP2	13	Pleckstrin homology domain containing|SH2 domain containing
+361	0	FBXO31	10	F-boxes other
+362	0	CD40	40	CD molecules|Tumor necrosis factor receptor superfamily
+363	0	CCNF	11	Cyclins|F-boxes other|MicroRNA protein coding host genes
+364	0	FGFBP1	28	Fibroblast growth factor binding protein family
+365	0	HNRNPD	17	RNA binding motif containing|Heterogeneous nuclear ribonucleoproteins
+366	0	RAD1	11	Checkpoint clamp complex
+367	0	DVL3	25	Dishevelled segment polarity proteins|PDZ domain containing|DEP domain containing
+368	0	RPS6KA1	81	MAPK activated protein kinases|MicroRNA protein coding host genes|Ribosomal protein S6 kinase family
+369	0	SLC9A2	26	Solute carrier family 9
+370	0	IL23A	33	Interleukins|Interleukin 12 type subunits
+371	0	SMURF2	22	C2 domain containing|Nedd4 family E3 ubiquitin protein ligases
+372	0	BTRC	41	WD repeat domain containing|F-box and WD repeat domain containing
+373	0	RICTOR	18	MTOR complex 2|Armadillo like helical domain containing
+374	0	LRP1	82	CD molecules|Low density lipoprotein receptors|MicroRNA protein coding host genes
+375	0	PLAT	39	Serine proteases|Kringle domain containing
+376	0	BMPR1B	32	Type 1 receptor serine/threonine kinases|CD molecules|BMP receptors
+377	0	AXIN2	32	
+378	0	CSF2	68	Colony stimulating factors
+379	0	BATF3	12	Basic leucine zipper ATF-like transcription factor family
+380	0	CSPG4	19	Proteoglycans
+381	0	ANAPC4	10	Anaphase promoting complex
+382	0	TLE1	18	WD repeat domain containing|Wnt enhanceosome complex|TLE family
+383	0	POSTN	15	Gla domain containing
+384	0	GRIP1	11	PDZ domain containing
+385	0	MITF	107	Basic helix-loop-helix proteins
+386	0	RAMP1	10	Receptor (G protein-coupled) activity modifying proteins
+387	0	ARHGEF7	22	Pleckstrin homology domain containing|Dbl family Rho GEFs|SH3 domain containing
+388	0	PTPN3	10	Protein tyrosine phosphatases non-receptor type|PDZ domain containing|FERM domain containing|MicroRNA protein coding host genes
+389	0	TELO2	11	TTT complex|Armadillo like helical domain containing
+390	0	NRXN2	18	Neurexins
+391	0	CDK9	63	Cyclin dependent kinases|P-TEFb complex subunits
+392	0	PLK4	20	Polo like kinase family
+393	0	CALM1	113	Receptor ligands|EF-hand domain containing|Phosphorylase kinase subunits|UBR4 complex
+394	0	NR1I3	39	Nuclear receptor subfamily 1 group I
+395	0	TRIM63	27	Ring finger proteins|Tripartite motif family|RING finger E3 ubiquitin protein ligases
+396	0	ELK4	19	ETS transcription factor family
+397	0	APBB1	16	
+398	0	CYP19A1	80	Cytochrome P450 family 19|MicroRNA protein coding host genes
+399	0	E2F5	25	E2F transcription factors|DREAM complex subunits
+400	0	BAZ2B	13	PHD finger proteins|Methyl-CpG binding domain containing|Bromodomain containing
+401	0	KCND2	15	Potassium voltage-gated channels|BTB domain containing
+402	0	F7	16	Serine proteases|Gla domain containing|Coagulation factors
+403	0	NEDD9	20	Cas scaffold protein family|SH3 domain containing
+404	0	PAK3	38	p21 (RAC1) activated kinase family
+405	0	CSNK1G2	21	Casein kinase 1 family
+406	0	APOA1	43	Apolipoproteins
+407	0	MSN	16	FERM domain containing
+408	0	ISCU	11	Mitochondrial iron-sulfur assembly components
+409	0	MAP3K12	10	Mitogen-activated protein kinase kinase kinases|Mixed lineage kinase family
+410	0	HNF4G	12	Hepatocyte nuclear factor 4 family
+411	0	SRP54	10	Signal recognition particle|Signal recognition particle GTPases
+412	0	CD80	22	CD molecules|V-set domain containing|C2-set domain containing|B7 family
+413	0	SOD1	48	Superoxide dismutases
+414	0	AKT1	400	Pleckstrin homology domain containing|AKT kinase family
+415	0	PMAIP1	34	BCL2 homology region 3 (BH3) only
+416	0	ANG	12	Ribonuclease A family
+417	0	EPOR	48	Fibronectin type III domain containing
+418	0	SIAH1	24	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+419	0	TUBB3	16	Tubulin beta family
+420	0	ZFP36	29	Zinc fingers CCCH-type
+421	0	HOXB1	15	HOXL subclass homeoboxes
+422	0	FZD2	17	G protein-coupled receptors, Class F frizzled
+423	0	PHLPP2	10	Pleckstrin homology domain containing|Protein phosphatases, Mg2+/Mn2+ dependent|Small nucleolar RNA protein coding host genes
+424	0	PPARA	329	Peroxisome proliferator activated receptors
+425	0	MARK3	17	Microtubule affinity regulating kinases
+426	0	CTNND1	44	Armadillo repeat containing|p120 catenin family
+427	0	ECT2	13	Dbl family Rho GEFs
+428	0	SHANK1	13	Ankyrin repeat domain containing|Sterile alpha motif domain containing|PDZ domain containing|SH3 domain containing
+429	0	APC2	14	Armadillo repeat containing
+430	0	TREX1	23	Exonucleases|SET complex
+431	0	DKK1	50	Dickkopf family
+432	0	BAX	112	BCL2 family
+433	0	MSR1	23	CD molecules|Scavenger receptors|Scavenger receptor cysteine rich domain containing
+434	0	MAP2K6	52	Mitogen-activated protein kinase kinases
+435	0	LCN2	30	Lipocalins
+436	0	GABRB3	12	Gamma-aminobutyric acid type A receptor subunits
+437	0	CXCL1	44	Chemokine ligands
+438	0	AGO2	19	Endoribonucleases|RISC loading complex subunits|Argonaute RISC component family
+439	0	SCNN1A	14	Sodium channels epithelial
+440	0	KAT8	11	MSL histone acetyltransferase complex|NSL histone acetyltransferase complex|MYST type domain containing lysine acetyltransferases|Zinc fingers MYST C2HC-type
+441	0	YBX1	87	Y-box binding proteins|U11/U12 di-snRNP|U11 small nuclear ribonucleoprotein|Cold shock domain containing
+442	0	LILRB2	13	CD molecules|Inhibitory leukocyte immunoglobulin like receptors|Ig-like cell adhesion molecule family
+443	0	GRM7	16	Glutamate metabotropic receptors|Protein phosphatase 1 regulatory subunits
+444	0	FLNA	50	Filamin family
+445	0	MICB	10	C1-set domain containing|MIC family
+446	0	NCAM1	51	CD molecules|Fibronectin type III domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+447	0	CXCR4	127	CD molecules|C-X-C motif chemokine receptors
+448	0	CDS1	10	
+449	0	UNC5B	12	I-set domain containing|Ig-like cell adhesion molecule family|ZU5 domain containing
+450	0	IRF7	53	Interferon regulatory factors
+451	0	PRKCB	132	C2 domain containing protein kinases|MicroRNA protein coding host genes|Protein kinase C family
+452	0	BRCC3	12	JAMM/MPN+ metallopeptidase family|BRCA1 A complex|BRISC complex
+453	0	CNTNAP1	11	Contactin associated protein family
+454	0	RFC3	14	AAA ATPases|Replication factor C
+455	0	BCL10	26	Caspase recruitment domain containing|CBM complex
+456	0	RTN4R	12	MicroRNA protein coding host genes|Reticulon 4 receptor family
+457	0	MAP3K11	32	Mitogen-activated protein kinase kinase kinases|Mixed lineage kinase family|SH3 domain containing
+458	0	IL10	113	Interleukins|Interleukin 10 family
+459	0	CDKN1C	46	Cyclin dependent kinase inhibitor 1 family
+460	0	UHMK1	10	RNA binding motif containing|U2AF homology motif kinase family
+461	0	SMARCB1	19	Protein phosphatase 1 regulatory subunits|BAF complex subunits|PBAF complex subunits
+462	0	TRAF2	77	Ring finger proteins|TNF receptor associated factors|MicroRNA protein coding host genes|Zinc fingers TRAF-type|RING finger E3 ubiquitin protein ligases
+463	0	REN	45	Peptidase family A1
+464	0	SERPINA1	14	Serpin peptidase inhibitors
+465	0	EZR	62	A-kinase anchoring proteins|FERM domain containing
+466	0	POLD2	16	DNA polymerases
+467	0	ZYX	10	Zyxin family|MicroRNA protein coding host genes
+468	0	PRKACB	29	Protein kinase A subunits|Protein kinase A family|Centriolar satellite proteins
+469	0	BACE1	40	Peptidase family A1
+470	0	CD55	10	Blood group antigens|CD molecules|Sushi domain containing|Complement system regulators and receptors
+471	0	CXCR3	20	CD molecules|C-X-C motif chemokine receptors
+472	0	CAMK2G	58	CAMK2 family
+473	0	VCAN	51	Hyalectan proteoglycans|V-set domain containing|Sushi domain containing|C-type lectin domain containing
+474	0	LORICRIN	26	Cornified envelope precursor family
+475	0	USF1	171	Basic helix-loop-helix proteins
+476	0	CLTC	14	Clathrin subunits
+477	0	SEMA6D	10	Semaphorins
+478	0	CDH1	207	CD molecules|Type I classical cadherins
+479	0	MC1R	10	Melanocortin receptors
+480	0	PTGS2	145	Prostaglandin-endoperoxide synthase family
+481	0	SPARC	18	SPARC family|Secretory calcium-binding phosphoprotein family
+482	0	MERTK	12	Fibronectin type III domain containing|I-set domain containing|AXL receptor tyrosine kinase family
+483	0	UNG	13	DNA glycosylases
+484	0	HAND1	11	Basic helix-loop-helix proteins
+485	0	C1QTNF3	23	C1q and TNF related
+486	0	ASF1A	20	
+487	0	MST1	16	Kringle domain containing
+488	0	CCL1	27	Chemokine ligands
+489	0	MC4R	10	Melanocortin receptors
+490	0	ZNF143	19	Zinc fingers C2H2-type
+491	0	IRF9	21	Interferon regulatory factors
+492	0	FOXL2	41	Forkhead boxes
+493	0	GEM	10	RGK type GTPase family
+494	0	NLK	25	Atypical mitogen-activated protein kinases
+495	0	CRKL	35	SH2 domain containing|SH3 domain containing
+496	0	NPY	43	Neuropeptides
+497	0	ACE	19	CD molecules
+498	0	STX1A	24	Syntaxins
+499	0	MYCBP2	10	Ring finger proteins|Atypical E3 ubiquitin ligases
+500	0	GNLY	20	Saposin B type domain containing
+501	0	BCL3	48	Ankyrin repeat domain containing|MicroRNA protein coding host genes|NFKB inhibitor family
+502	0	PTPN2	27	Protein tyrosine phosphatases non-receptor type
+503	0	EIF4G3	10	MicroRNA protein coding host genes|MIF4G domain containing proteins
+504	0	ARHGEF2	23	Pleckstrin homology domain containing|Dbl family Rho GEFs|MicroRNA protein coding host genes
+505	0	MAPKAPK3	12	MAPK activated protein kinases|MAPKAPK family
+506	0	SUMO2	11	Small ubiquitin like modifier family
+507	0	PPP1R14A	31	Protein phosphatase 1 regulatory subunits
+508	0	PKD1	30	C-type lectin domain containing|MicroRNA protein coding host genes
+509	0	GATA4	114	GATA zinc finger domain containing
+510	0	MAD2L1	23	HORMA domain containing
+511	0	TEAD2	11	TEA domain transcription factors
+512	0	CDC14B	18	CDC14 phosphatases
+513	0	USF2	90	Basic helix-loop-helix proteins
+514	0	CUL2	22	Cullins|MicroRNA protein coding host genes
+515	0	RANBP2	15	Zinc fingers RANBP2-type|Tetratricopeptide repeat domain containing|Cyclophilin peptidylprolyl isomerases|Nucleoporins|Atypical E3 ubiquitin ligases
+516	0	TNFSF13B	31	CD molecules|Tumor necrosis factor superfamily
+517	0	HEXIM1	14	P-TEFb complex subunits
+518	0	GCLC	49	Ligases|Glutamate-cysteine ligase subunits
+519	0	ATF2	135	Zinc fingers C2H2-type|MicroRNA protein coding host genes|Activating transcription factor 2 family
+520	0	ITGA4	48	CD molecules|Integrin alpha subunits
+521	0	RCOR1	10	Myb/SANT domain containing|CoREST complex subunits
+522	0	CSF1	61	Colony stimulating factors
+523	0	ALK	29	CD molecules|ALK and LTK receptor tyrosine kinase family
+524	0	MAPK14	225	Mitogen-activated protein kinase 11-14 (p38) family
+525	0	CBLB	36	Ring finger proteins|Cbl proto-oncogene family
+526	0	GRK3	12	Pleckstrin homology domain containing|G protein-coupled receptor kinase family
+527	0	DOCK1	12	Armadillo like helical domain containing|DOCK family Rho GEFs|SH3 domain containing
+528	0	PCYT1A	16	
+529	0	DLG1	37	Membrane associated guanylate kinases|PDZ domain containing|Scribble complex|MicroRNA protein coding host genes|SH3 domain containing
+530	0	STING1	21	
+531	0	HDAC2	98	Histone deacetylases, class I|EMSY complex|NuRD complex subunits|SIN3 histone deacetylase complex subunits|CoREST complex subunits|MiDAC complex subunits|MIER complex subunits|RERE complex subunits
+532	0	IGF2	66	MicroRNA protein coding host genes|Neuropeptides|Insulin family
+533	0	PKD2	26	EF-hand domain containing|Polycystin 2, transient receptor potential cation channel family
+534	0	SNAI1	106	Zinc fingers C2H2-type|SNAG transcriptional repressors
+535	0	NBR1	12	Zinc fingers ZZ-type
+536	0	COMT	17	MicroRNA protein coding host genes|7BS small molecule methyltransferases|Small molecule methyltransferases
+537	0	SOS1	45	Pleckstrin homology domain containing|Dbl family Rho GEFs
+538	0	NKX3-1	47	NKL subclass homeoboxes and pseudogenes
+539	0	PRG2	10	C-type lectin domain containing
+540	0	DDB1	44	Nucleotide excision repair
+541	0	ELF1	30	ETS transcription factor family
+542	0	SMAD6	39	SMAD family
+543	0	BHLHA15	16	Basic helix-loop-helix proteins
+544	0	PPP3R1	33	Protein phosphatase 3 regulatory subunits|EF-hand domain containing|Calcineurin subunits
+545	0	BCL2L11	45	BCL2 homology region 3 (BH3) only
+546	0	SOX5	26	SRY-box transcription factors
+547	0	EPHB3	11	Sterile alpha motif domain containing|EPH receptors
+548	0	BDKRB2	19	Bradykinin receptors
+549	0	ERN1	18	Endoribonucleases|Endoplasmic reticulum to nucleus signaling family
+550	0	ACVR1	40	Type 1 receptor serine/threonine kinases|BMP receptors
+551	0	XRCC1	18	
+552	0	UBE2N	17	Ubiquitin conjugating enzymes E2
+553	0	XRN1	12	RNA decapping and exonuclease complex subunits
+554	0	EYA1	10	EYA transcriptional coactivator and phosphatases
+555	0	ING5	12	PHD finger proteins|Inhibitor of growth family
+556	0	SEL1L	15	
+557	0	ITGB7	15	Integrin beta subunits
+558	0	VEGFD	14	VEGF family
+559	0	PABPC1	21	RNA binding motif containing|MicroRNA protein coding host genes
+560	0	IFI16	15	Pyrin domain containing|Pyrin and HIN domain family
+561	0	GADD45A	60	Growth arrest and DNA damage inducible family
+562	0	PEA15	15	Death effector domain containing
+563	0	GAB1	31	Pleckstrin homology domain containing|MicroRNA protein coding host genes
+564	0	STK36	14	Armadillo like helical domain containing|Unc-51 like kinase family
+565	0	FPR2	11	Formyl peptide receptors|Leukotriene receptors
+566	0	KAT5	57	MYST type domain containing lysine acetyltransferases|Tip60/Nua4 histone acetyltransferase complex subunits|Zinc fingers MYST C2HC-type
+567	0	ACAT1	11	Acetyl-CoA acetyltransferases
+568	0	TICAM1	22	TIR domain containing
+569	0	HOXA9	62	HOXL subclass homeoboxes
+570	0	FZD4	24	G protein-coupled receptors, Class F frizzled|CD molecules
+571	0	LAIR1	18	CD molecules|Immunoglobulin like domain containing
+572	0	FZD7	21	G protein-coupled receptors, Class F frizzled
+573	0	CRHR1	24	Corticotropin releasing hormone receptors
+574	0	AXIN1	50	Protein phosphatase 1 regulatory subunits
+575	0	PTGER2	10	Prostaglandin receptors
+576	0	JAK2	144	SH2 domain containing|FERM domain containing|Jak family tyrosine kinases
+577	0	FEN1	19	Rad2/XPG endonuclease family
+578	0	AP2A1	11	Clathrin/coatomer adaptor, adaptin-like, N-terminal domain containing|Adaptor related protein complex 2|MicroRNA protein coding host genes
+579	0	SLC25A27	15	Solute carrier family 25
+580	0	CUL4A	35	Cullins|MicroRNA protein coding host genes
+581	0	SFPQ	27	Protein phosphatase 1 regulatory subunits|RNA binding motif containing
+582	0	LLGL2	13	WD repeat domain containing|Scribble complex|LLGL scribble cell polarity complex component family
+583	0	BMP4	84	Bone morphogenetic proteins
+584	0	CDK12	11	Cyclin dependent kinases
+585	0	PTEN	125	C2 tensin-type domain containing|PTEN protein phosphatases|Phosphoinositide phosphatases
+586	0	NT5E	12	CD molecules|5'-nucleotidases
+587	0	EMB	11	I-set domain containing|Basigin family
+588	0	NDRG1	23	NDRG family
+589	0	PLK2	18	Polo like kinase family
+590	0	ETV1	33	ETS transcription factor family
+591	0	PPP3CC	30	Protein phosphatase catalytic subunits|Calcineurin subunits
+592	0	CD3G	17	CD molecules|CD3 subunits of T-cell receptor complex
+593	0	VPS18	13	HOPS complex|CORVET complex|RING finger E3 ubiquitin protein ligases
+594	0	STAM	13	ESCRT-0|SH3 domain containing
+595	0	TTF1	19	Myb/SANT domain containing
+596	0	COP1	14	Ring finger proteins|WD repeat domain containing|Cilia and flagella associated|Small nucleolar RNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+597	0	AGER	36	C2-set domain containing|Scavenger receptors
+598	0	IFNGR1	15	CD molecules|Interferon receptors
+599	0	ONECUT1	27	CUT class homeoboxes and pseudogenes
+600	0	CTSG	17	Cathepsins|Receptor ligands|Granule associated serine proteases of immune defence|Elastases
+601	0	TNFRSF10A	17	CD molecules|Tumor necrosis factor receptor superfamily
+602	0	MMP11	21	M10 matrix metallopeptidases
+603	0	MTNR1A	13	Melatonin receptors
+604	0	UHRF1	18	Ring finger proteins|PHD finger proteins|Tudor domain containing|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+605	0	HBP1	26	
+606	0	PPP6C	12	Protein phosphatase catalytic subunits
+607	0	NRP2	27	Neuropilin family
+608	0	DPYSL2	16	M38 metallopeptidases|Spectrin repeat containing
+609	0	CNR1	14	Cannabinoid receptors
+610	0	FBXW7	44	WD repeat domain containing|F-box and WD repeat domain containing|E3 ubiquitin ligases|MicroRNA protein coding host genes
+611	0	XPC	31	Xeroderma pigmentosum complementation groups
+612	0	BCL6	79	Zinc fingers C2H2-type|BTB domain containing
+613	0	C5	10	Receptor ligands|C3 and PZP like, alpha-2-macroglobulin domain containing|Complement system activation components|Membrane Attack complex
+614	0	NUMA1	25	MicroRNA protein coding host genes
+615	0	PCM1	13	Centriolar satellite proteins
+616	0	WNT3A	42	Wnt family
+617	0	BRCA1	215	Ring finger proteins|FA complementation groups|Protein phosphatase 1 regulatory subunits|BRCA1 A complex|BRCA1 B complex|BRCA1 C complex
+618	0	CEP290	11	MKS complex|Centriolar satellite proteins
+619	0	FER	21	Protein phosphatase 1 regulatory subunits|SH2 domain containing|F-BAR domain containing|Fes family tyrosine kinases
+620	0	PDGFRB	85	CD molecules|I-set domain containing|Platelet derived growth factor receptor family
+621	0	COL11A2	11	Fibrillar collagens
+622	0	CUL1	87	Cullins|SCF complex core subunits
+623	0	EWSR1	47	Zinc fingers RANBP2-type|RNA binding motif containing|FET protein family
+624	0	BLK	36	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+625	0	ACOX1	10	Flavoproteins|Acyl-CoA oxidase family
+626	0	RBL1	33	DREAM complex subunits
+627	0	SDC2	35	CD molecules|Syndecans
+628	0	E2F6	26	E2F transcription factors
+629	0	PLAUR	85	CD molecules|LY6/PLAUR domain containing
+630	0	SCGB1A1	20	Secretoglobins
+631	0	POLR2A	56	RNA polymerase subunits
+632	0	ROR2	24	I-set domain containing|Pseudokinases|Kringle domain containing|ROR family WNT receptors
+633	0	ETS1	268	ETS transcription factor family
+634	0	PTPRF	27	Fibronectin type III domain containing|I-set domain containing|Protein tyrosine phosphatases receptor type|LAR protein receptor tyrosine phosphatase family
+635	0	IKBKE	59	MicroRNA protein coding host genes|I kappa B kinase family
+636	0	NR5A1	73	Nuclear receptor subfamily 5 group A
+637	0	LAMC2	27	Laminin subunits
+638	0	LTB	24	Tumor necrosis factor superfamily
+639	0	CASK	43	Membrane associated guanylate kinases|PDZ domain containing|CASK family|SH3 domain containing
+640	0	CISH	14	SH2 domain containing|Suppressors of cytokine signaling
+641	0	TOP3A	13	Zinc fingers GRF-type|Topoisomerases
+642	0	PTPN12	26	Protein tyrosine phosphatases non-receptor type
+643	0	STIM1	16	Sterile alpha motif domain containing|MicroRNA protein coding host genes|Stromal interaction molecule family
+644	0	TNFRSF1B	37	CD molecules|Tumor necrosis factor receptor superfamily|MicroRNA protein coding host genes
+645	0	EPHA2	40	Sterile alpha motif domain containing|EPH receptors
+646	0	MAPT	92	Protein phosphatase 1 regulatory subunits
+647	0	MAF	48	Large MAF bZIP transcription factor family
+648	0	NGFR	33	CD molecules|Tumor necrosis factor receptor superfamily|MicroRNA protein coding host genes
+649	0	NR3C2	55	Nuclear receptor subfamily 3 group C
+650	0	GRB10	32	Pleckstrin homology domain containing|SH2 domain containing|Growth factor receptor bound protein 7 family
+651	0	LPA	11	Serine proteases|Kringle domain containing
+652	0	KSR1	13	RAF family|Pseudokinases
+653	0	MAP2K3	31	Mitogen-activated protein kinase kinases
+654	0	ADAR	10	Adenosine deaminases acting on RNA
+655	0	PPP3CB	37	Protein phosphatase catalytic subunits|Calcineurin subunits
+656	0	GRK6	23	G protein-coupled receptor kinase family
+657	0	CRH	20	Neuropeptides
+658	0	MCAM	13	CD molecules|V-set domain containing|C2-set domain containing|Ig-like cell adhesion molecule family|MicroRNA protein coding host genes
+659	0	TRIB3	21	Pseudokinases|Tribbles pseudokinase family
+660	0	GNRH2	21	Gonadotropin releasing hormone family
+661	0	AP1G2	11	Clathrin/coatomer adaptor, adaptin-like, N-terminal domain containing|Adaptor related protein complex 1
+662	0	FBP1	14	Fructose-1,6-bisphosphatases
+663	0	ARHGEF12	13	Dbl family Rho GEFs|PDZ domain containing
+664	0	LNX1	11	Ring finger proteins|PDZ domain containing|RING finger E3 ubiquitin protein ligases
+665	0	DTNBP1	12	Biogenesis of lysosomal organelles complex 1 subunits
+666	0	EPHA4	29	Sterile alpha motif domain containing|EPH receptors
+667	0	CDK6	61	Cyclin dependent kinases
+668	0	DRD2	43	Dopamine receptors|MicroRNA protein coding host genes
+669	0	CDK5RAP2	14	Centriolar satellite proteins
+670	0	CCNG2	15	Cyclins
+671	0	PIM1	64	PIM kinase family
+672	0	CD2	12	CD molecules|V-set domain containing|C2-set domain containing|Ig-like cell adhesion molecule family
+673	0	ASXL1	13	
+674	0	THBS2	17	Thrombospondin family
+675	0	ITGA11	10	Integrin alpha subunits
+676	0	FCGR2A	10	CD molecules|Immunoglobulin like domain containing|Fc receptors
+677	0	CALCA	26	Neuropeptides
+678	0	DACH1	18	
+679	0	IL1B	91	Interleukins|Interleukin 1 family
+680	0	CDH2	65	CD molecules|Type I classical cadherins
+681	0	THRB	50	Thyroid hormone receptors
+682	0	ANKRD1	12	Ankyrin repeat domain containing
+683	0	DEFB4B	39	Defensins, beta|Proteins encoded by multiple genes
+684	0	ESR2	124	Estrogen receptors
+685	0	NF1	33	Armadillo like helical domain containing|CRAL-TRIO lipid binding domain containing
+686	0	OLR1	39	Scavenger receptors|C-type lectin domain containing|Dectin 1 cluster
+687	0	MAX	57	Basic helix-loop-helix proteins
+688	0	EPHA1	11	Sterile alpha motif domain containing|EPH receptors
+689	0	HBE1	14	Hemoglobin subunits
+690	0	HLA-DRB1	17	Histocompatibility complex|C1-set domain containing
+691	0	RAD17	10	
+692	0	NPPA	57	Natriuretic peptides
+693	0	CSF2RA	13	CD molecules|Pseudoautosomal region 1
+694	0	SHOC2	15	MicroRNA protein coding host genes
+695	0	TUBA1A	22	Tubulin alpha family
+696	0	CIC	13	
+697	0	BMAL1	50	Basic helix-loop-helix proteins|PAS domain containing
+698	0	GABRB2	12	Gamma-aminobutyric acid type A receptor subunits
+699	0	EBF1	32	EBF transcription factors|IPT domain containing
+700	0	STK39	32	OXSR1/STK39 kinase family
+701	0	SRPK1	25	SRSF protein kinase family
+702	0	PDCD5	19	
+703	0	ITGA3	32	CD molecules|Integrin alpha subunits
+704	0	MTOR	111	MTOR complex 1|MTOR complex 2|Armadillo like helical domain containing|Phosphatidylinositol 3-kinase-related kinase family
+705	0	FBXL2	13	F-box and leucine rich repeat proteins
+706	0	PPP1R9B	12	Protein phosphatase 1 regulatory subunits|PDZ domain containing
+707	0	LTK	11	ALK and LTK receptor tyrosine kinase family
+708	0	VRK1	16	VRK serine/threonine kinase family
+709	0	EPHB4	10	Sterile alpha motif domain containing|EPH receptors
+710	0	CUX1	47	CUT class homeoboxes and pseudogenes|Golgins
+711	0	CRIPTO	18	EGF-CFC family
+712	0	STK25	13	STRIPAK complex|STK24/STK25/ST26 kinase family
+713	0	TNFAIP3	35	OTU domain containing|Zinc fingers A20-type|Atypical E3 ubiquitin ligases
+714	0	LMO4	14	LIM domain containing
+715	0	DTL	15	WD repeat domain containing|DDB1 and CUL4 associated factors|MicroRNA protein coding host genes
+716	0	RIPK2	42	Caspase recruitment domain containing|Receptor interacting serine/threonine kinase family
+717	0	UBB	27	Ubiquitins
+718	0	SCT	10	Neuropeptides
+719	0	IFNE	23	Interferons
+720	0	PTPN13	42	Protein tyrosine phosphatases non-receptor type|PDZ domain containing|FERM domain containing|KIND domain containing
+721	0	ATF3	103	Activating transcription factor 3 family
+722	0	RPS6KA6	10	MAPK activated protein kinases|Ribosomal protein S6 kinase family
+723	0	CLDN4	14	Claudins
+724	0	CDC25A	66	Class III Cys-based CDC25 phosphatases
+725	0	EFNA4	11	Ephrins
+726	0	DLGAP1	11	
+727	0	CD47	22	CD molecules|Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+728	0	UBE2D1	17	Ubiquitin conjugating enzymes E2
+729	0	PIM2	16	PIM kinase family
+730	0	ERG	76	ETS transcription factor family
+731	0	SOX4	36	SRY-box transcription factors
+732	0	ACVR1C	16	Type 1 receptor serine/threonine kinases
+733	0	IFNB1	75	Interferons
+734	0	INCENP	11	Chromosomal passenger complex
+735	0	TBXA2R	23	Prostaglandin receptors
+736	0	NEIL1	11	DNA glycosylases|DNA-(apurinic or apyrimidinic site) lyases
+737	0	SLC5A5	15	Solute carrier family 5
+738	0	CYP7A1	32	Cytochrome P450 family 7
+739	0	MAFF	11	Small MAF bZIP transcription factor family
+740	0	PELI1	11	Pellino E3 ubiquitin protein ligases
+741	0	SETDB1	18	Histone lysine methyltransferases|Tudor domain containing|Methyl-CpG binding domain containing|SET domain containing
+742	0	KCNJ11	11	Potassium inwardly rectifying channel subfamily J|ATP-sensitive potassium channel subunits
+743	0	MLXIPL	27	Basic helix-loop-helix proteins
+744	0	JUNB	336	Jun transcription factor family
+745	0	ARHGEF6	19	Pleckstrin homology domain containing|Dbl family Rho GEFs|SH3 domain containing
+746	0	CXCL11	26	Chemokine ligands
+747	0	RPTOR	46	WD repeat domain containing|MTOR complex 1|Armadillo like helical domain containing
+748	0	DDIT3	112	Basic leucine zipper proteins|MicroRNA protein coding host genes
+749	0	NPM1	54	
+750	0	RASSF5	11	Ras association domain family
+751	0	CDK8	26	Cyclin dependent kinases|Mediator complex
+752	0	PPP1CA	100	Protein phosphatase catalytic subunits
+753	0	GATA3	128	GATA zinc finger domain containing
+754	0	EIF4E	31	
+755	0	PRKCD	193	C2 domain containing protein kinases|Protein kinase C family
+756	0	TNNI3	22	Troponin complex subunits
+757	0	PRL	68	Growth hormone family|Neuropeptides
+758	0	CDK11B	21	Cyclin dependent kinases
+759	0	HSF4	16	Heat shock transcription factor family
+760	0	TAF1	47	Lysine acetyltransferases|Bromodomain containing|General transcription factor IID complex subunits|TATA-box binding protein associated factor 1 family
+761	0	POU4F1	24	POU class homeoboxes and pseudogenes
+762	0	RAC2	25	Rho family GTPases|Receptor ligands
+763	0	SMARCC1	18	Myb/SANT domain containing|BAF complex subunits|PBAF complex subunits|GBAF complex subunits|Small nucleolar RNA protein coding host genes
+764	0	DYRK1B	20	MicroRNA protein coding host genes|Dual-specificity tyrosine-regulated kinase family
+765	0	CDKN2B	40	Cyclin dependent kinase inhibitor 2 family
+766	0	HNRNPK	27	MicroRNA protein coding host genes|Heterogeneous nuclear ribonucleoproteins
+767	0	RGS4	41	Regulators of G-protein signaling
+768	0	UBE2I	44	Ubiquitin conjugating enzymes E2
+769	0	CCND1	249	Cyclins
+770	0	TYR	19	Tyrosinase family|Oxygenases
+771	0	KDR	119	CD molecules|V-set domain containing|I-set domain containing|VEGF receptor tyrosine kinase family
+772	0	PURA	16	Purine rich element binding protein family
+773	0	CCL2	115	Chemokine ligands
+774	0	RASA1	44	Pleckstrin homology domain containing|SH2 domain containing|C2 and RasGAP domain containing|SH3 domain containing
+775	0	CSNK1E	65	Casein kinase 1 family
+776	0	GJA5	15	Gap junction proteins
+777	0	CD28	34	CD molecules|V-set domain containing|Ig-like cell adhesion molecule family
+778	0	POLD1	14	DNA polymerases
+779	0	TPSD1	18	Serine proteases
+780	0	IL2RA	61	CD molecules|Interleukin receptors|Sushi domain containing
+781	0	SH2D1A	10	SH2 domain containing
+782	0	CRTC2	30	
+783	0	CEACAM1	24	CD molecules|V-set domain containing|CEA cell adhesion molecule family
+784	0	F10	16	Serine proteases|Gla domain containing|Coagulation factors
+785	0	SIM2	12	Basic helix-loop-helix proteins|PAS domain containing
+786	0	CDKN2C	14	Ankyrin repeat domain containing|Cyclin dependent kinase inhibitor 2 family
+787	0	FOXP3	131	Forkhead boxes
+788	0	INHBB	17	Inhibin subunits
+789	0	WNT7B	25	Wnt family
+790	0	GSK3B	313	Glycogen synthase kinase 3 family
+791	0	ANK1	13	MicroRNA protein coding host genes|ZU5 domain containing|Ankyrin family
+792	0	CSK	62	SH2 domain containing|Csk family tyrosine kinases|SH3 domain containing
+793	0	FGA	23	Receptor ligands|Fibrinogen C domain containing|Fibrinogen chains|Coagulation factors
+794	0	ITGAV	87	CD molecules|Integrin alpha subunits
+795	0	MCM4	16	MCM family|minichromosome maintenance 2-7 complex
+796	0	PRKAB2	54	Protein kinase AMP-activated non-catalytic subunit beta family
+797	0	BAMBI	15	
+798	0	CAST	10	
+799	0	KNG1	17	Cystatins, type 3|Neuropeptides
+800	0	RPA2	28	Nucleotide excision repair
+801	0	WRAP53	10	WD repeat domain containing|Telomerase holoenzyme subunits
+802	0	ZEB2	36	Zinc fingers C2H2-type|ZF class homeoboxes and pseudogenes
+803	0	AR	454	Nuclear receptor subfamily 3 group C
+804	0	WNK1	20	Protein phosphatase 1 regulatory subunits|Minor histocompatibility antigens|WNK lysine deficient protein kinases
+805	0	MAVS	24	Caspase recruitment domain containing
+806	0	CYP1A2	30	Cytochrome P450 family 1|Hydroperoxy icosatetraenoate dehydratases
+807	0	TWIST1	110	Basic helix-loop-helix proteins
+808	0	SNX2	11	Sorting nexins|PX-BAR domain containing
+809	0	ACP1	22	Class II Cys-based phosphatases|Acid phosphatases
+810	0	C1QC	13	Complement system activation components|C1q domain containing
+811	0	ENTPD1	10	CD molecules|Ectonucleoside triphosphate diphosphohydrolase family
+812	0	NFIB	13	Nuclear factor I family
+813	0	VHL	44	E3 ubiquitin ligases
+814	0	MAP3K8	30	Mitogen-activated protein kinase kinase kinases|STE-unique family
+815	0	FGF18	10	Fibroblast growth factor family
+816	0	PPP4C	24	Protein phosphatase catalytic subunits
+817	0	CXADR	10	V-set domain containing|IgCAM CXADR-related subfamily
+818	0	SLC10A2	26	Solute carrier family 10
+819	0	DBH	35	Dopamine beta-hydroxylase family
+820	0	S100A6	21	S100 calcium binding proteins|EF-hand domain containing
+821	0	TP63	113	MicroRNA protein coding host genes|p53 transcription factor family
+822	0	SKIC8	12	WD repeat domain containing|Paf1/RNA polymerase II complex|SKI complex subunits
+823	0	FOXH1	15	Forkhead boxes
+824	0	DRD3	12	Dopamine receptors
+825	0	FZD6	22	G protein-coupled receptors, Class F frizzled
+826	0	LPL	50	Lipases
+827	0	TREM1	21	CD molecules|V-set domain containing
+828	0	BUB1B	28	BUB1 mitotic checkpoint serine/threonine kinase family
+829	0	XYLT1	20	Glucosaminyl (N-acetyl) transferases/xylosyltransferases
+830	0	MDC1	17	
+831	0	NAIP	17	Baculoviral IAP repeat containing|NLR family
+832	0	FOXG1	20	Forkhead boxes
+833	0	ZFPM1	11	Zinc fingers C2H2-type|PR/SET domain family|MicroRNA protein coding host genes|Zinc fingers FOG C2HC-type|Putative lysine methyltransferases
+834	0	PARD3B	12	PDZ domain containing|Par-3 family cell polarity regulators
+835	0	SIRPA	14	CD molecules|V-set domain containing|C1-set domain containing|Signal regulatory proteins|Ig-like cell adhesion molecule family
+836	0	IL1RN	48	Interleukins|Interleukin 1 family
+837	0	SGK3	23	Serum/glucocorticoid regulated kinase family
+838	0	MMP9	128	M10 matrix metallopeptidases|Elastases
+839	0	PLK3	21	Polo like kinase family
+840	0	HDAC5	34	Histone deacetylases, class IIA
+841	0	EVI5	10	TBC1 domain family members|EVI5 family
+842	0	ATM	267	Armadillo like helical domain containing|Phosphatidylinositol 3-kinase-related kinase family|BRCA1-associated genome surveillance complex
+843	0	CREB3L1	10	CREB3 transcription factor family
+844	0	AGTR1	32	Angiotensin receptors
+845	0	CDC34	17	Ubiquitin conjugating enzymes E2
+846	0	MFF	12	
+847	0	NFATC2	76	Nuclear factors of activated T-cells|MicroRNA protein coding host genes|IPT domain containing
+848	0	FANCA	18	FA complementation groups|FA core complex
+849	0	PATJ	15	PDZ domain containing|Crumbs complex components|MicroRNA protein coding host genes
+850	0	SULT2A1	10	Sulfotransferases, cytosolic
+851	0	EEF1A2	10	Translational GTPases
+852	0	SIRT1	154	Sirtuins|eNoSC complex
+853	0	SIRT2	26	Sirtuins
+854	0	SERPINE2	10	Serpin peptidase inhibitors
+855	0	GDNF	31	GDNF family ligands
+856	0	HIRA	11	WD repeat domain containing|HIRA histone chaperone complex subunits
+857	0	NEUROD1	49	Basic helix-loop-helix proteins
+858	0	FLT4	36	I-set domain containing|VEGF receptor tyrosine kinase family
+859	0	WWC1	11	WWC family|Protein phosphatase 1 regulatory subunits|C2 and WW domain containing
+860	0	CRABP2	12	Fatty acid binding protein family
+861	0	NHERF1	32	PDZ domain containing|MicroRNA protein coding host genes|NHERF family PDZ scaffold proteins
+862	0	ABI1	26	ABI family|SH3 domain containing
+863	0	HSPG2	10	Proteoglycans|I-set domain containing|SEA domain containing
+864	0	BID	53	Receptor ligands|BCL2 homology region 3 (BH3) only|MicroRNA protein coding host genes
+865	0	ACTA2	38	Actins
+866	0	RAP1GAP	10	
+867	0	RALA	12	RAS type GTPase family
+868	0	TRADD	25	
+869	0	LAMA2	12	Laminin subunits
+870	0	AP1G1	16	Clathrin/coatomer adaptor, adaptin-like, N-terminal domain containing|Adaptor related protein complex 1|Small nucleolar RNA protein coding host genes
+871	0	SCN8A	17	Sodium voltage-gated channel alpha subunits
+872	0	SFTPD	19	Collectins|C-type lectin domain containing
+873	0	DZIP3	20	Ring finger proteins|Protein phosphatase 1 regulatory subunits|RING finger E3 ubiquitin protein ligases
+874	0	RBBP4	17	WD repeat domain containing|EMSY complex|NuRD complex subunits|SIN3 histone deacetylase complex subunits|Polycomb repressive complex 2|NURF complex|MuvB complex subunits
+875	0	SPP1	108	Receptor ligands|SIBLING family
+876	0	KDM1A	27	CoREST complex subunits|MicroRNA protein coding host genes|Flavoproteins|Lysine demethylase 1 family
+877	0	CD93	23	CD molecules|C-type lectin domain containing|Complement system regulators and receptors
+878	0	XPO1	22	Exportins
+879	0	PRMT5	34	7BS protein arginine methyltranferases|Arginine methyltransferases
+880	0	H2AC4	10	H2A histones|Proteins encoded by multiple genes
+881	0	PAWR	17	
+882	0	CDK13	10	Cyclin dependent kinases
+883	0	MSX1	43	NKL subclass homeoboxes and pseudogenes
+884	0	MAP3K3	35	Mitogen-activated protein kinase kinase kinases|STE11 kinase family
+885	0	CD63	14	CD molecules|Tetraspanin family
+886	0	PRKAA2	88	Protein kinase AMP-activated catalytic subunit alpha family
+887	0	TNFSF15	20	Tumor necrosis factor superfamily
+888	0	AMELX	10	Secretory calcium-binding phosphoprotein family
+889	0	IGFBP1	37	Insulin like growth factor binding proteins
+890	0	MAFG	14	Small MAF bZIP transcription factor family
+891	0	TFAM	15	Mitochondrial transcription initiation complex subunits
+892	0	PHB1	21	Mitochondrial nucleoid associated proteins
+893	0	BHMT	15	Homocysteine domain containing methyltransferases|Small molecule methyltransferases
+894	0	CIB1	11	EF-hand domain containing
+895	0	TICAM2	12	TIR domain containing
+896	0	PKN2	13	C2 domain containing protein kinases|Small nucleolar RNA protein coding host genes|Protein kinase N family
+897	0	CD79B	10	CD molecules|V-set domain containing|CD79 molecule family
+898	0	TFF3	46	
+899	0	HBG2	12	Hemoglobin subunits
+900	0	RACGAP1	14	
+901	0	SNTA1	12	PDZ domain containing|Syntrophin family
+902	0	CSNK1G1	27	Casein kinase 1 family
+903	0	UCP1	25	Solute carrier family 25
+904	0	COL18A1	13	MicroRNA protein coding host genes|Multiplexin collagens
+905	0	PRKAR2A	18	Protein kinase A subunits
+906	0	RAPGEF1	12	
+907	0	MYL2	13	Myosin light chains, class 2
+908	0	NEUROG1	29	Basic helix-loop-helix proteins
+909	0	ANXA1	21	Annexins|Receptor ligands
+910	0	SOCS3	83	SH2 domain containing|Suppressors of cytokine signaling
+911	0	NFIL3	28	Basic leucine zipper proteins
+912	0	PIAS3	16	Zinc fingers MIZ-type|MicroRNA protein coding host genes
+913	0	TGM1	23	Transglutaminases
+914	0	NBN	27	BRCA1 C complex|MRN complex
+915	0	PA2G4	15	M24 metallopeptidase family
+916	0	TCF21	15	Basic helix-loop-helix proteins
+917	0	PF4	27	
+918	0	CDKN2A	147	Cyclin dependent kinase inhibitor 2 family
+919	0	RSPO2	10	R-spondin family
+920	0	CALM2	84	Receptor ligands|EF-hand domain containing|Phosphorylase kinase subunits
+921	0	TGFA	19	EGF ligand family
+922	0	ANGPTL4	25	Fibrinogen C domain containing|Angiopoietin like family
+923	0	FAM20C	11	Golgi associated kinase family
+924	0	FOXP2	15	Forkhead boxes|MicroRNA protein coding host genes
+925	0	G6PC1	25	Glucose 6-phosphatases, catalytic
+926	0	EIF3B	11	RNA binding motif containing|Eukaryotic translation initiation factor 3 complex subunits|Armadillo like helical domain containing
+927	0	EIF4A1	14	DEAD-box helicases|Small nucleolar RNA protein coding host genes
+928	0	FLI1	80	ETS transcription factor family
+929	0	FGFR1	100	CD molecules|I-set domain containing|Fibroblast growth factor receptor family
+930	0	C4B	18	Blood group antigens|C3 and PZP like, alpha-2-macroglobulin domain containing|Complement system activation components
+931	0	CDK16	16	Cyclin dependent kinases
+932	0	KCNJ10	11	Potassium inwardly rectifying channel subfamily J
+933	0	ITGB6	10	Integrin beta subunits
+934	0	SAA2	19	
+935	0	NCBP1	13	MIF4G domain containing proteins
+936	0	TP53	893	p53 transcription factor family
+937	0	BGN	12	Small leucine rich repeat proteoglycans
+938	0	CFTR	72	Chloride channels, ATP-gated CFTR|ATP binding cassette subfamily C
+939	0	ZEB1	101	Zinc fingers C2H2-type|ZF class homeoboxes and pseudogenes
+940	0	RFC4	13	AAA ATPases|Replication factor C
+941	0	ZNF331	15	Zinc fingers C2H2-type|KRAB domain containing
+942	0	TCF7	32	TCF/LEF transcription factor family|Wnt enhanceosome complex
+943	0	NR2C1	15	Nuclear receptor subfamily 2 group C
+944	0	INHA	18	Inhibin subunits
+945	0	RYR1	14	Ryanodine receptors|Protein phosphatase 1 regulatory subunits
+946	0	OCLN	31	Protein phosphatase 1 regulatory subunits|Tetraspan junctional complex superfamily|MARVEL domain containing
+947	0	LYL1	17	Basic helix-loop-helix proteins
+948	0	CD3E	21	CD molecules|CD3 subunits of T-cell receptor complex
+949	0	CABLES1	10	
+950	0	VAV1	48	Pleckstrin homology domain containing|Dbl family Rho GEFs|SH2 domain containing|SH3 domain containing
+951	0	VEGFB	12	VEGF family
+952	0	SP1	1001	Zinc fingers C2H2-type|Sp transcription factors
+953	0	ZWINT	10	KNL1 complex
+954	0	IFIH1	12	Caspase recruitment domain containing|RIG-I RNA sensor family
+955	0	ELANE	27	Granule associated serine proteases of immune defence|Complement system regulators and receptors|Elastases
+956	0	EEF2K	31	Alpha kinases
+957	0	TFEB	33	Basic helix-loop-helix proteins
+958	0	TRAF3	26	Ring finger proteins|TNF receptor associated factors|Zinc fingers TRAF-type|RING finger E3 ubiquitin protein ligases
+959	0	MAST2	10	PDZ domain containing|Microtubule associated serine/threonine kinase family
+960	0	PIK3CD	11	Phosphatidylinositol 3-kinase family
+961	0	EHMT2	27	Ankyrin repeat domain containing|Histone lysine methyltransferases|SET domain containing
+962	0	RIMS2	12	Regulating synaptic membrane exocytosis family|PDZ domain containing
+963	0	IL2RG	25	CD molecules|Fibronectin type III domain containing|Interleukin receptors
+964	0	CD14	50	CD molecules|Scavenger receptors
+965	0	EED	18	WD repeat domain containing|Polycomb repressive complex 2|MicroRNA protein coding host genes
+966	0	BECN1	51	Autophagy related|PIK3C3 complex subunits|MicroRNA protein coding host genes|Beclin family
+967	0	CDC73	13	Paf1/RNA polymerase II complex|MicroRNA protein coding host genes
+968	0	IGFBP4	30	Insulin like growth factor binding proteins
+969	0	MCM3AP	10	Lysine acetyltransferases|Transcription and export complex 2
+970	0	SLC1A2	25	Solute carrier family 1
+971	0	TRPM7	13	Alpha kinases|Transient receptor potential cation channel subfamily M
+972	0	PTPN11	103	SH2 domain containing|Protein tyrosine phosphatases non-receptor type
+973	0	IBSP	39	SIBLING family
+974	0	PIP5K1C	13	Phosphatidylinositol-4-phosphate 5-kinase type 1 family
+975	0	SP7	43	Zinc fingers C2H2-type|Sp transcription factors
+976	0	CCNE2	34	Cyclins
+977	0	STAR	35	StAR related lipid transfer domain containing
+978	0	KLF10	36	Zinc fingers C2H2-type|KLF transcription factors
+979	0	NME1	15	NME/NM23 family|SET complex
+980	0	PTPN5	11	Protein tyrosine phosphatases non-receptor type
+981	0	LRP4	14	Low density lipoprotein receptors
+982	0	ETV3	12	ETS transcription factor family
+983	0	PARD6A	21	PDZ domain containing|Centriolar satellite proteins
+984	0	BEST1	11	Bestrophins
+985	0	BLVRA	11	Gfo/Idh/MocA-like oxidoreductase domain containing|Oxidoreductases
+986	0	ITGA1	14	CD molecules|Integrin alpha subunits
+987	0	NFIC	60	Nuclear factor I family
+988	0	PTH	15	Receptor ligands
+989	0	HOXA11	10	HOXL subclass homeoboxes
+990	0	CCN1	44	Cellular communication network factors
+991	0	HSPB8	14	Small heat shock proteins
+992	0	PRC1	14	
+993	0	CCNA2	107	Cyclins
+994	0	IGF1R	113	CD molecules|Fibronectin type III domain containing|MicroRNA protein coding host genes|Insulin receptor family
+995	0	LEP	36	Neuropeptides
+996	0	RNF7	14	Ring finger proteins|RING finger E3 ubiquitin protein ligases|Degenerate RING E3 ubiquitin ligases
+997	0	RFC2	11	AAA ATPases|Replication factor C
+998	0	RALBP1	15	
+999	0	H2AX	55	H2A histones
+1000	0	CIT	16	MicroRNA protein coding host genes|DMPK kinase family
+1001	0	CXCL2	47	Chemokine ligands
+1002	0	EGR1	327	Zinc fingers C2H2-type|Early growth response family
+1003	0	TNKS	12	Ankyrin repeat domain containing|Poly(ADP-ribose) polymerases|Sterile alpha motif domain containing|MicroRNA protein coding host genes
+1004	0	PDK1	56	Pyruvate dehydrogenase kinase family
+1005	0	CD8A	30	CD molecules|V-set domain containing
+1006	0	PPP2R1A	21	Protein phosphatase 2 scaffold subunits|STRIPAK complex|Armadillo like helical domain containing|MicroRNA protein coding host genes
+1007	0	PAX5	52	PRD class homeoboxes and pseudogenes|Paired boxes|MicroRNA protein coding host genes
+1008	0	VAV3	12	Pleckstrin homology domain containing|Dbl family Rho GEFs|SH2 domain containing|MicroRNA protein coding host genes|SH3 domain containing
+1009	0	ZNF350	13	Zinc fingers C2H2-type|KRAB domain containing
+1010	0	ZFHX3	14	Zinc fingers C2H2-type|Zinc fingers matrin-type|ZF class homeoboxes and pseudogenes
+1011	0	NR3C1	387	Nuclear receptor subfamily 3 group C
+1012	0	HIF1A	398	Basic helix-loop-helix proteins|PAS domain containing|Hypoxia inducible factor subunits
+1013	0	RCAN1	27	Regulator of calcineurin family
+1014	0	TAP1	17	ATP binding cassette subfamily B
+1015	0	TERF2	26	Myb/SANT domain containing|Shelterin complex
+1016	0	RASSF10	18	Ras association domain family
+1017	0	MASP1	10	Serine proteases|Sushi domain containing|Complement system activation components
+1018	0	RARA	179	Retinoic acid receptors
+1019	0	SRF	151	MADS box family
+1020	0	EPS15	14	EF-hand domain containing
+1021	0	CCP110	10	Centriolar satellite proteins
+1022	0	VPS39	12	HOPS complex|MicroRNA protein coding host genes
+1023	0	MUSK	13	I-set domain containing|Immunoglobulin like domain containing|Muscle associated receptor tyrosine kinase family
+1024	0	GRIK2	13	Glutamate ionotropic receptor kainate type subunits
+1025	0	GFI1	57	Zinc fingers C2H2-type|SNAG transcriptional repressors
+1026	0	PINK1	33	MicroRNA protein coding host genes|PTEN induced kinase 1 family
+1027	0	GNRH1	21	Gonadotropin releasing hormone family
+1028	0	ATRIP	10	Armadillo like helical domain containing
+1029	0	GRM1	13	Glutamate metabotropic receptors|Protein phosphatase 1 regulatory subunits
+1030	0	HLA-DRA	24	Histocompatibility complex|C1-set domain containing
+1031	0	FSHB	45	Receptor ligands|Glycoprotein hormone subunits
+1032	0	MALT1	14	Immunoglobulin like domain containing|CBM complex|Cysteine endopeptidases
+1033	0	ARAF	21	Mitogen-activated protein kinase kinase kinases|RAF family
+1034	0	PDIA3	13	Protein disulfide isomerases
+1035	0	TRIM25	19	Ring finger proteins|Tripartite motif family|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+1036	0	SMO	42	G protein-coupled receptors, Class F frizzled
+1037	0	PKN1	39	C2 domain containing protein kinases|Protein kinase N family
+1038	0	TCF7L2	138	TCF/LEF transcription factor family|Wnt enhanceosome complex
+1039	0	ORC2	14	Origin recognition complex
+1040	0	LDB1	12	Wnt enhanceosome complex
+1041	0	RAMP2	10	Receptor (G protein-coupled) activity modifying proteins
+1042	0	HPSE	20	Heparanase family
+1043	0	SMAD7	142	SMAD family
+1044	0	GABPA	39	ETS transcription factor family|GA binding protein transcription factor subunits
+1045	0	MLST8	22	WD repeat domain containing|MTOR complex 1|MTOR complex 2
+1046	0	PTGFR	20	Prostaglandin receptors
+1047	0	BARX2	16	NKL subclass homeoboxes and pseudogenes
+1048	0	FTMT	22	Ferritin chains|Ferritin ferroxidases
+1049	0	PEBP1	23	
+1050	0	FGFR2	57	CD molecules|I-set domain containing|Fibroblast growth factor receptor family
+1051	0	GFAP	65	Intermediate filaments Type III
+1052	0	CETN2	15	EF-hand domain containing|Nucleotide excision repair|Transcription and export complex 2|Centriolar satellite proteins
+1053	0	DIO3	20	Selenoproteins|Iodothyronine deiodinase family
+1054	0	TANK	11	Zinc fingers UBZ1 CCHH-type
+1055	0	ATG4B	12	Autophagy related|Autophagy related 4 family cysteine peptidases
+1056	0	PTPRS	19	Fibronectin type III domain containing|I-set domain containing|Protein tyrosine phosphatases receptor type|LAR protein receptor tyrosine phosphatase family
+1057	0	SCD	12	Fatty acid desaturases
+1058	0	NFIA	29	Nuclear factor I family
+1059	0	MYF6	13	Basic helix-loop-helix proteins|Myogenic regulatory family
+1060	0	ELAVL1	34	RNA binding motif containing|ELAV like RNA binding protein family
+1061	0	PER1	34	MicroRNA protein coding host genes|PAS domain containing|Period circadian regulator family
+1062	0	MAP1LC3B	27	Autophagy related|Microtubule associated protein 1 light chain 3 family
+1063	0	SMAD2	196	SMAD family
+1064	0	EPO	48	Receptor ligands
+1065	0	STK38L	10	Serine/threonine kinase 38 family
+1066	0	WWP1	16	C2 and WW domain containing|Nedd4 family E3 ubiquitin protein ligases
+1067	0	GYS2	17	Glycosyl transferases group 1 domain containing
+1068	0	NR4A1	122	Nuclear receptor subfamily 4 group A
+1069	0	TFAP4	30	Basic helix-loop-helix proteins
+1070	0	ADGRE5	10	CD molecules|Adhesion G protein-coupled receptors, subfamily E
+1071	0	TFPI	11	
+1072	0	GGCX	10	
+1073	0	IL18	37	Interleukins|Interleukin 1 family
+1074	0	HIPK2	73	Homeodomain interacting protein kinase family
+1075	0	UVRAG	12	C2 domain containing|PIK3C3 complex subunits
+1076	0	G0S2	18	
+1077	0	JMJD1C	11	MicroRNA protein coding host genes|Lysine demethylase 3 family
+1078	0	SMARCA2	10	SNF2 related family|Bromodomain containing|BAF complex subunits|GBAF complex subunits
+1079	0	FGF3	15	Receptor ligands|Fibroblast growth factor family
+1080	0	NOXO1	20	SH3 domain containing
+1081	0	LTF	19	Transferrins
+1082	0	KDM2B	12	PHD finger proteins|Zinc fingers CXXC-type|F-box and leucine rich repeat proteins|MicroRNA protein coding host genes|Lysine demethylase 2 family
+1083	0	RBM8A	10	RNA binding motif containing|Exon junction complex|Spliceosomal P complex
+1084	0	RB1	153	Receptor ligands
+1085	0	ACKR4	12	Atypical chemokine receptors
+1086	0	AIP	10	FKBP prolyl isomerase family|MicroRNA protein coding host genes
+1087	0	ATF6	41	Activating transcription factor 6 family
+1088	0	EGFR	358	Erb-b2 receptor tyrosine kinases
+1089	0	TGM2	44	Transglutaminases
+1090	0	TBX20	14	T-box transcription factors
+1091	0	SH2B1	10	Pleckstrin homology domain containing|SH2 domain containing|SH2B adaptor protein family
+1092	0	GLI3	63	Zinc fingers C2H2-type
+1093	0	PLXNA2	17	Plexins|IPT domain containing
+1094	0	HLX	11	NKL subclass homeoboxes and pseudogenes
+1095	0	JARID2	17	AT-rich interaction domain containing|Iron (II) and 2-oxoglutarate dependent oxygenases
+1096	0	ABL2	31	SH2 domain containing|Abl family tyrosine kinases|SH3 domain containing
+1097	0	WAS	34	Wiskott-Aldrich Syndrome protein family
+1098	0	UPF1	19	UPF1 like RNA helicases|SURF complex|DECID complex
+1099	0	BACH2	15	BTB domain containing|BACH transcriptional regulator family
+1100	0	MXD1	24	Basic helix-loop-helix proteins|MAX dimerization proteins
+1101	0	ERCC4	26	FA complementation groups|Xeroderma pigmentosum complementation groups|ERCC excision repair associated
+1102	0	CYFIP1	10	SCAR/WAVE complex
+1103	0	KDM5B	38	PHD finger proteins|AT-rich interaction domain containing|Lysine demethylase 5 family
+1104	0	MSC	16	Basic helix-loop-helix proteins
+1105	0	MYH10	14	Myosin heavy chains, class II
+1106	0	TYRO3	14	Fibronectin type III domain containing|I-set domain containing|AXL receptor tyrosine kinase family
+1107	0	VDR	172	Protein phosphatase 1 regulatory subunits|Nuclear receptor subfamily 1 group I
+1108	0	TOP2A	21	Topoisomerases
+1109	0	CYBB	33	Flavoproteins|NADH oxidase family
+1110	0	TFDP2	13	Transcription factor Dp family|DREAM complex subunits
+1111	0	CALD1	15	
+1112	0	MARCHF9	15	Ring finger proteins|Membrane associated ring-CH-type fingers
+1113	0	DES	15	Intermediate filaments Type III
+1114	0	TNFRSF1A	41	CD molecules|Tumor necrosis factor receptor superfamily
+1115	0	DLX4	11	Distal-less homeobox family
+1116	0	MTA1	46	GATA zinc finger domain containing|Myb/SANT domain containing|NuRD complex subunits
+1117	0	COMMD1	10	COMM domain containing|CCC complex
+1118	0	TGFBRAP1	13	CORVET complex
+1119	0	OTX2	38	Orthodenticle homeobox family
+1120	0	DISC1	16	Centriolar satellite proteins
+1121	0	CTDP1	10	CTD family phosphatases
+1122	0	TOPBP1	22	BRCA1 B complex
+1123	0	GAD1	21	Decarboxylases
+1124	0	KLF4	161	Zinc fingers C2H2-type|KLF transcription factors
+1125	0	PTP4A3	12	Protein tyrosine phosphatase 4A family
+1126	0	TFAP2B	20	Transcription factor AP-2 family
+1127	0	RELB	332	NF-kappa B complex subunits|IPT domain containing
+1128	0	LCK	144	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+1129	0	PTPRA	16	Protein tyrosine phosphatases receptor type
+1130	0	RELA	524	NF-kappa B complex subunits|IPT domain containing
+1131	0	PPP1R12A	17	Ankyrin repeat domain containing|Protein phosphatase 1 regulatory subunits|Myosin phosphatase targeting family
+1132	0	MYCN	127	Basic helix-loop-helix proteins
+1133	0	GTF2I	20	General transcription factors
+1134	0	F11R	18	CD molecules|V-set domain containing|Ig-like cell adhesion molecule family
+1135	0	STX6	11	Syntaxins
+1136	0	ARID4B	12	AT-rich interaction domain containing|MicroRNA protein coding host genes
+1137	0	FOS	339	Fos transcription factor family
+1138	0	IFNAR2	28	Interferon receptors
+1139	0	UPF3B	10	DECID complex
+1140	0	AFP	51	Albuminoid family
+1141	0	CCL11	31	Eotaxins
+1142	0	DUSP3	21	Atypical dual specificity phosphatases
+1143	0	SLC18A2	14	Solute carrier family 18
+1144	0	NR1H3	92	Nuclear receptor subfamily 1 group H
+1145	0	TBPL1	14	TATA-box binding protein family
+1146	0	PPM1G	12	Protein phosphatases, Mg2+/Mn2+ dependent
+1147	0	CDC37	23	MicroRNA protein coding host genes
+1148	0	EGF	24	EGF ligand family
+1149	0	CREBBP	135	Zinc fingers ZZ-type|Lysine acetyltransferases|Bromodomain containing
+1150	0	ERCC5	11	Xeroderma pigmentosum complementation groups|ERCC excision repair associated|Rad2/XPG endonuclease family
+1151	0	PTPRZ1	19	Fibronectin type III domain containing|Protein tyrosine phosphatases receptor type
+1152	0	HOXA13	14	HOXL subclass homeoboxes
+1153	0	H3C3	96	H3 histones|Proteins encoded by multiple genes
+1154	0	TRAF1	26	TNF receptor associated factors
+1155	0	RECQL4	14	RecQ like helicases
+1156	0	EIF2AK2	72	Protein phosphatase 1 regulatory subunits|Eukaryotic translation initiation factor 2 alpha kinases
+1157	0	PRDM1	76	Zinc fingers C2H2-type|PR/SET domain family|Putative lysine methyltransferases
+1158	0	DCTN1	14	Dynactin subunits
+1159	0	IL2	107	Interleukins|Interleukin 2 family
+1160	0	MAP3K14	48	Mitogen-activated protein kinase kinase kinases|STE-unique family
+1161	0	TEK	35	CD molecules|Fibronectin type III domain containing|Immunoglobulin like domain containing|Tyrosine kinase with immunoglobulin like and EGF like domains family
+1162	0	PLK1	224	Polo like kinase family
+1163	0	GNAO1	24	G protein subunits alpha, group i|MicroRNA protein coding host genes
+1164	0	FOXO1	286	Forkhead boxes
+1165	0	SERPINA5	11	Serpin peptidase inhibitors
+1166	0	CADM1	15	V-set domain containing|C2-set domain containing|Nectins and nectin-like molecules
+1167	0	DNM1	20	Pleckstrin homology domain containing|Dynamins
+1168	0	EDNRA	10	Endothelin receptors
+1169	0	BDP1	10	Myb/SANT domain containing|General transcription factor IIIB complex subunits
+1170	0	GCM1	20	GCM transcription factor family
+1171	0	SMARCE1	10	BAF complex subunits|PBAF complex subunits
+1172	0	IFNL1	24	Interferons
+1173	0	ERCC6	17	SNF2 related family|ERCC excision repair associated|B-WICH chromatin-remodelling complex subunits
+1174	0	HMGCR	11	Oxidoreductases
+1175	0	DLL3	10	Canonical Notch ligands
+1176	0	SCRIB	24	PDZ domain containing|Scribble complex|MicroRNA protein coding host genes
+1177	0	RHEB	18	RAS type GTPase family
+1178	0	PBX1	61	TALE class homeoboxes and pseudogenes
+1179	0	VASP	32	ENAH/VASPs
+1180	0	PRKD3	11	Pleckstrin homology domain containing|Protein kinase D family
+1181	0	FAF2	12	UBX domain containing
+1182	0	ELP1	13	Elongator acetyltransferase complex
+1183	0	TRPV1	24	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily V
+1184	0	MAPK12	42	Mitogen-activated protein kinase 11-14 (p38) family
+1185	0	PPP2CA	160	Protein phosphatase catalytic subunits|STRIPAK complex
+1186	0	CALCR	10	Calcitonin receptors|MicroRNA protein coding host genes
+1187	0	AMOTL2	11	MicroRNA protein coding host genes
+1188	0	GRIN2D	13	Glutamate ionotropic receptor NMDA type subunits
+1189	0	BCL11B	18	Zinc fingers C2H2-type|BAF complex subunits
+1190	0	ELK3	21	ETS transcription factor family
+1191	0	SLC25A5	12	Solute carrier family 25
+1192	0	MPL	14	CD molecules|Fibronectin type III domain containing
+1193	0	CRYAB	31	Small heat shock proteins
+1194	0	CHAT	16	Choline/carnitine acyltransferase family
+1195	0	FOXP1	26	Forkhead boxes|MicroRNA protein coding host genes
+1196	0	ADAM15	10	ADAM metallopeptidase domain containing
+1197	0	UBE2D2	14	Ubiquitin conjugating enzymes E2
+1198	0	EFNA1	11	Ephrins
+1199	0	SOCS2	13	SH2 domain containing|Suppressors of cytokine signaling
+1200	0	TRIM24	30	Ring finger proteins|Tripartite motif family|PHD finger proteins|Bromodomain containing|RING finger E3 ubiquitin protein ligases
+1201	0	CLU	48	Complement system regulators and receptors|MicroRNA protein coding host genes
+1202	0	AREG	37	EGF ligand family
+1203	0	HMGA1	56	Canonical high mobility group|MicroRNA protein coding host genes
+1204	0	TEAD1	27	TEA domain transcription factors
+1205	0	FXN	12	Mitochondrial iron-sulfur assembly components
+1206	0	ODC1	38	Small nucleolar RNA protein coding host genes|Decarboxylases
+1207	0	PPP1CB	52	Protein phosphatase catalytic subunits
+1208	0	RNF168	11	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1209	0	EIF2S1	31	
+1210	0	KIT	81	CD molecules|Immunoglobulin like domain containing|CSF1R, KIT, FLT3 receptor tyrosine kinase family
+1211	0	CITED2	22	CBP/p300-interacting transactivator with ED-rich tail family
+1212	0	HRAS	73	RAS type GTPase family
+1213	0	PRKD2	19	Pleckstrin homology domain containing|MicroRNA protein coding host genes|Protein kinase D family
+1214	0	ITK	29	Pleckstrin homology domain containing|SH2 domain containing|Tec family tyrosine kinases|SH3 domain containing
+1215	0	WNK3	10	WNK lysine deficient protein kinases
+1216	0	PRPS1	14	Phosphoribosyl pyrophosphate synthetase family
+1217	0	XIAP	67	Ring finger proteins|Baculoviral IAP repeat containing|RING finger E3 ubiquitin protein ligases
+1218	0	SF1	23	Zinc fingers CCHC-type|Spliceosomal A complex|Spliceosomal E complex
+1219	0	TSC22D3	16	TSC22 domain family
+1220	0	EPHA3	23	Sterile alpha motif domain containing|EPH receptors
+1221	0	GRIN2A	28	Glutamate ionotropic receptor NMDA type subunits
+1222	0	NCOA6	11	
+1223	0	SNX1	12	Sorting nexins|PX-BAR domain containing
+1224	0	TIMP2	22	Tissue inhibitor of metallopeptidases
+1225	0	HUS1	10	Checkpoint clamp complex
+1226	0	TRPV5	16	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily V
+1227	0	DHX9	21	DEAH-box helicases
+1228	0	HEY1	38	Basic helix-loop-helix proteins|Hey bHLH transcription factor family
+1229	0	FAS	103	CD molecules|Tumor necrosis factor receptor superfamily|Death inducing signaling complex
+1230	0	ETV2	11	ETS transcription factor family
+1231	0	TNK2	28	TNK family tyrosine kinases|MicroRNA protein coding host genes|SH3 domain containing
+1232	0	EIF1AX	10	Small nucleolar RNA protein coding host genes
+1233	0	MAPKAPK5	30	MAPK activated protein kinases|MAPKAPK family
+1234	0	KDM6B	17	Lysine demethylase 6 family
+1235	0	LGALS1	27	Receptor ligands|Galectins
+1236	0	BDNF	45	Neurotrophins
+1237	0	AMH	21	Receptor ligands|MicroRNA protein coding host genes|Transforming growth factor beta superfamily
+1238	0	TIRAP	14	TIR domain containing
+1239	0	RACK1	37	WD repeat domain containing|SSU processome|Small nucleolar RNA protein coding host genes
+1240	0	GIPC1	16	PDZ domain containing|GIPC PDZ domain containing family
+1241	0	DCP1A	10	RNA decapping and exonuclease complex subunits
+1242	0	KIFBP	18	Tetratricopeptide repeat domain containing
+1243	0	NFATC4	69	Nuclear factors of activated T-cells|IPT domain containing
+1244	0	CAMK2D	46	CAMK2 family
+1245	0	CCN2	89	Cellular communication network factors
+1246	0	SERPINA3	15	Serpin peptidase inhibitors
+1247	0	ACACA	32	Acetyl-CoA carboxylase family|ATP-grasp fold containing
+1248	0	HMGCS2	15	3-hydroxy-3-methylglutaryl-CoA synthase family
+1249	0	SGK2	12	Serum/glucocorticoid regulated kinase family
+1250	0	IL1R1	16	CD molecules|I-set domain containing|Interleukin receptors|TIR domain containing
+1251	0	MAPK8IP2	10	SH3 domain containing
+1252	0	STK3	37	STK3/STK4 kinase family
+1253	0	VAV2	20	Pleckstrin homology domain containing|Dbl family Rho GEFs|SH2 domain containing|SH3 domain containing
+1254	0	HERC2	14	Zinc fingers ZZ-type|HECT and RLD domain containing E3 ubiquitin protein ligases|Cytochrome b5 domain containing|Tectonin beta-propeller repeat containing
+1255	0	E2F2	76	E2F transcription factors
+1256	0	FOLR1	12	Folate receptors
+1257	0	PTGES	26	MAPEG superfamily|Prostaglandin E synthases
+1258	0	CBX5	22	Chromobox family|MicroRNA protein coding host genes
+1259	0	NEDD4L	37	C2 domain containing|Nedd4 family E3 ubiquitin protein ligases
+1260	0	IRS4	17	Insulin receptor substrate family
+1261	0	SNX6	13	Sorting nexins|PX-BAR domain containing
+1262	0	MAPK10	46	MicroRNA protein coding host genes|Mitogen-activated protein kinase 8-10 (JNK) family
+1263	0	SELPLG	11	CD molecules|Receptor ligands
+1264	0	PRKACG	17	Protein kinase A subunits|Protein kinase A family
+1265	0	CHRM2	11	Cholinergic receptors muscarinic|MicroRNA protein coding host genes
+1266	0	CDX1	32	HOXL subclass homeoboxes
+1267	0	INS	83	Neuropeptides|Insulin family
+1268	0	PCNA	131	
+1269	0	FZD3	21	G protein-coupled receptors, Class F frizzled
+1270	0	ADCY1	11	Adenylate cyclases
+1271	0	DDX3X	10	DEAD-box helicases
+1272	0	MARK4	16	Microtubule affinity regulating kinases
+1273	0	CASP9	53	Caspases|Protein phosphatase 1 regulatory subunits|Caspase recruitment domain containing|Apoptosome
+1274	0	MEF2B	11	Myocyte enhancer factor 2 proteins|MADS box family
+1275	0	VAMP2	22	Vesicle associated membrane proteins
+1276	0	CALR	27	MicroRNA protein coding host genes
+1277	0	H2AZ1	24	H2A histones
+1278	0	RRM1	14	Ribonucleotide reductase subunits
+1279	0	IQGAP1	24	IQ motif containing GTPase activating protein family
+1280	0	MMP3	61	M10 matrix metallopeptidases
+1281	0	PTPRC	30	CD molecules|Fibronectin type III domain containing|Protein tyrosine phosphatases receptor type
+1282	0	AKAP12	16	A-kinase anchoring proteins
+1283	0	NTRK3	22	I-set domain containing|Neurotrophic receptor tyrosine kinase family
+1284	0	RPS6KB2	24	Ribosomal protein S6 kinase family
+1285	0	MAZ	35	Zinc fingers C2H2-type
+1286	0	CARM1	38	7BS protein arginine methyltranferases|Arginine methyltransferases
+1287	0	AGT	76	Serpin peptidase inhibitors|Neuropeptides
+1288	0	FOXK2	10	Forkhead boxes
+1289	0	BAD	72	BCL2 homology region 3 (BH3) only
+1290	0	SRSF1	22	RNA binding motif containing|Serine and arginine rich splicing factors
+1291	0	ITGA9	25	Integrin alpha subunits
+1292	0	LAT	41	
+1293	0	AXL	36	Fibronectin type III domain containing|V-set domain containing|AXL receptor tyrosine kinase family
+1294	0	GNA11	24	G protein subunits alpha, group q
+1295	0	ADORA1	20	Adenosine receptors
+1296	0	MEF2C	112	Myocyte enhancer factor 2 proteins|MADS box family
+1297	0	EPHB2	45	Sterile alpha motif domain containing|EPH receptors|MicroRNA protein coding host genes
+1298	0	PAK1	145	p21 (RAC1) activated kinase family
+1299	0	ANGPT2	23	Receptor ligands|Fibrinogen C domain containing|Angiopoietins
+1300	0	PLCB1	22	Phospholipases|C2 domain containing phospholipases
+1301	0	KHDRBS1	29	Signal transduction and activation of RNA metabolism family
+1302	0	MDM2	184	Ring finger proteins|Zinc fingers RANBP2-type|RING finger E3 ubiquitin protein ligases
+1303	0	RANBP9	17	CTLH complex subunits
+1304	0	JAM2	10	CD molecules|V-set domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+1305	0	MAPK15	10	Atypical mitogen-activated protein kinases
+1306	0	MYL12B	11	Myosin light chains, class 2
+1307	0	NOXA1	14	SH3 domain containing
+1308	0	MAPK13	22	Mitogen-activated protein kinase 11-14 (p38) family
+1309	0	PLXNA4	14	Plexins|IPT domain containing
+1310	0	ADAM12	11	ADAM metallopeptidase domain containing
+1311	0	DRD1	15	Dopamine receptors
+1312	0	ULK1	65	Autophagy related|Unc-51 like kinase family
+1313	0	BMP2	81	Bone morphogenetic proteins
+1314	0	STC1	18	
+1315	0	ING1	15	PHD finger proteins|Inhibitor of growth family
+1316	0	APOB	27	Apolipoproteins
+1317	0	KCNH2	15	Potassium voltage-gated channels|PAS domain containing
+1318	0	LTA	27	Tumor necrosis factor superfamily
+1319	0	MYOZ1	16	Myozenins
+1320	0	IL5	62	Interleukins
+1321	0	SLC2A1	25	Solute carrier family 2
+1322	0	CCR10	13	C-C motif chemokine receptors
+1323	0	WIPF1	15	
+1324	0	FGF8	44	Receptor ligands|Fibroblast growth factor family
+1325	0	HDAC6	21	Ring finger proteins|Protein phosphatase 1 regulatory subunits|Histone deacetylases, class IIB
+1326	0	CYP1A1	41	Cytochrome P450 family 1|Hydroperoxy icosatetraenoate dehydratases
+1327	0	PLG	29	Serine proteases|Kringle domain containing
+1328	0	RXRA	147	MicroRNA protein coding host genes|Retinoid X receptors
+1329	0	UNC13B	10	UNC13 homologs
+1330	0	KMT5A	11	Histone lysine methyltransferases|SET domain containing
+1331	0	PKM	31	Pyruvate kinase family
+1332	0	ANK3	13	ZU5 domain containing|Ankyrin family
+1333	0	POLB	17	DNA polymerases|DNA-(apurinic or apyrimidinic site) lyases
+1334	0	VAMP3	13	Vesicle associated membrane proteins
+1335	0	DUSP4	10	MAP kinase phosphatases
+1336	0	RASGRP3	11	EF-hand domain containing|RAS guanyl releasing proteins
+1337	0	PRKG2	20	Protein kinase G family
+1338	0	ANGPTL2	11	Fibrinogen C domain containing|Angiopoietin like family
+1339	0	KRT1	14	Keratins, type II
+1340	0	RAG1	11	Ring finger proteins|RAG transposon derived genes|RING finger E3 ubiquitin protein ligases
+1341	0	NDEL1	13	
+1342	0	OXT	21	Arginine vasopressin/oxytocin peptide family
+1343	0	UCHL1	10	Ubiquitin C-terminal hydrolases
+1344	0	PLCG2	30	Phospholipases|SH2 domain containing|C2 domain containing phospholipases|SH3 domain containing
+1345	0	ITGB4	47	CD molecules|Fibronectin type III domain containing|Integrin beta subunits
+1346	0	SIAH2	12	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1347	0	RNF2	15	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1348	0	LIFR	18	CD molecules|Fibronectin type III domain containing|MicroRNA protein coding host genes
+1349	0	KDM4B	11	PHD finger proteins|Tudor domain containing|Lysine demethylase 4 family
+1350	0	WNT1	49	Wnt family
+1351	0	ADAM9	17	ADAM metallopeptidase domain containing
+1352	0	PELP1	15	Large ribosomal subunit biogenesis complex|Armadillo like helical domain containing
+1353	0	RTN4	11	Reticulons
+1354	0	PAX4	13	PRD class homeoboxes and pseudogenes|Paired boxes
+1355	0	LMX1B	19	LIM class homeoboxes
+1356	0	UBC	12	Ubiquitins
+1357	0	ITGB8	12	Integrin beta subunits
+1358	0	SDC4	51	Syndecans
+1359	0	DKC1	12	H/ACA ribonucleoprotein complex|Pseudouridine synthases|MicroRNA protein coding host genes|Small nucleolar RNA protein coding host genes|Telomerase holoenzyme subunits
+1360	0	FGF2	96	Receptor ligands|Fibroblast growth factor family
+1361	0	HHEX	33	NKL subclass homeoboxes and pseudogenes
+1362	0	PDHA1	21	Pyruvate dehydrogenase complex subunits|Pyruvate dehydrogenase E1 subunits
+1363	0	HSPB1	45	Small heat shock proteins
+1364	0	F2R	58	F2R receptors
+1365	0	OLFM4	17	Olfactomedin domain containing
+1366	0	MUC5B	27	Mucins|MicroRNA protein coding host genes
+1367	0	ABCC2	16	ATP binding cassette subfamily C
+1368	0	DMAP1	11	Myb/SANT domain containing|SRCAP complex subunits|Tip60/Nua4 histone acetyltransferase complex subunits
+1369	0	ZNF804A	11	Zinc fingers C2H2-type|ZNF804 family
+1370	0	PTGS1	14	Prostaglandin-endoperoxide synthase family
+1371	0	TGFB3	39	Transforming growth factor beta family
+1372	0	AP1M1	10	Adaptor related protein complex 1
+1373	0	HBB	41	Hemoglobin subunits
+1374	0	FPR1	10	Formyl peptide receptors
+1375	0	C1QA	20	Complement system activation components|C1q domain containing
+1376	0	INPP5D	20	SH2 domain containing|Phosphoinositide phosphatases
+1377	0	DIAPH1	13	Armadillo like helical domain containing|Formins
+1378	0	CASR	10	Calcium sensing receptors
+1379	0	PLD1	39	Phospholipases|Pleckstrin homology domain containing
+1380	0	FLCN	10	DENN domain containing
+1381	0	CHEK1	95	Checkpoint kinase 1 family
+1382	0	PTN	37	Receptor ligands
+1383	0	FGG	23	Receptor ligands|Fibrinogen C domain containing|Fibrinogen chains|Coagulation factors
+1384	0	IL6ST	44	CD molecules|Fibronectin type III domain containing|Interleukin receptors
+1385	0	CD4	64	CD molecules|V-set domain containing|C2-set domain containing
+1386	0	STUB1	56	U-box domain containing|Tetratricopeptide repeat domain containing
+1387	0	DAB1	10	
+1388	0	AGTR2	11	Angiotensin receptors
+1389	0	GLI1	144	Zinc fingers C2H2-type
+1390	0	SERPINB1	17	Serpin peptidase inhibitors
+1391	0	NCF1	21	SH3 domain containing
+1392	0	RLIM	11	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1393	0	TF	46	Transferrins
+1394	0	AKT2	98	Pleckstrin homology domain containing|MicroRNA protein coding host genes|AKT kinase family
+1395	0	SKIL	20	SKI transcriptional corepressors
+1396	0	H4C9	42	H4 histones|Proteins encoded by multiple genes
+1397	0	S100A9	18	S100 calcium binding proteins|EF-hand domain containing
+1398	0	NRAS	36	RAS type GTPase family
+1399	0	FGFR4	31	CD molecules|I-set domain containing|Fibroblast growth factor receptor family
+1400	0	GNAI1	101	G protein subunits alpha, group i
+1401	0	VPS11	12	Ring finger proteins|HOPS complex|CORVET complex|RING finger E3 ubiquitin protein ligases
+1402	0	CNTF	13	Interleukin 6 type cytokine family
+1403	0	KLHL12	10	Kelch like|BTB domain containing
+1404	0	PAX8	34	PRD class homeoboxes and pseudogenes|Paired boxes
+1405	0	PCSK6	10	Proprotein convertase subtilisin/kexin family
+1406	0	SERPINB5	21	Serpin peptidase inhibitors
+1407	0	CCNB2	21	Cyclins|Centriolar satellite proteins
+1408	0	TCIRG1	20	V-type ATPase subunits|MicroRNA protein coding host genes
+1409	0	ZNRF3	11	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1410	0	ATF1	81	CREB1 transcription factor family
+1411	0	HNF1A	169	HNF class homeoboxes
+1412	0	SSRP1	10	
+1413	0	PDZK1	15	PDZ domain containing|NHERF family PDZ scaffold proteins
+1414	0	EIF5	10	Small nucleolar RNA protein coding host genes
+1415	0	LIMK1	25	LIM domain containing|PDZ domain containing|LIMK/TESK kinase family
+1416	0	HAX1	28	
+1417	0	PPP1R1A	11	Protein phosphatase 1 regulatory subunits
+1418	0	TRIP6	12	Zyxin family|MicroRNA protein coding host genes
+1419	0	AMFR	19	Ring finger proteins|CUE domain containing|RING finger E3 ubiquitin protein ligases
+1420	0	IL27	46	Interleukins|Interleukin 12 type subunits
+1421	0	TGFBI	12	
+1422	0	BUB1	29	BUB1 mitotic checkpoint serine/threonine kinase family
+1423	0	KIF3B	12	Kinesins
+1424	0	WNT10B	21	Wnt family
+1425	0	APAF1	24	WD repeat domain containing|Caspase recruitment domain containing|Apoptosome
+1426	0	SPRY2	15	Sprouty RTK signaling antagonist family
+1427	0	PIK3R2	41	SH2 domain containing|SH3 domain containing
+1428	0	TAB2	17	Zinc fingers RANBP2-type|CUE domain containing
+1429	0	YWHAQ	48	14-3-3 phospho-serine/phospho-threonine binding proteins
+1430	0	HOXB7	22	HOXL subclass homeoboxes
+1431	0	CAD	15	Glutamine amidotransferase class 1 domain containing|ATP-grasp fold containing|Carbamoyl-phosphate synthetases
+1432	0	UBE3A	37	HECT domain E3 ubiquitin protein ligases
+1433	0	VWF	39	Receptor ligands
+1434	0	CRY2	14	Flavoproteins|Cryptochrome circadian regulator family
+1435	0	KRT16	22	Keratins, type I
+1436	0	BMP8A	10	Bone morphogenetic proteins
+1437	0	MFN2	15	Mitofusin family
+1438	0	MCL1	86	BCL2 family
+1439	0	NRIP1	19	
+1440	0	CYP3A7	10	Cytochrome P450 family 3
+1441	0	PTPRO	34	Fibronectin type III domain containing|Protein tyrosine phosphatases receptor type
+1442	0	UPP1	37	
+1443	0	PRKAG3	53	Protein kinase AMP-activated non-catalytic subunit gamma family
+1444	0	NDN	11	MAGE family
+1445	0	BCR	46	Pleckstrin homology domain containing|Dbl family Rho GEFs|C2 domain containing|My-T-BRC complex|Atypical protein kinase families|BCR kinase family
+1446	0	CD36	42	Blood group antigens|CD molecules|Scavenger receptors
+1447	0	ARF1	26	ARF GTPase family|Receptor ligands|MicroRNA protein coding host genes
+1448	0	TERF1	21	Myb/SANT domain containing|Shelterin complex
+1449	0	LPAR2	10	Lysophosphatidic acid receptors
+1450	0	DNMT3A	46	PWWP domain containing|MicroRNA protein coding host genes|7BS C5-cytosine DNA/RNA methyltransferases|DNA/RNA methyltransferases
+1451	0	PTPN6	107	SH2 domain containing|Protein tyrosine phosphatases non-receptor type
+1452	0	SMC2	12	Structural maintenance of chromosomes proteins|Condensin I subunits|Condensin II subunits
+1453	0	MYL12A	11	Myosin light chains, class 2
+1454	0	NR4A2	71	Nuclear receptor subfamily 4 group A
+1455	0	SOX18	12	SRY-box transcription factors
+1456	0	FOXO4	54	Forkhead boxes
+1457	0	EPB41	10	Erythrocyte membrane protein band 4.1|FERM domain containing
+1458	0	ADCY5	17	Adenylate cyclases
+1459	0	PIGR	11	V-set domain containing
+1460	0	MAP2K5	14	Mitogen-activated protein kinase kinases
+1461	0	PRKCZ	132	Protein kinase C family
+1462	0	HDC	16	Decarboxylases
+1463	0	BMPR2	34	Type 2 receptor serine/threonine kinases|BMP receptors
+1464	0	SIRT6	15	Sirtuins
+1465	0	DTNB	11	Zinc fingers ZZ-type
+1466	0	FOSL2	45	Fos transcription factor family
+1467	0	HMGB2	20	Canonical high mobility group|SET complex
+1468	0	MEF2A	78	Myocyte enhancer factor 2 proteins|MADS box family
+1469	0	KDM6A	29	Tetratricopeptide repeat domain containing|Lysine demethylase 6 family
+1470	0	TRRAP	19	SAGA complex|Armadillo like helical domain containing|Tip60/Nua4 histone acetyltransferase complex subunits|Pseudokinases|MicroRNA protein coding host genes|Phosphatidylinositol 3-kinase-related kinase family
+1471	0	ITGAM	39	CD molecules|Integrin alpha subunits|Complement system regulators and receptors|Human neutrophil antigens
+1472	0	PRKCI	56	Protein kinase C family
+1473	0	IL17RA	12	CD molecules|Interleukin receptors
+1474	0	PROM1	14	CD molecules|Prominin family
+1475	0	EIF4G2	12	Small nucleolar RNA protein coding host genes|MIF4G domain containing proteins
+1476	0	EPAS1	72	Basic helix-loop-helix proteins|PAS domain containing|Hypoxia inducible factor subunits
+1477	0	SIRT3	11	Sirtuins
+1478	0	MATK	10	SH2 domain containing|Csk family tyrosine kinases|SH3 domain containing
+1479	0	ACLY	18	Acyltransferases
+1480	0	MGMT	46	DNA/RNA methyltransferases|Methyltransferases with unique structures
+1481	0	ADRB2	49	Adrenoceptors
+1482	0	TNFRSF13C	17	CD molecules|Tumor necrosis factor receptor superfamily
+1483	0	UTRN	23	Zinc fingers ZZ-type|Spectrin repeat containing
+1484	0	NRXN1	32	Neurexins|MicroRNA protein coding host genes
+1485	0	HTR1A	31	5-hydroxytryptamine receptors, G protein-coupled
+1486	0	NEUROG2	31	Basic helix-loop-helix proteins
+1487	0	RAB8A	14	RAB, member RAS oncogene GTPases
+1488	0	MPG	13	DNA glycosylases
+1489	0	CRK	52	SH2 domain containing|SH3 domain containing
+1490	0	ENG	44	CD molecules
+1491	0	POU3F2	21	POU class homeoboxes and pseudogenes
+1492	0	F13A1	10	Transglutaminases|MicroRNA protein coding host genes|Coagulation factors
+1493	0	APOE	58	Apolipoproteins
+1494	0	PFKFB3	20	6-phosphofructo-2-kinase/fructose-2,6-biphosphatase family|MicroRNA protein coding host genes
+1495	0	CCAR2	10	
+1496	0	CD274	28	CD molecules|Receptor ligands|V-set domain containing|C2-set domain containing|B7 family
+1497	0	BAK1	28	BCL2 family
+1498	0	MYL9	34	Myosin light chains, class 2
+1499	0	SIK1	12	SIK family kinases
+1500	0	FGF1	21	Receptor ligands|Fibroblast growth factor family
+1501	0	KLRK1	13	CD molecules|Killer cell lectin like receptors|C-type lectin domain containing
+1502	0	PTK7	10	I-set domain containing|Pseudokinases|WNT binding RTK type pseudokinases
+1503	0	FES	22	SH2 domain containing|F-BAR domain containing|Fes family tyrosine kinases
+1504	0	HIVEP1	10	Zinc fingers C2H2-type
+1505	0	TFRC	18	CD molecules|M28 metallopeptidases
+1506	0	ETV5	27	ETS transcription factor family
+1507	0	PVR	12	CD molecules|V-set domain containing|C2-set domain containing|Nectins and nectin-like molecules
+1508	0	CRY1	20	Flavoproteins|Cryptochrome circadian regulator family
+1509	0	CHRNB4	10	Cholinergic receptors nicotinic subunits
+1510	0	HINFP	12	Zinc fingers C2H2-type
+1511	0	CLDN7	16	Claudins
+1512	0	LGALS3BP	11	Receptor ligands|BTB domain containing|Scavenger receptor cysteine rich domain containing
+1513	0	LCP2	21	SH2 domain containing
+1514	0	SMAD5	44	SMAD family
+1515	0	NR2F2	68	MicroRNA protein coding host genes|Nuclear receptor subfamily 2 group F
+1516	0	KIF23	10	Kinesins
+1517	0	NEK1	22	NIMA related kinase family
+1518	0	DTNA	14	Zinc fingers ZZ-type
+1519	0	IL11	32	Interleukins|Interleukin 6 type cytokine family
+1520	0	CD44	109	Blood group antigens|CD molecules|Proteoglycans
+1521	0	MCM3	23	MCM family|minichromosome maintenance 2-7 complex
+1522	0	CASP8	108	Caspases|Death effector domain containing|Ripoptosome|Death inducing signaling complex
+1523	0	MBD1	14	Zinc fingers CXXC-type|Methyl-CpG binding domain containing
+1524	0	DYRK2	22	Dual-specificity tyrosine-regulated kinase family
+1525	0	TFCP2	27	Transcription factor CP2 family
+1526	0	CEBPA	313	CCAAT/enhancer binding proteins
+1527	0	ICAM4	11	Blood group antigens|CD molecules|Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+1528	0	USP7	30	Ubiquitin specific peptidases
+1529	0	EREG	15	EGF ligand family
+1530	0	TNC	61	Tenascins
+1531	0	MMP14	65	M10 matrix metallopeptidases|Elastases
+1532	0	FOSB	55	Fos transcription factor family
+1533	0	DYRK1A	45	Dual-specificity tyrosine-regulated kinase family
+1534	0	NFYA	93	Nuclear transcription factor Y
+1535	0	HDAC7	32	Histone deacetylases, class IIA|NCoR/SMRT transcriptional repression complex subunits
+1536	0	KIF5B	15	Kinesins
+1537	0	NODAL	17	Transforming growth factor beta superfamily
+1538	0	CASP10	15	Caspases|Death effector domain containing|Death inducing signaling complex
+1539	0	GJA1	60	Gap junction proteins
+1540	0	LRP2	37	Low density lipoprotein receptors
+1541	0	ACACB	14	Acetyl-CoA carboxylase family|ATP-grasp fold containing
+1542	0	TAB1	21	
+1543	0	SAT1	25	GCN5 related N-acetyltransferases
+1544	0	KLC2	15	Tetratricopeptide repeat domain containing
+1545	0	SMARCA1	24	Myb/SANT domain containing|SNF2 related family|NURF complex|CERF complex
+1546	0	DLX3	17	Distal-less homeobox family
+1547	0	DAPK1	78	Ankyrin repeat domain containing|Death associated protein kinases|ROCO family
+1548	0	HAS2	14	Glycosyltransferase family 2
+1549	0	GPC3	12	Glypicans
+1550	0	GRM5	13	Glutamate metabotropic receptors|Protein phosphatase 1 regulatory subunits
+1551	0	COL2A1	63	Fibrillar collagens
+1552	0	CSN2	41	Secretory calcium-binding phosphoprotein family
+1553	0	OGT	24	O-linked N-acetylglucosaminyltransferases|Tetratricopeptide repeat domain containing|NSL histone acetyltransferase complex
+1554	0	PADI4	22	Peptidyl arginine deiminases
+1555	0	ACTA1	23	Actins
+1556	0	RAD51	42	FA complementation groups|RAD51 paralogs
+1557	0	SREBF1	187	Basic helix-loop-helix proteins|MicroRNA protein coding host genes|Sterol regulatory element binding transcription factor family
+1558	0	CR1	11	Blood group antigens|CD molecules|Sushi domain containing|Complement system regulators and receptors
+1559	0	PDGFRA	56	CD molecules|I-set domain containing|Platelet derived growth factor receptor family
+1560	0	PENK	42	Neuropeptides
+1561	0	NR0B1	40	Nuclear receptor subfamily 0 group B
+1562	0	STAT3	533	SH2 domain containing|Signal transducer and activator of transcription family
+1563	0	GTF2H2	14	Nucleotide excision repair|General transcription factor IIH complex subunits|RING finger E3 ubiquitin protein ligases
+1564	0	PPP5C	22	Protein phosphatase catalytic subunits|Tetratricopeptide repeat domain containing
+1565	0	GDF15	29	MicroRNA protein coding host genes|Transforming growth factor beta superfamily
+1566	0	BCOR	12	Ankyrin repeat domain containing
+1567	0	POLE3	13	DNA polymerases|ATAC complex|Chromatin accessibility complex
+1568	0	CASP6	24	Caspases
+1569	0	IL21	35	Interleukins|Interleukin 2 family
+1570	0	IRAK4	12	Interleukin 1 receptor associated kinase family
+1571	0	THBS1	85	Thrombospondin family
+1572	0	CCL4	49	Chemokine ligands
+1573	0	GRB2	118	SH2 domain containing|SH3 domain containing|Growth factor receptor bound protein 2 family
+1574	0	SPRR1B	23	Small proline rich proteins
+1575	0	ZFP42	11	Zinc fingers C2H2-type
+1576	0	EZH2	131	Histone lysine methyltransferases|Myb/SANT domain containing|Polycomb repressive complex 2|SET domain containing
+1577	0	H3-3B	52	H3 histones|Proteins encoded by multiple genes
+1578	0	ARF6	17	ARF GTPase family
+1579	0	PLA2G4A	27	Phospholipases|C2 domain containing phospholipases
+1580	0	HUWE1	21	Armadillo like helical domain containing|MicroRNA protein coding host genes|HECT domain E3 ubiquitin protein ligases
+1581	0	MAPKAPK2	65	MAPK activated protein kinases|MAPKAPK family
+1582	0	COL1A2	102	Fibrillar collagens
+1583	0	IRF8	54	MicroRNA protein coding host genes|Interferon regulatory factors
+1584	0	IRS2	40	Pleckstrin homology domain containing|Insulin receptor substrate family
+1585	0	RAD23B	15	Nucleotide excision repair|RAD23 nucleotide excision repair protein family
+1586	0	TGFB2	46	Transforming growth factor beta family
+1587	0	PPP2R5A	16	Protein phosphatase 2 regulatory subunits|Armadillo like helical domain containing|Small nucleolar RNA protein coding host genes
+1588	0	DLX2	16	Distal-less homeobox family
+1589	0	RUVBL2	13	AAA ATPases|INO80 complex subunits|Helicases|SRCAP complex subunits|R2TP complex|Tip60/Nua4 histone acetyltransferase complex subunits|MicroRNA protein coding host genes|R2SP complex
+1590	0	XRCC4	17	
+1591	0	TBXAS1	10	Cytochrome P450 family 5|Hydroperoxy icosatetraenoate dehydratases
+1592	0	HEY2	19	Basic helix-loop-helix proteins|Hey bHLH transcription factor family
+1593	0	PTPA	21	Cyclophilin peptidylprolyl isomerases|Protein phosphatase 2 modulatory subunits
+1594	0	ABCA1	65	ATP binding cassette subfamily A|ATPase phospholipid transporting
+1595	0	CCL5	81	Chemokine ligands
+1596	0	POU3F1	14	POU class homeoboxes and pseudogenes
+1597	0	SLC2A2	35	Solute carrier family 2
+1598	0	ME1	12	Malic enzyme family
+1599	0	NOD1	14	NLR family|Caspase recruitment domain containing
+1600	0	DCN	35	Small leucine rich repeat proteoglycans
+1601	0	CTSL	20	Cathepsins|Elastases|Cysteine endopeptidases
+1602	0	MMP2	125	M10 matrix metallopeptidases|Elastases
+1603	0	S100A4	25	S100 calcium binding proteins|EF-hand domain containing
+1604	0	E2F1	412	E2F transcription factors
+1605	0	DMP1	31	SIBLING family
+1606	0	RDX	10	FERM domain containing
+1607	0	MYH9	23	Myosin heavy chains, class II|MicroRNA protein coding host genes
+1608	0	MIA	12	MIA family|SH3 domain containing
+1609	0	RHOB	29	Rho family GTPases
+1610	0	PIK3CB	16	Phosphatidylinositol 3-kinase family
+1611	0	NANOG	83	NKL subclass homeoboxes and pseudogenes
+1612	0	DEK	15	B-WICH chromatin-remodelling complex subunits
+1613	0	CAPN3	10	EF-hand domain containing|Calpains
+1614	0	PEX2	10	Ring finger proteins|Peroxins|RING finger E3 ubiquitin protein ligases
+1615	0	SST	39	Neuropeptides
+1616	0	JAK1	103	FERM domain containing|Jak family tyrosine kinases
+1617	0	GRIN1	59	Glutamate ionotropic receptor NMDA type subunits
+1618	0	KRT19	14	Keratins, type I
+1619	0	SSH1	13	Slingshot protein phosphatases|MicroRNA protein coding host genes
+1620	0	HNF1B	48	HNF class homeoboxes
+1621	0	CHTF18	10	AAA ATPases
+1622	0	DDX6	12	DEAD-box helicases|RNA decapping and exonuclease complex subunits
+1623	0	HES5	17	Basic helix-loop-helix proteins
+1624	0	TP53INP1	12	
+1625	0	SCN2A	12	Sodium voltage-gated channel alpha subunits
+1626	0	CLOCK	46	Basic helix-loop-helix proteins|Lysine acetyltransferases|PAS domain containing
+1627	0	EIF4G1	20	Small nucleolar RNA protein coding host genes|MIF4G domain containing proteins
+1628	0	MPDZ	18	PDZ domain containing|Crumbs complex components
+1629	0	RIPK3	17	Receptor interacting serine/threonine kinase family
+1630	0	GRB14	10	Pleckstrin homology domain containing|SH2 domain containing|Growth factor receptor bound protein 7 family
+1631	0	MAG	11	C2-set domain containing|I-set domain containing|Sialic acid binding Ig like lectins
+1632	0	CDC27	18	Anaphase promoting complex|Tetratricopeptide repeat domain containing
+1633	0	MAFK	10	Small MAF bZIP transcription factor family
+1634	0	JUP	28	Armadillo repeat containing|Beta catenins
+1635	0	CTNNB1	518	Armadillo repeat containing|Beta catenins|Wnt enhanceosome complex
+1636	0	TK1	16	Deoxyribonucleoside kinases
+1637	0	KIR3DL1	19	CD molecules|Killer cell immunoglobulin like receptors
+1638	0	HMGA2	36	Canonical high mobility group
+1639	0	SMAD4	214	SMAD family
+1640	0	TNF	145	Tumor necrosis factor superfamily
+1641	0	SELENOP	10	Selenoproteins
+1642	0	AHR	153	Basic helix-loop-helix proteins|PAS domain containing
+1643	0	OLIG2	20	Basic helix-loop-helix proteins|Oligodendrocyte transcription factor family
+1644	0	CRP	37	Short pentraxins|Pattern recognition pentraxins
+1645	0	ADAM10	42	ADAM metallopeptidase domain containing|CD molecules
+1646	0	PRKD1	84	Pleckstrin homology domain containing|Protein kinase D family
+1647	0	RAG2	16	RAG transposon derived genes
+1648	0	DNM2	19	Pleckstrin homology domain containing|MicroRNA protein coding host genes|Dynamins
+1649	0	SOCS1	47	SH2 domain containing|Suppressors of cytokine signaling
+1650	0	BLM	42	RecQ like helicases|BRCA1-associated genome surveillance complex
+1651	0	KSR2	10	RAF family|Pseudokinases
+1652	0	ENO1	18	Enolases|MicroRNA protein coding host genes
+1653	0	NOTCH1	189	Notch receptors|MicroRNA protein coding host genes
+1654	0	NFKBIA	117	Ankyrin repeat domain containing|NFKB inhibitor family
+1655	0	TRPC5	10	Ankyrin repeat domain containing|Protein phosphatase 1 regulatory subunits|Transient receptor potential cation channel subfamily C
+1656	0	COMP	16	Thrombospondin family
+1657	0	SGCA	15	Sarcoglycans
+1658	0	HIC1	21	Zinc fingers C2H2-type|BTB domain containing
+1659	0	POU2F1	141	POU class homeoboxes and pseudogenes
+1660	0	MAP3K2	21	Mitogen-activated protein kinase kinase kinases|STE11 kinase family
+1661	0	AICDA	12	Apolipoprotein B mRNA editing enzyme catalytic subunits
+1662	0	FOXF1	14	Forkhead boxes
+1663	0	ULK2	16	Autophagy related|Unc-51 like kinase family
+1664	0	CTDSP1	10	CTD family phosphatases|MicroRNA protein coding host genes
+1665	0	GREB1	12	
+1666	0	CYP1B1	10	Cytochrome P450 family 1|Hydroperoxy icosatetraenoate dehydratases
+1667	0	ACTC1	11	Actins
+1668	0	ELOC	27	Elongin complex
+1669	0	GABRG2	15	Gamma-aminobutyric acid type A receptor subunits
+1670	0	TFAP2A	183	Transcription factor AP-2 family
+1671	0	TLX1	22	NKL subclass homeoboxes and pseudogenes
+1672	0	DLG2	14	Protein phosphatase 1 regulatory subunits|Membrane associated guanylate kinases|PDZ domain containing|SH3 domain containing
+1673	0	EPN1	13	Epsin family
+1674	0	RFX1	25	Regulatory factor X family
+1675	0	SLC10A1	14	Solute carrier family 10
+1676	0	NF2	20	A-kinase anchoring proteins|FERM domain containing
+1677	0	TAC1	27	Tachykinin precursors
+1678	0	GFI1B	15	Zinc fingers C2H2-type|SNAG transcriptional repressors|MicroRNA protein coding host genes
+1679	0	CGA	37	Receptor ligands|Glycoprotein hormone subunits
+1680	0	FHL2	33	LIM domain containing
+1681	0	SCN9A	11	Sodium voltage-gated channel alpha subunits
+1682	0	NFAT5	39	Nuclear factors of activated T-cells|IPT domain containing
+1683	0	SNCA	48	Synuclein family
+1684	0	NCK2	18	SH2 domain containing|SH3 domain containing
+1685	0	ATOH7	13	Basic helix-loop-helix proteins
+1686	0	RBBP7	14	WD repeat domain containing|EMSY complex|NuRD complex subunits|SIN3 histone deacetylase complex subunits|Polycomb repressive complex 2|NURF complex
+1687	0	AIRE	13	PHD finger proteins|SAND domain containing
+1688	0	IGFBP3	43	Insulin like growth factor binding proteins
+1689	0	ADM	25	Neuropeptides
+1690	0	EGLN2	13	Egl-9 family hypoxia inducible factors
+1691	0	MXI1	12	Basic helix-loop-helix proteins|MAX dimerization proteins
+1692	0	SQSTM1	69	Zinc fingers ZZ-type
+1693	0	MECOM	32	Zinc fingers C2H2-type|PR/SET domain family|Putative lysine methyltransferases
+1694	0	DLL1	39	Canonical Notch ligands
+1695	0	CNKSR1	11	Pleckstrin homology domain containing|Sterile alpha motif domain containing|PDZ domain containing
+1696	0	SERPINE1	126	Serpin peptidase inhibitors
+1697	0	HSD3B2	15	Short chain dehydrogenase/reductase superfamily
+1698	0	PAX3	71	PRD class homeoboxes and pseudogenes|Paired boxes
+1699	0	CAMKK1	12	Calcium/calmodulin dependent protein kinase kinase family
+1700	0	KLF5	61	Zinc fingers C2H2-type|KLF transcription factors
+1701	0	FGR	42	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+1702	0	NTSR1	10	Neurotensin receptors
+1703	0	TKT	11	
+1704	0	BAZ1B	10	PHD finger proteins|Bromodomain containing|B-WICH chromatin-remodelling complex subunits|WICH complex
+1705	0	PRPS2	12	Phosphoribosyl pyrophosphate synthetase family
+1706	0	PER2	32	PAS domain containing|Period circadian regulator family
+1707	0	ASCL1	67	Basic helix-loop-helix proteins|Achaete-scute family bHLH transcription factors
+1708	0	KRT10	11	Keratins, type I
+1709	0	RXRG	16	Retinoid X receptors
+1710	0	HDAC3	77	Histone deacetylases, class I|NCoR/SMRT transcriptional repression complex subunits
+1711	0	JDP2	15	Activating transcription factor 3 family
+1712	0	RECK	16	
+1713	0	SCX	14	Basic helix-loop-helix proteins
+1714	0	CCL22	22	Chemokine ligands
+1715	0	STAT2	53	SH2 domain containing|Signal transducer and activator of transcription family
+1716	0	PRDX1	30	Peroxiredoxins
+1717	0	PSIP1	12	Heparin binding growth factor family
+1718	0	CCND3	42	Cyclins
+1719	0	MME	12	CD molecules|M13 metallopeptidases|Elastases
+1720	0	MPO	17	Heme peroxidase family
+1721	0	PREB	14	WD repeat domain containing
+1722	0	CHD4	19	PHD finger proteins|SNF2 related family|NuRD complex subunits|Small nucleolar RNA protein coding host genes
+1723	0	DEAF1	13	Zinc fingers MYND-type|SAND domain containing
+1724	0	SCN5A	25	Sodium voltage-gated channel alpha subunits
+1725	0	TUBB	17	Tubulin beta family
+1726	0	POMC	48	Neuropeptides
+1727	0	NR1H4	95	Nuclear receptor subfamily 1 group H
+1728	0	S100B	13	S100 calcium binding proteins|EF-hand domain containing
+1729	0	PROC	21	Serine proteases|Gla domain containing
+1730	0	IRF5	42	Interferon regulatory factors
+1731	0	IFNL3	10	Interferons
+1732	0	C4A	21	Blood group antigens|C3 and PZP like, alpha-2-macroglobulin domain containing|Complement system activation components
+1733	0	GBF1	11	Sec7 family
+1734	0	TIMP3	45	Tissue inhibitor of metallopeptidases
+1735	0	NTRK1	64	Immunoglobulin like domain containing|Neurotrophic receptor tyrosine kinase family
+1736	0	ELK1	98	ETS transcription factor family
+1737	0	XRCC6	49	Helicases|DNA-(apurinic or apyrimidinic site) lyases
+1738	0	BMP10	16	Bone morphogenetic proteins
+1739	0	PSAP	11	Receptor ligands|Saposin B type domain containing
+1740	0	ALDOA	10	Aldolase, fructose-bisphosphate family
+1741	0	MAD2L2	17	DNA polymerases|FA complementation groups|HORMA domain containing
+1742	0	FN1	161	Receptor ligands|Fibronectin type III domain containing
+1743	0	SATB2	30	CUT class homeoboxes and pseudogenes
+1744	0	KAT2A	20	Lysine acetyltransferases|ATAC complex|SAGA complex|GCN5 related N-acetyltransferases|Bromodomain containing
+1745	0	PTGES3	16	Prostaglandin E synthases
+1746	0	THBD	21	CD molecules|C-type lectin domain containing
+1747	0	GRIA2	19	Glutamate ionotropic receptor AMPA type subunits
+1748	0	GRIN2B	29	Glutamate ionotropic receptor NMDA type subunits
+1749	0	RCHY1	10	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+1750	0	RORA	65	RAR related orphan receptors
+1751	0	ACKR2	18	Atypical chemokine receptors
+1752	0	SKP1	91	SCF complex core subunits
+1753	0	PPP1R2	10	Protein phosphatase 1 regulatory subunits
+1754	0	NFIX	12	Nuclear factor I family
+1755	0	NFYC	24	MicroRNA protein coding host genes|Nuclear transcription factor Y
+1756	0	LATS1	32	Large tumor suppressor kinase family
+1757	0	DDX5	23	DEAD-box helicases|MicroRNA protein coding host genes
+1758	0	RRM2B	11	Ribonucleotide reductase subunits
+1759	0	TNFRSF10B	40	CD molecules|Tumor necrosis factor receptor superfamily
+1760	0	SLC9A3	13	Solute carrier family 9
+1761	0	DUSP6	16	MAP kinase phosphatases
+1762	0	STAT4	52	SH2 domain containing|Signal transducer and activator of transcription family
+1763	0	FANCL	10	PHD finger proteins|FA complementation groups|FA core complex|RING finger E3 ubiquitin protein ligases
+1764	0	FGB	18	Receptor ligands|Fibrinogen C domain containing|Fibrinogen chains|Coagulation factors
+1765	0	CDK2	237	Cyclin dependent kinases
+1766	0	PTHLH	41	Receptor ligands|Neuropeptides
+1767	0	EXO1	11	Exonucleases|Rad2/XPG endonuclease family
+1768	0	IRS1	99	Pleckstrin homology domain containing|Insulin receptor substrate family
+1769	0	DMTF1	13	Myb/SANT domain containing
+1770	0	APEX1	48	SET complex|Endoribonucleases
+1771	0	MMP1	99	Receptor ligands|M10 matrix metallopeptidases
+1772	0	PPP1R15A	12	Protein phosphatase 1 regulatory subunits
+1773	0	PTK2	149	Protein phosphatase 1 regulatory subunits|FERM domain containing|PTK2 family tyrosine kinases|MicroRNA protein coding host genes
+1774	0	RHOA	104	Rho family GTPases
+1775	0	NFATC3	44	Nuclear factors of activated T-cells|IPT domain containing
+1776	0	NOS2	92	Flavoproteins|Nitric oxide synthase family
+1777	0	ALYREF	12	RNA binding motif containing|THO complex
+1778	0	SYNCRIP	15	RNA binding motif containing|Heterogeneous nuclear ribonucleoproteins
+1779	0	TNFRSF11A	10	CD molecules|Tumor necrosis factor receptor superfamily
+1780	0	RUNX1	171	Runt-related transcription factors
+1781	0	IKBKB	121	I kappa B kinase family|IKK complex
+1782	0	GABRA1	17	Gamma-aminobutyric acid type A receptor subunits
+1783	0	ADAM17	43	ADAM metallopeptidase domain containing|CD molecules
+1784	0	TBX5	23	T-box transcription factors
+1785	0	CAMP	18	Receptor ligands
+1786	0	IL10RB	16	CD molecules|Interleukin receptors
+1787	0	LDLR	47	Low density lipoprotein receptors|MicroRNA protein coding host genes
+1788	0	AP2B1	11	Clathrin/coatomer adaptor, adaptin-like, N-terminal domain containing|Adaptor related protein complex 2
+1789	0	STMN1	33	Stathmins|MicroRNA protein coding host genes
+1790	0	HIVEP2	14	Zinc fingers C2H2-type
+1791	0	DUSP1	53	MAP kinase phosphatases
+1792	0	RASSF1	29	Ras association domain family
+1793	0	CXCR5	12	CD molecules|C-X-C motif chemokine receptors
+1794	0	CBX1	11	Chromobox family
+1795	0	TNFAIP6	22	MicroRNA protein coding host genes
+1796	0	SI	11	Glycoside hydrolase family 31
+1797	0	COL4A3	22	Network forming collagens
+1798	0	CDT1	24	
+1799	0	IRAK1	45	Interleukin 1 receptor associated kinase family
+1800	0	IRF2	47	Interferon regulatory factors
+1801	0	LAMB2	11	Laminin subunits
+1802	0	TLN1	20	FERM domain containing|MicroRNA protein coding host genes
+1803	0	UBE2A	10	Ubiquitin conjugating enzymes E2
+1804	0	NCSTN	15	Gamma-secretase complex subunits
+1805	0	DLX5	36	Distal-less homeobox family
+1806	0	SIRT7	18	Sirtuins
+1807	0	LOXL4	20	Scavenger receptor cysteine rich domain containing|Lysyl oxidase family
+1808	0	LAMC1	14	Laminin subunits
+1809	0	TGFBR1	83	Type 1 receptor serine/threonine kinases
+1810	0	AKT1S1	15	MTOR complex 1
+1811	0	CDC42	82	Rho family GTPases
+1812	0	AP3M2	10	Adaptor related protein complex 3
+1813	0	SOST	14	DAN family
+1814	0	CTSD	17	Cathepsins|Peptidase family A1
+1815	0	MAPK9	87	Mitogen-activated protein kinase 8-10 (JNK) family
+1816	0	TP53BP2	10	Ankyrin repeat domain containing|Protein phosphatase 1 regulatory subunits|SH3 domain containing
+1817	0	SLC12A1	11	Solute carrier family 12
+1818	0	CD38	22	CD molecules
+1819	0	OPRM1	66	Opioid receptors
+1820	0	EPHB1	21	Sterile alpha motif domain containing|EPH receptors
+1821	0	HSP90AB1	48	Heat shock 90kDa proteins
+1822	0	NTN1	12	Netrins
+1823	0	COL4A1	20	Network forming collagens
+1824	0	SLIT1	10	Slit guidance ligands
+1825	0	MYH6	13	Myosin heavy chains, class II|MicroRNA protein coding host genes
+1826	0	TLR3	17	CD molecules|Toll like receptors
+1827	0	CYP2J2	21	Cytochrome P450 family 2
+1828	0	GZMB	44	Granule associated serine proteases of immune defence
+1829	0	FUS	31	Zinc fingers RANBP2-type|RNA binding motif containing|Heterogeneous nuclear ribonucleoproteins|FET protein family
+1830	0	LHX2	24	LIM class homeoboxes
+1831	0	MEIS1	47	TALE class homeoboxes and pseudogenes
+1832	0	GADD45G	29	Growth arrest and DNA damage inducible family
+1833	0	NFE2L1	12	NFE2 family bZIP transcription factors
+1834	0	IRF3	87	Interferon regulatory factors
+1835	0	TBX2	31	T-box transcription factors
+1836	0	ING4	21	PHD finger proteins|Inhibitor of growth family
+1837	0	HBA1	24	Hemoglobin subunits|Proteins encoded by multiple genes
+1838	0	TLR4	95	CD molecules|Toll like receptors
+1839	0	ACP5	10	Acid phosphatases
+1840	0	TBL1X	12	WD repeat domain containing|NCoR/SMRT transcriptional repression complex subunits
+1841	0	FGFR3	46	CD molecules|I-set domain containing|Fibroblast growth factor receptor family
+1842	0	GAB2	26	Pleckstrin homology domain containing
+1843	0	DVL1	50	Dishevelled segment polarity proteins|PDZ domain containing|MicroRNA protein coding host genes|DEP domain containing
+1844	0	RBL2	36	DREAM complex subunits
+1845	0	GPC1	11	Glypicans|MicroRNA protein coding host genes
+1846	0	ADGRL1	14	Adhesion G protein-coupled receptors, subfamily L|Olfactomedin domain containing
+1847	0	RBPJ	122	PTF1 complex|IPT domain containing
+1848	0	STAT6	117	SH2 domain containing|Signal transducer and activator of transcription family
+1849	0	BCL2L1	121	Protein phosphatase 1 regulatory subunits|BCL2 family
+1850	0	NOX1	32	Flavoproteins|NADH oxidase family
+1851	0	ZBTB17	30	Zinc fingers C2H2-type|BTB domain containing
+1852	0	IKZF1	64	Zinc fingers C2H2-type|Protein phosphatase 1 regulatory subunits
+1853	0	SLC3A2	12	Solute carrier family 3
+1854	0	HOXA10	47	HOXL subclass homeoboxes
+1855	0	HSPD1	32	Chaperonins|Mitochondrial nucleoid associated proteins
+1856	0	DSPP	18	SIBLING family
+1857	0	OXTR	51	Arginine vasopressin and oxytocin receptors
+1858	0	MAFA	27	Large MAF bZIP transcription factor family
+1859	0	NUMB	23	
+1860	0	SHC3	11	SH2 domain containing
+1861	0	BTF3	15	
+1862	0	PARK7	20	Glutamine amidotransferase class 1 domain containing
+1863	0	CFLAR	53	Receptor ligands|Death effector domain containing|Ripoptosome|Death inducing signaling complex
+1864	0	PFKP	13	Phosphofructokinase family
+1865	0	RPS6KA5	48	MAPK activated protein kinases|Ribosomal protein S6 kinase family
+1866	0	SHBG	12	
+1867	0	HGS	23	Zinc fingers FYVE-type|ESCRT-0|MicroRNA protein coding host genes
+1868	0	GAPDH	47	Glyceraldehyde-3-phosphate dehydrogenase family
+1869	0	MAP3K5	74	Mitogen-activated protein kinase kinase kinases|STE11 kinase family
+1870	0	MAPK3	319	Mitogen-activated protein kinase 3 and 1 (ERK1/2) family
+1871	0	CDC25B	34	Class III Cys-based CDC25 phosphatases
+1872	0	MAOB	12	Flavoproteins|Monoamine oxidase family
+1873	0	C1QB	15	Complement system activation components|C1q domain containing
+1874	0	SDC3	16	Syndecans
+1875	0	GIT1	26	ArfGAPs|Ankyrin repeat domain containing
+1876	0	CCNE1	76	Cyclins
+1877	0	CASP1	60	Caspases|Caspase recruitment domain containing
+1878	0	WT1	134	Zinc fingers C2H2-type
+1879	0	NFATC1	97	Nuclear factors of activated T-cells|IPT domain containing
+1880	0	BRCA2	55	FA complementation groups
+1881	0	SMARCC2	12	Myb/SANT domain containing|BAF complex subunits|PBAF complex subunits
+1882	0	ADD1	13	Adducin family
+1883	0	IL17F	14	Interleukins|Interleukin 17 family
+1884	0	SDCBP	10	PDZ domain containing
+1885	0	ECSIT	13	Mitochondrial complex I assembly complex
+1886	0	STK4	64	STK3/STK4 kinase family
+1887	0	GDF5	19	MicroRNA protein coding host genes|Transforming growth factor beta superfamily
+1888	0	HAMP	17	
+1889	0	RAC1	136	Rho family GTPases|Receptor ligands
+1890	0	ZNF148	21	Zinc fingers C2H2-type
+1891	0	C2	13	Serine proteases|Sushi domain containing|Complement system activation components
+1892	0	PLXNA1	32	Plexins|IPT domain containing
+1893	0	RELN	21	
+1894	0	CTBP2	19	MicroRNA protein coding host genes
+1895	0	TLR9	33	CD molecules|Toll like receptors|My-T-BRC complex
+1896	0	IKBKG	63	IKK complex|Zinc fingers C2HC NEMO-type
+1897	0	PPP1CC	65	Protein phosphatase catalytic subunits
+1898	0	CETP	14	BPI fold containing
+1899	0	SH3RF1	15	Ring finger proteins|SH3 domain containing|SH3 domain containing ring finger family
+1900	0	POU2F2	40	POU class homeoboxes and pseudogenes|MicroRNA protein coding host genes
+1901	0	CYP11A1	40	Cytochrome P450 family 11
+1902	0	TGFBR2	97	Type 2 receptor serine/threonine kinases
+1903	0	SOX17	32	SRY-box transcription factors
+1904	0	PRLR	19	
+1905	0	NOX5	11	EF-hand domain containing|Flavoproteins|NADH oxidase family
+1906	0	MSH6	14	MutS homologs|PWWP domain containing|BRCA1-associated genome surveillance complex
+1907	0	LIG3	15	Zinc fingers PARP-type|DNA ligases
+1908	0	CDKN1A	363	Cyclin dependent kinase inhibitor 1 family
+1909	0	SGK1	86	Serum/glucocorticoid regulated kinase family
+1910	0	PRKAA1	127	Protein kinase AMP-activated catalytic subunit alpha family
+1911	0	H2AC17	13	H2A histones|Proteins encoded by multiple genes
+1912	0	KISS1	19	Neuropeptides
+1913	0	KPNB1	25	Armadillo repeat containing|Importins
+1914	0	TWIST2	19	Basic helix-loop-helix proteins
+1915	0	STK11	65	STK11 family kinases
+1916	0	STAT5B	89	SH2 domain containing|Signal transducer and activator of transcription family
+1917	0	HDLBP	14	
+1918	0	LHCGR	16	Glycoprotein hormone receptors
+1919	0	BIRC5	95	Baculoviral IAP repeat containing|Chromosomal passenger complex
+1920	0	PAX7	24	PRD class homeoboxes and pseudogenes|Paired boxes
+1921	0	IL4	102	Interleukins|Interleukin 2 family
+1922	0	PITX1	25	PRD class homeoboxes and pseudogenes
+1923	0	BMI1	34	Ring finger proteins|Polycomb group ring fingers
+1924	0	ANAPC2	11	Anaphase promoting complex
+1925	0	NCK1	42	SH2 domain containing|SH3 domain containing
+1926	0	F3	59	CD molecules|Coagulation factors
+1927	0	GMNN	18	
+1928	0	GRK2	76	Pleckstrin homology domain containing|G protein-coupled receptor kinase family
+1929	0	LIMK2	14	LIM domain containing|PDZ domain containing|LIMK/TESK kinase family
+1930	0	RORC	34	RAR related orphan receptors
+1931	0	IRF1	152	Interferon regulatory factors
+1932	0	LGR5	12	G protein-coupled receptors, Class A orphans
+1933	0	NFE2L2	163	MicroRNA protein coding host genes|NFE2 family bZIP transcription factors
+1934	0	XRCC5	40	DNA-(apurinic or apyrimidinic site) lyases
+1935	0	WIF1	14	Receptor ligands
+1936	0	SELP	29	CD molecules|Selectins|Sushi domain containing|C-type lectin domain containing
+1937	0	ESR1	472	Estrogen receptors
+1938	0	LEF1	152	TCF/LEF transcription factor family|Wnt enhanceosome complex
+1939	0	CCN3	14	Cellular communication network factors
+1940	0	PHEX	26	M13 metallopeptidases
+1941	0	KLF9	25	Zinc fingers C2H2-type|KLF transcription factors
+1942	0	MAPK8	206	Mitogen-activated protein kinase 8-10 (JNK) family
+1943	0	ID2	71	Basic helix-loop-helix proteins|Inhibitor of DNA binding family
+1944	0	BIRC7	13	Ring finger proteins|Baculoviral IAP repeat containing|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+1945	0	ACTN1	18	Actinins
+1946	0	TBX3	23	T-box transcription factors
+1947	0	CRMP1	12	M38 metallopeptidases
+1948	0	ZBED1	10	Zinc fingers BED-type|Pseudoautosomal region 1
+1949	0	IL17A	75	Interleukins|Interleukin 17 family
+1950	0	GRK5	29	MicroRNA protein coding host genes|G protein-coupled receptor kinase family
+1951	0	FMR1	25	FMR1 family
+1952	0	SIN3A	39	EMSY complex|SIN3 histone deacetylase complex subunits
+1953	0	SLIT2	16	MicroRNA protein coding host genes|Slit guidance ligands
+1954	0	TRIM28	61	Ring finger proteins|Tripartite motif family|PHD finger proteins|Protein phosphatase 1 regulatory subunits|Bromodomain containing|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+1955	0	PPP2R5C	24	Protein phosphatase 2 regulatory subunits|Armadillo like helical domain containing
+1956	0	SLK	10	SLK/STK10 kinase family
+1957	0	KLF8	15	Zinc fingers C2H2-type|KLF transcription factors
+1958	0	PKNOX1	22	TALE class homeoboxes and pseudogenes
+1959	0	MARCHF5	10	Ring finger proteins|Membrane associated ring-CH-type fingers
+1960	0	GTF2A1	11	General transcription factor IIA complex subunits|Small nucleolar RNA protein coding host genes
+1961	0	HTR2A	12	5-hydroxytryptamine receptors, G protein-coupled
+1962	0	RAD9A	21	Checkpoint clamp complex
+1963	0	NOTCH3	28	Notch receptors|MicroRNA protein coding host genes
+1964	0	TBK1	72	I kappa B kinase family
+1965	0	BCL2	216	Protein phosphatase 1 regulatory subunits|BCL2 family
+1966	0	FANCI	10	FA complementation groups
+1967	0	DAXX	32	
+1968	0	DSCC1	11	
+1969	0	PPP2R2A	13	WD repeat domain containing|Protein phosphatase 2 regulatory subunits
+1970	0	PRRX1	15	PRD class homeoboxes and pseudogenes
+1971	0	TIAM1	27	Pleckstrin homology domain containing|Dbl family Rho GEFs|PDZ domain containing
+1972	0	RCC1	10	
+1973	0	BORA	10	
+1974	0	CDK7	45	Cyclin dependent kinases|CDK activating kinase complex
+1975	0	GABARAPL2	11	Autophagy related|GABA type A receptor-associated protein family
+1976	0	WASL	21	Wiskott-Aldrich Syndrome protein family
+1977	0	CCR1	23	CD molecules|C-C motif chemokine receptors
+1978	0	PDGFA	25	PDGF family ligands
+1979	0	AKT3	58	Pleckstrin homology domain containing|AKT kinase family
+1980	0	EN1	13	NKL subclass homeoboxes and pseudogenes
+1981	0	STAM2	15	ESCRT-0|SH3 domain containing
+1982	0	NGF	34	Neurotrophins
+1983	0	LTC4S	15	MAPEG superfamily
+1984	0	HBZ	10	Hemoglobin subunits
+1985	0	TERF2IP	11	Shelterin complex
+1986	0	MKNK1	17	MAPK activated protein kinases|MAPK interacting serine/threonine kinase family
+1987	0	ARRB1	30	Classical arrestins|MicroRNA protein coding host genes
+1988	0	IAPP	20	Neuropeptides
+1989	0	FBXO45	11	F-boxes other
+1990	0	CDH5	36	CD molecules|Type II classical cadherins
+1991	0	NRL	12	Large MAF bZIP transcription factor family
+1992	0	NFKBIB	19	Ankyrin repeat domain containing|NFKB inhibitor family
+1993	0	ESCO1	10	Lysine acetyltransferases
+1994	0	CARD11	16	Membrane associated guanylate kinases|Caspase recruitment domain containing|PDZ domain containing|CBM complex
+1995	0	MAP1LC3A	11	Autophagy related|Microtubule associated protein 1 light chain 3 family
+1996	0	MNAT1	17	Ring finger proteins|Nucleotide excision repair|CDK activating kinase complex|RING finger E3 ubiquitin protein ligases
+1997	0	BAG1	15	BAG cochaperones
+1998	0	PSENEN	11	Gamma-secretase complex subunits
+1999	0	PTPRD	12	Fibronectin type III domain containing|I-set domain containing|Protein tyrosine phosphatases receptor type|LAR protein receptor tyrosine phosphatase family
+2000	0	ATF7	14	Zinc fingers C2H2-type|Activating transcription factor 2 family
+2001	0	BIRC3	50	Ring finger proteins|Baculoviral IAP repeat containing|Caspase recruitment domain containing|RING finger E3 ubiquitin protein ligases
+2002	0	PPP2CB	104	Protein phosphatase catalytic subunits|STRIPAK complex
+2003	0	PIK3CA	69	Phosphatidylinositol 3-kinase family
+2004	0	GAD2	14	Decarboxylases
+2005	0	SKI	22	SKI transcriptional corepressors
+2006	0	MEF2D	34	Myocyte enhancer factor 2 proteins|MADS box family
+2007	0	SYVN1	24	Ring finger proteins|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+2008	0	AMOT	12	MicroRNA protein coding host genes
+2009	0	FBN1	17	Fibrillin family
+2010	0	TGFB1	166	Transforming growth factor beta family
+2011	0	GAK	11	DNAJ (HSP40) heat shock proteins|C2 tensin-type domain containing|Numb-associated kinase family
+2012	0	FLT1	51	V-set domain containing|I-set domain containing|VEGF receptor tyrosine kinase family
+2013	0	ACKR1	23	Blood group antigens|CD molecules|Atypical chemokine receptors
+2014	0	ARHGDIA	12	Rho GDP dissociation inhibitor family
+2015	0	H4C4	20	H4 histones|Proteins encoded by multiple genes
+2016	0	SEMA3A	12	Immunoglobulin like domain containing|Semaphorins
+2017	0	CYCS	32	
+2018	0	ALPL	18	Alkaline phosphatases
+2019	0	CHGA	10	Granins|Neuropeptides
+2020	0	KLK3	78	Kallikreins
+2021	0	NEO1	12	Fibronectin type III domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+2022	0	DMD	21	Zinc fingers ZZ-type|MicroRNA protein coding host genes|Spectrin repeat containing
+2023	0	FZD1	18	G protein-coupled receptors, Class F frizzled
+2024	0	SH3KBP1	21	SH3 domain containing
+2025	0	TIMP1	64	Tissue inhibitor of metallopeptidases
+2026	0	NCOA1	56	Basic helix-loop-helix proteins|Lysine acetyltransferases|PAS domain containing
+2027	0	GNA13	39	G protein subunits alpha, group 12/13
+2028	0	RAB11A	16	RAB, member RAS oncogene GTPases
+2029	0	CXCL5	14	Chemokine ligands
+2030	0	LGALS9	15	Receptor ligands|Galectins
+2031	0	LBP	23	BPI fold containing
+2032	0	ITGAL	13	CD molecules|Integrin alpha subunits|MicroRNA protein coding host genes|Human neutrophil antigens
+2033	0	CLSPN	17	
+2034	0	TYMS	13	Small molecule methyltransferases|Methyltransferases with unique structures
+2035	0	MTF1	20	Zinc fingers C2H2-type
+2036	0	CD247	28	CD molecules|CD3 subunits of T-cell receptor complex
+2037	0	DNM1L	30	Dynamin superfamily
+2038	0	GP1BA	24	CD molecules|Human platelet antigens
+2039	0	NEK2	34	Protein phosphatase 1 regulatory subunits|NIMA related kinase family
+2040	0	RXRB	29	Retinoid X receptors
+2041	0	ASH2L	16	PHD finger proteins|WRAD complex
+2042	0	EDNRB	14	Endothelin receptors
+2043	0	CD34	12	CD molecules
+2044	0	ALOX5AP	22	MAPEG superfamily
+2045	0	GNG2	16	G protein subunits gamma
+2046	0	ADRA2A	10	Adrenoceptors
+2047	0	COL10A1	22	C1q domain containing|Network forming collagens
+2048	0	ILF3	12	
+2049	0	NR2F1	46	Nuclear receptor subfamily 2 group F
+2050	0	IL4R	17	CD molecules|Interleukin receptors
+2051	0	IL1RAP	16	Immunoglobulin like domain containing|Interleukin receptors|TIR domain containing
+2052	0	CCL8	18	Chemokine ligands
+2053	0	CDC16	11	Anaphase promoting complex|Tetratricopeptide repeat domain containing|MicroRNA protein coding host genes
+2054	0	ITPR1	34	Inositol 1,4,5-triphosphate receptors|Protein phosphatase 1 regulatory subunits
+2055	0	EIF4EBP1	39	
+2056	0	NR1D1	40	Nuclear receptor subfamily 1 group D
+2057	0	SPIB	17	ETS transcription factor family
+2058	0	TCF3	112	Basic helix-loop-helix proteins
+2059	0	FCER2	27	CD molecules|C-type lectin domain containing|Fc receptors
+2060	0	NAMPT	26	Phosphoribosyltransferases
+2061	0	BMX	23	Pleckstrin homology domain containing|SH2 domain containing|Tec family tyrosine kinases
+2062	0	CSNK1A1	114	Casein kinase 1 family
+2063	0	ROCK2	32	Pleckstrin homology domain containing|Rho associated coiled-coil containing protein kinase family
+2064	0	SP3	321	Zinc fingers C2H2-type|Sp transcription factors
+2065	0	PRKAR1A	18	Protein kinase A subunits
+2066	0	KHSRP	13	MicroRNA protein coding host genes
+2067	0	DDB2	23	WD repeat domain containing|Xeroderma pigmentosum complementation groups|Nucleotide excision repair
+2068	0	BCAR1	45	Cas scaffold protein family|SH3 domain containing
+2069	0	ATG7	14	Ubiquitin like modifier activating enzymes|Autophagy related
+2070	0	SND1	25	Tudor domain containing|MicroRNA protein coding host genes|RISC loading complex subunits
+2071	0	GRIA4	12	Glutamate ionotropic receptor AMPA type subunits
+2072	0	ITGB1	193	CD molecules|Integrin beta subunits
+2073	0	FABP2	12	Fatty acid binding protein family
+2074	0	TCF4	82	Basic helix-loop-helix proteins
+2075	0	GHRL	12	Neuropeptides
+2076	0	PICK1	15	PDZ domain containing|AH domain containing
+2077	0	NR1I2	85	Nuclear receptor subfamily 1 group I
+2078	0	NCOA3	65	Basic helix-loop-helix proteins|Lysine acetyltransferases|PAS domain containing
+2079	0	BCL2A1	23	Minor histocompatibility antigens|BCL2 family
+2080	0	SNAI2	94	Zinc fingers C2H2-type|SNAG transcriptional repressors
+2081	0	MMP13	80	Receptor ligands|M10 matrix metallopeptidases
+2082	0	KLF1	26	Zinc fingers C2H2-type|KLF transcription factors
+2083	0	HGF	48	Kringle domain containing
+2084	0	WNT7A	28	Wnt family
+2085	0	HOXB4	17	HOXL subclass homeoboxes
+2086	0	FOXA2	118	Forkhead boxes
+2087	0	DNMT1	107	Zinc fingers CXXC-type|7BS C5-cytosine DNA/RNA methyltransferases|DNA/RNA methyltransferases
+2088	0	BGLAP	98	Gla domain containing
+2089	0	LAMTOR3	10	Ragulator complex
+2090	0	VDAC1	20	Voltage dependent anion channels
+2091	0	RBBP8	22	BRCA1 C complex|MicroRNA protein coding host genes
+2092	0	FOXD3	23	Forkhead boxes
+2093	0	APPL1	10	BAR-PH domain containing
+2094	0	MAP4K3	11	MAP4K family (GCK-I subfamily)
+2095	0	BAG3	15	BAG cochaperones
+2096	0	ERCC1	33	ERCC excision repair associated
+2097	0	NFE2	33	NFE2 family bZIP transcription factors
+2098	0	ELOB	20	Elongin complex
+2099	0	SOX2	122	SRY-box transcription factors
+2100	0	MAPK11	35	Mitogen-activated protein kinase 11-14 (p38) family
+2101	0	PIK3R1	117	SH2 domain containing|SH3 domain containing
+2102	0	NAB2	11	NGFI-A binding protein family
+2103	0	MAP4K5	11	MAP4K family (GCK-I subfamily)
+2104	0	KEAP1	20	Kelch like|BTB domain containing
+2105	0	NID1	10	
+2106	0	RNF4	11	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+2107	0	ETS2	102	ETS transcription factor family
+2108	0	COL3A1	23	MicroRNA protein coding host genes|Fibrillar collagens
+2109	0	IL12B	64	Immunoglobulin like domain containing|Interleukins|Interleukin 12 type subunits
+2110	0	CUL3	64	Cullins
+2111	0	NOD2	36	NLR family|Caspase recruitment domain containing
+2112	0	CUL4B	32	Cullins
+2113	0	NEK6	17	NIMA related kinase family
+2114	0	RALGDS	14	Ral guanine nucleotide dissociation stimulator family
+2115	0	SLC26A3	11	Solute carrier family 26
+2116	0	DLD	20	Pyruvate dehydrogenase complex subunits|Oxoglutarate dehydrogenase complex subunits|Flavoproteins|Oxoadipate dehydrogenase complex subunits|Branched chain alpha-keto acid dehydrogenase complex subunits|Oxidoreductases
+2117	0	SHC1	104	SH2 domain containing
+2118	0	YWHAG	25	14-3-3 phospho-serine/phospho-threonine binding proteins
+2119	0	SLC1A3	29	Solute carrier family 1
+2120	0	NEFH	12	Intermediate filaments Type IV
+2121	0	PTK6	24	SH2 domain containing|PTK6 family tyrosine kinases|SH3 domain containing
+2122	0	EIF2S3	12	Translational GTPases
+2123	0	TLR10	24	CD molecules|Toll like receptors
+2124	0	CSNK1A1L	19	Casein kinase 1 family
+2125	0	FGF7	22	Receptor ligands|Fibroblast growth factor family
+2126	0	TNFRSF11B	42	Tumor necrosis factor receptor superfamily
+2127	0	GSTP1	64	Soluble glutathione S-transferases
+2128	0	ACD	11	Shelterin complex
+2129	0	SRRM1	10	
+2130	0	STRAP	12	WD repeat domain containing|SMN complex
+2131	0	LAG3	15	CD molecules|Immunoglobulin like domain containing
+2132	0	ACSS2	20	Acyl-CoA synthetase family
+2133	0	MARK2	32	Microtubule affinity regulating kinases
+2134	0	TCF12	13	Basic helix-loop-helix proteins
+2135	0	BTK	74	Pleckstrin homology domain containing|SH2 domain containing|Tec family tyrosine kinases|SH3 domain containing
+2136	0	ADA	14	Adenosine deaminase family
+2137	0	MAPK4	12	Atypical mitogen-activated protein kinases
+2138	0	TNIP3	15	
+2139	0	RAD50	10	BRCA1 C complex|MRN complex
+2140	0	ANGPT1	13	Receptor ligands|Fibrinogen C domain containing|Angiopoietins
+2141	0	FABP4	12	Fatty acid binding protein family
+2142	0	BBC3	51	BCL2 homology region 3 (BH3) only|MicroRNA protein coding host genes
+2143	0	SMARCA5	15	Myb/SANT domain containing|SNF2 related family|Chromatin accessibility complex|B-WICH chromatin-remodelling complex subunits|ACF complex|WICH complex|NoRC complex|RSF complex
+2144	0	CSNK2B	51	Casein kinase 2 beta family
+2145	0	HRH1	11	Histamine receptors
+2146	0	NHERF2	17	PDZ domain containing|NHERF family PDZ scaffold proteins
+2147	0	SLC9A1	24	Protein phosphatase 1 regulatory subunits|Solute carrier family 9
+2148	0	PIKFYVE	14	Zinc fingers FYVE-type|DEP domain containing|Phosphoinositide kinase, FYVE-type zinc finger containing family
+2149	0	TTN	28	Fibronectin type III domain containing|I-set domain containing|Myosin light chain kinase family
+2150	0	PLXNB1	13	Plexins|IPT domain containing
+2151	0	PHOX2B	14	PRD class homeoboxes and pseudogenes
+2152	0	RNF111	11	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+2153	0	FANCM	14	DEAH-box helicases|FA complementation groups|FA core complex
+2154	0	SATB1	38	CUT class homeoboxes and pseudogenes
+2155	0	PARD6B	11	PDZ domain containing
+2156	0	KLF15	21	Zinc fingers C2H2-type|KLF transcription factors
+2157	0	HOXD3	10	HOXL subclass homeoboxes
+2158	0	CSF3	26	Receptor ligands|Colony stimulating factors
+2159	0	OSCAR	11	Immunoglobulin like domain containing
+2160	0	MCM7	24	Protein phosphatase 1 regulatory subunits|MCM family|MicroRNA protein coding host genes|minichromosome maintenance 2-7 complex
+2161	0	MAGED1	10	MAGE family
+2162	0	CHRNA7	12	Cholinergic receptors nicotinic subunits
+2163	0	CKS1B	10	MicroRNA protein coding host genes
+2164	0	CYP3A4	46	Cytochrome P450 family 3
+2165	0	CRYAA	11	Small heat shock proteins
+2166	0	STK26	10	STRIPAK complex|STK24/STK25/ST26 kinase family
+2167	0	WWP2	12	C2 and WW domain containing|MicroRNA protein coding host genes|Nedd4 family E3 ubiquitin protein ligases
+2168	0	HMMR	11	CD molecules
+2169	0	HBG1	31	Hemoglobin subunits
+2170	0	MED1	28	Mediator complex
+2171	0	MMP10	11	M10 matrix metallopeptidases
+2172	0	SERPINB2	29	Serpin peptidase inhibitors
+2173	0	ETV6	28	ETS transcription factor family
+2174	0	STAT5A	149	SH2 domain containing|Signal transducer and activator of transcription family
+2175	0	CREB5	19	Zinc fingers C2H2-type|Activating transcription factor 2 family
+2176	0	PRKAR2B	14	Protein kinase A subunits
+2177	0	HES1	109	Basic helix-loop-helix proteins
+2178	0	TOP1	19	Topoisomerases
+2179	0	MRTFA	10	Myocardin family
+2180	0	C1QBP	24	MIER complex subunits
+2181	0	DDIT4	17	
+2182	0	GATA2	118	GATA zinc finger domain containing
+2183	0	PTGER4	13	Prostaglandin receptors
+2184	0	CGB3	13	Receptor ligands|Glycoprotein hormone subunits|Proteins encoded by multiple genes
+2185	0	IVL	42	Cornified envelope precursor family
+2186	0	HTT	40	Receptor ligands|Armadillo like helical domain containing|Centriolar satellite proteins
+2187	0	GP1BB	10	CD molecules|Human platelet antigens
+2188	0	RPS6	12	S ribosomal proteins
+2189	0	SMAD1	101	SMAD family
+2190	0	CCL7	38	Chemokine ligands
+2191	0	ELN	31	
+2192	0	HES6	15	Basic helix-loop-helix proteins
+2193	0	YBX3	12	Y-box binding proteins|Cold shock domain containing
+2194	0	TP73	118	p53 transcription factor family
+2195	0	CDC14A	33	CDC14 phosphatases
+2196	0	WDR62	10	WD repeat domain containing
+2197	0	MASP2	11	Serine proteases|Sushi domain containing|Complement system activation components
+2198	0	PROX1	40	PROS class homeoboxes
+2199	0	MBP	81	
+2200	0	SNW1	11	NTC associated proteins|Spliceosomal B complex|Spliceosomal Bact complex|Spliceosomal C complex|Spliceosomal P complex
+2201	0	AATF	13	MicroRNA protein coding host genes
+2202	0	SLC2A3	13	Solute carrier family 2
+2203	0	GSN	23	Gelsolin/villins
+2204	0	CHRNB2	11	Cholinergic receptors nicotinic subunits
+2205	0	TSC1	28	Armadillo like helical domain containing|TSC complex
+2206	0	HDAC1	182	Histone deacetylases, class I|EMSY complex|NuRD complex subunits|SIN3 histone deacetylase complex subunits|CoREST complex subunits|MiDAC complex subunits|MIER complex subunits|RERE complex subunits
+2207	0	MELTF	21	CD molecules|Transferrins
+2208	0	FOSL1	73	Fos transcription factor family
+2209	0	SRPK2	12	SRSF protein kinase family
+2210	0	CD19	22	CD molecules|Immunoglobulin like domain containing|Minor histocompatibility antigens
+2211	0	PAK4	24	p21 (RAC1) activated kinase family
+2212	0	MYH7	11	Myosin heavy chains, class II|MicroRNA protein coding host genes
+2213	0	RUNX2	207	Runt-related transcription factors
+2214	0	TRIM21	17	Ring finger proteins|Tripartite motif family|RING finger E3 ubiquitin protein ligases
+2215	0	CEBPB	308	CCAAT/enhancer binding proteins
+2216	0	HOXC8	16	HOXL subclass homeoboxes
+2217	0	FASN	61	Short chain dehydrogenase/reductase superfamily|7BS orphan methyltransferases|3-hydroxyacyl-[acyl-carrier-protein] dehydratases|Thioester hydrolases|Acyltransferases
+2218	0	ACTG1	11	Actins
+2219	0	NTRK2	40	I-set domain containing|Neurotrophic receptor tyrosine kinase family
+2220	0	NOS3	107	Flavoproteins|Nitric oxide synthase family
+2221	0	ABCG2	42	Blood group antigens|CD molecules|ATP binding cassette subfamily G
+2222	0	HNRNPU	15	Heterogeneous nuclear ribonucleoproteins
+2223	0	ERBB4	50	Erb-b2 receptor tyrosine kinases|MicroRNA protein coding host genes
+2224	0	PECAM1	30	CD molecules|Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+2225	0	CCNA1	25	Cyclins
+2226	0	NTS	25	Neuropeptides
+2227	0	KLF6	42	Zinc fingers C2H2-type|KLF transcription factors
+2228	0	WNT2	20	Wnt family
+2229	0	PRKG1	51	MicroRNA protein coding host genes|Protein kinase G family
+2230	0	JAG2	11	MicroRNA protein coding host genes|Canonical Notch ligands
+2231	0	NR0B2	104	Nuclear receptor subfamily 0 group B
+2232	0	GAL	13	Neuropeptides
+2233	0	DOT1L	14	Histone lysine methyltransferases|7BS protein lysine methyltransferases
+2234	0	NDC80	16	NDC80 kinetochore complex
+2235	0	MYB	157	Myb/SANT domain containing
+2236	0	WASF2	18	Wiskott-Aldrich Syndrome protein family
+2237	0	WWTR1	43	TEAD interacting region 3, omega loop domain containing
+2238	0	NLRP1	10	NLR family|Caspase recruitment domain containing|Pyrin domain containing
+2239	0	CYP11B1	27	Cytochrome P450 family 11
+2240	0	CDKN2D	17	Ankyrin repeat domain containing|Cyclin dependent kinase inhibitor 2 family
+2241	0	HAND2	33	Basic helix-loop-helix proteins
+2242	0	CDK3	24	Cyclin dependent kinases
+2243	0	EEF2	10	Small nucleolar RNA protein coding host genes|Translational GTPases
+2244	0	CCR3	25	CD molecules|C-C motif chemokine receptors
+2245	0	SERPINF2	19	Serpin peptidase inhibitors
+2246	0	ROCK1	57	Pleckstrin homology domain containing|Rho associated coiled-coil containing protein kinase family
+2247	0	LIPE	20	Lipases
+2248	0	ERBIN	10	PDZ domain containing
+2249	0	NFKB1	512	Ankyrin repeat domain containing|NF-kappa B complex subunits|IPT domain containing|NFKB inhibitor family
+2250	0	IL24	32	Interleukins|Interleukin 10 family
+2251	0	RSPO3	11	R-spondin family
+2252	0	ACTN4	14	Actinins
+2253	0	MIF	20	MIF family
+2254	0	LRPAP1	11	
+2255	0	BHLHE40	61	Basic helix-loop-helix proteins
+2256	0	PTF1A	13	Basic helix-loop-helix proteins|PTF1 complex
+2257	0	LIF	17	Receptor ligands|Interleukin 6 type cytokine family
+2258	0	NKX2-2	21	NKL subclass homeoboxes and pseudogenes
+2259	0	GAP43	15	
+2260	0	VTN	35	Receptor ligands|Complement system regulators and receptors
+2261	0	KLF3	10	Zinc fingers C2H2-type|KLF transcription factors
+2262	0	HOXC13	10	HOXL subclass homeoboxes
+2263	0	MYC	664	Basic helix-loop-helix proteins
+2264	0	CSNK2A1	402	Casein kinase 2 alpha family
+2265	0	MST1R	41	CD molecules|IPT domain containing|MET proto-oncogene, receptor tyrosine kinase family
+2266	0	RB1CC1	14	Protein phosphatase 1 regulatory subunits|Autophagy related
+2267	0	HPGD	13	Short chain dehydrogenase/reductase superfamily
+2268	0	MUC4	25	Mucins
+2269	0	COPS5	35	COP9 signalosome|JAMM/MPN+ metallopeptidase family
+2270	0	CALM3	82	Receptor ligands|EF-hand domain containing|Phosphorylase kinase subunits
+2271	0	CASP14	19	Caspases
+2272	0	SPAG5	11	Centriolar satellite proteins
+2273	0	ALDH3A1	10	Aldehyde dehydrogenases
+2274	0	CP	30	Multicopper ferroxidase family
+2275	0	ATXN1	10	Ataxin 1 family
+2276	0	MUC1	61	CD molecules|Mucins|SEA domain containing
+2277	0	SYP	10	Synaptophysins|MARVEL domain containing
+2278	0	SUN2	11	SUN family
+2279	0	YWHAB	31	14-3-3 phospho-serine/phospho-threonine binding proteins
+2280	0	FOXO3	202	Forkhead boxes
+2281	0	FZD8	22	G protein-coupled receptors, Class F frizzled|MicroRNA protein coding host genes
+2282	0	PPARGC1B	12	RNA binding motif containing|MicroRNA protein coding host genes
+2283	0	IL12A	37	Interleukins|Interleukin 12 type subunits
+2284	0	FCGR2B	14	CD molecules|Immunoglobulin like domain containing|Fc receptors
+2285	0	CLK1	11	CDC like kinases
+2286	0	ZAP70	64	SH2 domain containing|Syk family tyrosine kinases
+2287	0	LRRK2	51	ROCO family|Armadillo like helical domain containing|Leucine rich repeat kinase family
+2288	0	CYP2C19	10	Cytochrome P450 family 2
+2289	0	ID3	35	Basic helix-loop-helix proteins|Inhibitor of DNA binding family
+2290	0	PTMA	16	MicroRNA protein coding host genes
+2291	0	CDC20	41	WD repeat domain containing
+2292	0	TINF2	11	Shelterin complex
+2293	0	VEGFA	190	VEGF family
+2294	0	INHBA	16	Inhibin subunits
+2295	0	RBX1	164	Ring finger proteins|SCF complex core subunits|RING finger E3 ubiquitin protein ligases|Degenerate RING E3 ubiquitin ligases
+2296	0	SELL	16	CD molecules|Selectins|Sushi domain containing|C-type lectin domain containing
+2297	0	HMOX1	89	Heme oxygenase family
+2298	0	PARP1	92	Zinc fingers PARP-type|Poly(ADP-ribose) polymerases
+2299	0	SREBF2	84	Basic helix-loop-helix proteins|MicroRNA protein coding host genes|Sterol regulatory element binding transcription factor family
+2300	0	LAMA3	12	Laminin subunits
+2301	0	ESRRB	10	Estrogen related receptors
+2302	0	AP1B1	15	Clathrin/coatomer adaptor, adaptin-like, N-terminal domain containing|Adaptor related protein complex 1|MicroRNA protein coding host genes|Small nucleolar RNA protein coding host genes
+2303	0	VAPA	10	Motile sperm domain containing
+2304	0	GNA12	24	G protein subunits alpha, group 12/13
+2305	0	KAT7	19	Zinc fingers C2H2C-type|MYST type domain containing lysine acetyltransferases|Zinc fingers MYST C2HC-type
+2306	0	ZMYND8	11	Zinc fingers MYND-type|PHD finger proteins|PWWP domain containing|Bromodomain containing
+2307	0	CDON	11	Fibronectin type III domain containing|I-set domain containing
+2308	0	NR1H2	42	Nuclear receptor subfamily 1 group H
+2309	0	EFNB1	16	Ephrins
+2310	0	CSNK1G3	16	Casein kinase 1 family
+2311	0	FOXA1	98	Forkhead boxes
+2312	0	ANAPC11	10	Ring finger proteins|Anaphase promoting complex|RING finger E3 ubiquitin protein ligases|Degenerate RING E3 ubiquitin ligases
+2313	0	LHX3	12	LIM class homeoboxes
+2314	0	UBR5	12	Ubiquitin protein ligase E3 component n-recognins|HECT domain E3 ubiquitin protein ligases
+2315	0	ACTB	51	Actins|BAF complex subunits|PBAF complex subunits|GBAF complex subunits
+2316	0	CKM	20	Creatine kinase family
+2317	0	ERCC3	23	Xeroderma pigmentosum complementation groups|ERCC excision repair associated|General transcription factor IIH complex subunits|DexD/H helicases
+2318	0	TERT	126	Telomerase holoenzyme subunits
+2319	0	SYK	113	SH2 domain containing|Syk family tyrosine kinases
+2320	0	CTBP1	39	
+2321	0	RRAS	14	RAS type GTPase family
+2322	0	LDHA	13	L-lactate dehydrogenase family
+2323	0	FLT3	38	CD molecules|Immunoglobulin like domain containing|CSF1R, KIT, FLT3 receptor tyrosine kinase family
+2324	0	ACVRL1	22	Type 1 receptor serine/threonine kinases|BMP receptors
+2325	0	DTX1	12	Ring finger proteins|Deltex E3 ubiquitin ligase family
+2326	0	KDM5A	16	PHD finger proteins|AT-rich interaction domain containing|EMSY complex|Lysine demethylase 5 family
+2327	0	KCNIP3	12	Potassium voltage-gated channel regulatory subunits|EF-hand domain containing
+2328	0	AP2M1	14	Adaptor related protein complex 2
+2329	0	TLR1	12	CD molecules|Toll like receptors
+2330	0	SEC23A	13	Coat protein complex II
+2331	0	CABIN1	13	HIRA histone chaperone complex subunits
+2332	0	KL	12	Glycoside hydrolase family 1
+2333	0	CASP3	166	Caspases|Small nucleolar RNA protein coding host genes
+2334	0	GDF9	10	Transforming growth factor beta superfamily
+2335	0	IL7R	46	CD molecules|Fibronectin type III domain containing|Interleukin receptors
+2336	0	PLA2G2A	29	Phospholipases
+2337	0	APBA1	11	PDZ domain containing
+2338	0	MSTN	24	Transforming growth factor beta superfamily
+2339	0	NCOR1	65	Myb/SANT domain containing|Protein phosphatase 1 regulatory subunits|NCoR/SMRT transcriptional repression complex subunits
+2340	0	NLRP3	21	NLR family|Pyrin domain containing
+2341	0	APC	71	Armadillo repeat containing|Protein phosphatase 1 regulatory subunits
+2342	0	CYP2B6	15	Cytochrome P450 family 2
+2343	0	TFE3	27	Basic helix-loop-helix proteins
+2344	0	CD74	23	CD molecules
+2345	0	ZBTB16	40	Zinc fingers C2H2-type|BTB domain containing
+2346	0	MSH2	39	MutS homologs|BRCA1-associated genome surveillance complex
+2347	0	SMN1	14	Tudor domain containing|SMN complex|Proteins encoded by multiple genes
+2348	0	CCL20	31	Chemokine ligands
+2349	0	MYBL2	48	Myb/SANT domain containing|MMB complex subunits
+2350	0	RPA1	32	Nucleotide excision repair
+2351	0	MYOC	10	Olfactomedin domain containing
+2352	0	CTSB	29	Cathepsins|Elastases|Cysteine endopeptidases
+2353	0	CDX2	134	HOXL subclass homeoboxes
+2354	0	HTRA2	18	PDZ domain containing|HtrA serine protease family
+2355	0	POU5F1	153	POU class homeoboxes and pseudogenes
+2356	0	MUC2	52	Mucins
+2357	0	PRKN	66	Ring finger proteins|RBR E3 ubiquitin ligases
+2358	0	SLC11A1	10	Solute carrier family 11
+2359	0	XAB2	10	Nucleotide excision repair|Spliceosomal B complex|Spliceosomal Bact complex|Spliceosomal C complex|Spliceosomal P complex
+2360	0	FLG	12	EF-hand domain containing|S100 fused type protein family
+2361	0	UCP2	13	Solute carrier family 25
+2362	0	RUNX3	88	MicroRNA protein coding host genes|Runt-related transcription factors
+2363	0	TNFSF14	10	CD molecules|Tumor necrosis factor superfamily
+2364	0	PRKCA	438	C2 domain containing protein kinases|MicroRNA protein coding host genes|Protein kinase C family
+2365	0	TUBA4A	14	Tubulin alpha family
+2366	0	GIT2	10	ArfGAPs|Ankyrin repeat domain containing
+2367	0	PGF	11	VEGF family
+2368	0	ASF1B	16	
+2369	0	ATOH1	32	Basic helix-loop-helix proteins
+2370	0	CAMKK2	24	Calcium/calmodulin dependent protein kinase kinase family
+2371	0	KLRD1	10	CD molecules|Killer cell lectin like receptors|C-type lectin domain containing
+2372	0	NR2C2	43	Nuclear receptor subfamily 2 group C
+2373	0	TEC	36	Pleckstrin homology domain containing|SH2 domain containing|Tec family tyrosine kinases|SH3 domain containing
+2374	0	LIPC	10	Lipases
+2375	0	NKX2-1	64	NKL subclass homeoboxes and pseudogenes
+2376	0	MAPK8IP1	26	SH3 domain containing
+2377	0	ARNT	96	Basic helix-loop-helix proteins|PAS domain containing|Hypoxia inducible factor subunits
+2378	0	EGR2	44	Zinc fingers C2H2-type|Early growth response family|Atypical E3 ubiquitin ligases
+2379	0	SP4	25	Zinc fingers C2H2-type|Sp transcription factors|MicroRNA protein coding host genes
+2380	0	CHUK	105	I kappa B kinase family|IKK complex
+2381	0	HNRNPA1	12	RNA binding motif containing|Spliceosomal A complex|Heterogeneous nuclear ribonucleoproteins
+2382	0	MAP3K7	99	Mitogen-activated protein kinase kinase kinases|Mixed lineage kinase family
+2383	0	CNTN1	14	I-set domain containing|Contactins
+2384	0	HOXA5	19	HOXL subclass homeoboxes
+2385	0	SRSF2	21	RNA binding motif containing|Serine and arginine rich splicing factors|MicroRNA protein coding host genes
+2386	0	ITGB3	105	CD molecules|Integrin beta subunits|Human platelet antigens
+2387	0	TRAF6	102	Ring finger proteins|TNF receptor associated factors|Zinc fingers TRAF-type|RING finger E3 ubiquitin protein ligases
+2388	0	BLNK	19	SH2 domain containing
+2389	0	CDKN1B	165	Cyclin dependent kinase inhibitor 1 family
+2390	0	PIDD1	10	ZU5 domain containing|Caspase-2 PIDDosome complex
+2391	0	MAP2K1	70	Mitogen-activated protein kinase kinases
+2392	0	ELF4	21	ETS transcription factor family
+2393	0	KDM2A	10	PHD finger proteins|Zinc fingers CXXC-type|F-box and leucine rich repeat proteins|Lysine demethylase 2 family
+2394	0	RASGRF1	14	Pleckstrin homology domain containing|Dbl family Rho GEFs
+2395	0	CDC7	27	CDC7 kinase family
+2396	0	IL6R	14	CD molecules|Immunoglobulin like domain containing|Interleukin receptors
+2397	0	CPT1B	12	Carnitine palmitoyltransferase family
+2398	0	APOC3	35	Apolipoproteins
+2399	0	ALDH1A1	11	Aldehyde dehydrogenases
+2400	0	SFTPB	39	Saposin B type domain containing
+2401	0	PAK2	52	p21 (RAC1) activated kinase family
+2402	0	TRPC1	46	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily C
+2403	0	AURKC	11	Aurora kinase family
+2404	0	NRF1	72	
+2405	0	MAP3K20	15	Mitogen-activated protein kinase kinase kinases|Mixed lineage kinase family
+2406	0	OPRD1	19	Opioid receptors
+2407	0	ARG1	10	
+2408	0	MMP12	30	M10 matrix metallopeptidases|Elastases
+2409	0	KLC1	16	Tetratricopeptide repeat domain containing
+2410	0	CXCR1	13	CD molecules|Interleukin receptors|C-X-C motif chemokine receptors
+2411	0	CBX4	10	Chromobox family
+2412	0	PIK3CG	43	Phosphatidylinositol 3-kinase family
+2413	0	CSNK1D	56	Casein kinase 1 family
+2414	0	TLR2	56	CD molecules|Toll like receptors
+2415	0	PDLIM7	13	LIM domain containing|PDZ domain containing
+2416	0	ARHGAP35	17	Rho GTPase activating proteins
+2417	0	BDKRB1	18	Bradykinin receptors
+2418	0	ITGA2	29	CD molecules|Integrin alpha subunits|Human platelet antigens
+2419	0	HJV	10	Repulsive guidance molecule family
+2420	0	FRZB	11	Secreted frizzled-related proteins
+2421	0	CNTN2	12	I-set domain containing|Contactins
+2422	0	DDR1	26	CD molecules|MicroRNA protein coding host genes|Discoidin domain receptor tyrosine kinase family
+2423	0	XPA	21	Xeroderma pigmentosum complementation groups
+2424	0	MAP2K2	26	Mitogen-activated protein kinase kinases
+2425	0	MAP2K4	54	Mitogen-activated protein kinase kinases|MicroRNA protein coding host genes
+2426	0	MICA	24	C1-set domain containing|MIC family
+2427	0	HSPA1B	29	Heat shock 70kDa proteins|TIM23 complex
+2428	0	GNRHR	50	Gonadotropin releasing hormone receptors
+2429	0	WRN	28	Exonucleases|RecQ like helicases
+2430	0	BRD7	11	Bromodomain containing|PBAF complex subunits
+2431	0	UBA52	11	L ribosomal proteins|Ubiquitins
+2432	0	GHR	33	Fibronectin type III domain containing
+2433	0	RRN3	18	Armadillo like helical domain containing
+2434	0	POU4F3	10	POU class homeoboxes and pseudogenes
+2435	0	TDG	16	DNA glycosylases
+2436	0	E2F3	94	E2F transcription factors
+2437	0	TG	15	
+2438	0	ALDH2	12	Aldehyde dehydrogenases|MicroRNA protein coding host genes
+2439	0	FOXC1	29	Forkhead boxes
+2440	0	SET	18	INHAT complex|SET complex|Nucleosome assembly protein superfamily
+2441	0	TNFRSF8	25	CD molecules|Tumor necrosis factor receptor superfamily
+2442	0	PDYN	31	Neuropeptides
+2443	0	MT2A	27	Metallothioneins
+2444	0	PTPN22	10	Protein tyrosine phosphatases non-receptor type
+2445	0	HLF	10	PAR bZIP family
+2446	0	ERF	13	ETS transcription factor family
+2447	0	MYOD1	157	Basic helix-loop-helix proteins|Myogenic regulatory family
+2448	0	CAPN2	25	EF-hand domain containing|Calpains
+2449	0	PRKACA	466	Protein kinase A subunits|Protein kinase A family
+2450	0	CCR2	25	CD molecules|C-C motif chemokine receptors
+2451	0	TXK	12	SH2 domain containing|Tec family tyrosine kinases|SH3 domain containing
+2452	0	AQP1	13	Aquaporins|Blood group antigens
+2453	0	PMS2	10	MutL homologs
+2454	0	PTGER3	10	Prostaglandin receptors
+2455	0	MAML1	18	Mastermind like transcriptional coactivator family
+2456	0	POU1F1	54	POU class homeoboxes and pseudogenes
+2457	0	LIN28A	14	Zinc fingers CCHC-type|Cold shock domain containing
+2458	0	NRXN3	21	Neurexins
+2459	0	CX3CL1	13	Chemokine ligands
+2460	0	DCAF1	10	DDB1 and CUL4 associated factors|Armadillo like helical domain containing
+2461	0	IRF4	69	Interferon regulatory factors
+2462	0	SP2	19	Zinc fingers C2H2-type|Sp transcription factors
+2463	0	AFDN	22	PDZ domain containing
+2464	0	HSD11B2	26	Short chain dehydrogenase/reductase superfamily
+2465	0	TAP2	11	ATP binding cassette subfamily B
+2466	0	TNFSF11	61	CD molecules|Tumor necrosis factor superfamily
+2467	0	FGF10	37	Receptor ligands|Fibroblast growth factor family
+2468	0	SLC6A3	10	Solute carrier family 6
+2469	0	TRAF3IP2	14	
+2470	0	PRF1	24	C2 domain containing
+2471	0	SPOP	23	BTB domain containing
+2472	0	BTG2	30	BTG/Tob family
+2473	0	TPH1	16	Aromatic amino acid hydroxylase family
+2474	0	HNRNPH1	11	RNA binding motif containing|Heterogeneous nuclear ribonucleoproteins
+2475	0	SEMA3F	10	Immunoglobulin like domain containing|Semaphorins|MicroRNA protein coding host genes
+2476	0	MAD1L1	13	MicroRNA protein coding host genes
+2477	0	CYP27A1	10	Cytochrome P450 family 27
+2478	0	SLC4A1	12	Blood group antigens|CD molecules|Solute carrier family 4
+2479	0	GLIS2	10	Zinc fingers C2H2-type
+2480	0	SMC1A	18	Structural maintenance of chromosomes proteins|Cohesin complex|MicroRNA protein coding host genes
+2481	0	PRNP	21	Blood group antigens|CD molecules
+2482	0	ARHGAP1	13	Rho GTPase activating proteins|BCH domain containing|CRAL-TRIO lipid binding domain containing
+2483	0	IL3	45	Interleukins|Colony stimulating factors
+2484	0	IL1A	49	Interleukins|Interleukin 1 family
+2485	0	JAG1	37	CD molecules|MicroRNA protein coding host genes|Canonical Notch ligands
+2486	0	ACVR2B	39	Type 2 receptor serine/threonine kinases|BMP receptors
+2487	0	TXNIP	21	Alpha arrestins
+2488	0	RAD18	11	Ring finger proteins|Zinc fingers UBZ4 CCHC-type|RING finger E3 ubiquitin protein ligases
+2489	0	EPHX2	21	Abhydrolase domain containing|HAD Asp-based non-protein phosphatases
+2490	0	PLCG1	83	Phospholipases|Pleckstrin homology domain containing|SH2 domain containing|C2 domain containing phospholipases|EF-hand domain containing|MicroRNA protein coding host genes|SH3 domain containing
+2491	0	PLCB3	26	Phospholipases|C2 domain containing phospholipases
+2492	0	IL32	11	Interleukins
+2493	0	PKLR	16	Pyruvate kinase family
+2494	0	PRKCG	57	C2 domain containing protein kinases|Protein kinase C family
+2495	0	MYF5	32	Basic helix-loop-helix proteins|Myogenic regulatory family
+2496	0	MEOX2	12	HOXL subclass homeoboxes
+2497	0	RNF5	11	Ring finger proteins|MicroRNA protein coding host genes|RING finger E3 ubiquitin protein ligases
+2498	0	CUL5	12	Cullins
+2499	0	PHKG1	12	Phosphorylase kinase subunits|Phosphorylase kinase catalytic subunit gamma family
+2500	0	VIP	27	Neuropeptides
+2501	0	CDC5L	11	Myb/SANT domain containing|NineTeen complex|Spliceosomal C complex|MicroRNA protein coding host genes
+2502	0	CXCL9	27	Chemokine ligands
+2503	0	RAN	29	RAN family GTPases
+2504	0	LAMA1	25	Laminin subunits
+2505	0	LY96	15	MD-2 related lipid recognition domain containing
+2506	0	NRBF2	10	PIK3C3 complex subunits
+2507	0	ENPP1	24	Ectonucleotide pyrophosphatase/phosphodiesterase family
+2508	0	CDC42BPA	11	CDC42 binding protein kinase family
+2509	0	YWHAH	30	14-3-3 phospho-serine/phospho-threonine binding proteins
+2510	0	FADD	44	Death effector domain containing|Ripoptosome|Death inducing signaling complex
+2511	0	TAB3	10	Zinc fingers RANBP2-type|CUE domain containing
+2512	0	ESPL1	11	Cysteine endopeptidases
+2513	0	TBX21	33	T-box transcription factors
+2514	0	MBD2	22	Methyl-CpG binding domain containing|NuRD complex subunits|Small nucleolar RNA protein coding host genes
+2515	0	PLAGL1	10	Zinc fingers C2H2-type
+2516	0	TEAD4	14	TEA domain transcription factors
+2517	0	EPHB6	13	Sterile alpha motif domain containing|EPH receptors
+2518	0	NPHS1	16	Fibronectin type III domain containing|V-set domain containing|C2-set domain containing
+2519	0	PROS1	17	Gla domain containing
+2520	0	ANXA2	26	Annexins
+2521	0	TGFBR3	16	Proteoglycans
+2522	0	UGT2B7	11	UDP glucuronosyltransferases
+2523	0	TPO	15	Sushi domain containing|Heme peroxidase family
+2524	0	EIF4A3	11	DEAD-box helicases|Exon junction complex|SSU processome|Spliceosomal Bact complex|Spliceosomal P complex
+2525	0	NCOR2	61	Myb/SANT domain containing|NCoR/SMRT transcriptional repression complex subunits
+2526	0	SRC	504	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+2527	0	SERPINC1	17	Serpin peptidase inhibitors
+2528	0	GNB5	14	WD repeat domain containing|G protein subunits beta
+2529	0	FBXO32	14	F-boxes other
+2530	0	LHB	18	Receptor ligands|Glycoprotein hormone subunits
+2531	0	CCL19	23	Chemokine ligands
+2532	0	MYD88	32	TIR domain containing|My-T-BRC complex
+2533	0	FANCD2	32	FA complementation groups|Armadillo like helical domain containing
+2534	0	SERPINB3	22	Serpin peptidase inhibitors
+2535	0	PHOX2A	11	PRD class homeoboxes and pseudogenes
+2536	0	NOS1	51	PDZ domain containing|Flavoproteins|Nitric oxide synthase family
+2537	0	HLTF	13	Ring finger proteins|SNF2 related family|RING finger E3 ubiquitin protein ligases
+2538	0	PRKAG2	55	Protein kinase AMP-activated non-catalytic subunit gamma family
+2539	0	REST	88	Zinc fingers C2H2-type
+2540	0	MAPRE1	13	Microtubule associated protein RP/EB family
+2541	0	CD53	14	CD molecules|Tetraspanin family
+2542	0	ACTG2	20	Actins
+2543	0	VIM	105	Intermediate filaments Type III
+2544	0	TREM2	10	V-set domain containing
+2545	0	FBXW11	24	WD repeat domain containing|F-box and WD repeat domain containing
+2546	0	ENPP2	25	Ectonucleotide pyrophosphatase/phosphodiesterase family
+2547	0	CCL3	30	Chemokine ligands
+2548	0	BSG	25	Blood group antigens|CD molecules|I-set domain containing|Basigin family
+2549	0	CCNB1	133	Cyclins
+2550	0	SUZ12	18	Zinc fingers C2H2-type|Polycomb repressive complex 2
+2551	0	ROBO1	10	Fibronectin type III domain containing|I-set domain containing|Ig-like cell adhesion molecule family|Roundabout guidance receptor family
+2552	0	DIABLO	17	
+2553	0	CYP24A1	11	Cytochrome P450 family 24
+2554	0	ITGA5	84	CD molecules|Integrin alpha subunits
+2555	0	HSP90AA1	87	Heat shock 90kDa proteins
+2556	0	ARID3A	15	AT-rich interaction domain containing
+2557	0	MYOG	64	Basic helix-loop-helix proteins|Myogenic regulatory family
+2558	0	PLAU	93	Serine proteases|Kringle domain containing
+2559	0	TSG101	18	ESCRT-I
+2560	0	TRPV4	27	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily V
+2561	0	TUBA1B	16	Tubulin alpha family
+2562	0	KAT2B	59	Lysine acetyltransferases|ATAC complex|SAGA complex|GCN5 related N-acetyltransferases|Bromodomain containing|MicroRNA protein coding host genes
+2563	0	ITGAX	39	CD molecules|Integrin alpha subunits|Complement system regulators and receptors
+2564	0	PAX2	38	PRD class homeoboxes and pseudogenes|Paired boxes
+2565	0	PDK4	26	Pyruvate dehydrogenase kinase family
+2566	0	RIMS1	18	Regulating synaptic membrane exocytosis family|PDZ domain containing
+2567	0	CD79A	21	CD molecules|V-set domain containing|CD79 molecule family
+2568	0	CDK4	102	Cyclin dependent kinases|MicroRNA protein coding host genes
+2569	0	MRE11	21	BRCA1 C complex|MRN complex|MicroRNA protein coding host genes
+2570	0	HP	20	Sushi domain containing
+2571	0	INSR	110	CD molecules|Fibronectin type III domain containing|Insulin receptor family
+2572	0	MECP2	57	Methyl-CpG binding domain containing
+2573	0	HSPA1A	55	Heat shock 70kDa proteins|TIM23 complex
+2574	0	CACNA1C	15	Calcium voltage-gated channel alpha1 subunits
+2575	0	PRKDC	120	Armadillo like helical domain containing|Phosphatidylinositol 3-kinase-related kinase family
+2576	0	DVL2	37	Dishevelled segment polarity proteins|PDZ domain containing|DEP domain containing
+2577	0	ID4	11	Basic helix-loop-helix proteins|Inhibitor of DNA binding family
+2578	0	B2M	26	C1-set domain containing
+2579	0	FST	21	
+2580	0	PCSK9	18	Proprotein convertase subtilisin/kexin family
+2581	0	CEBPE	30	CCAAT/enhancer binding proteins
+2582	0	HNF4A	207	MicroRNA protein coding host genes|Hepatocyte nuclear factor 4 family
+2583	0	COL4A2	10	MicroRNA protein coding host genes|Network forming collagens
+2584	0	TFDP1	40	Transcription factor Dp family|DREAM complex subunits
+2585	0	MARCKS	13	
+2586	0	L1CAM	47	CD molecules|Fibronectin type III domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+2587	0	HLA-G	19	Histocompatibility complex|C1-set domain containing
+2588	0	ZHX2	13	Zinc fingers C2H2-type|ZF class homeoboxes and pseudogenes
+2589	0	VAMP8	13	Vesicle associated membrane proteins
+2590	0	DDR2	13	Discoidin domain receptor tyrosine kinase family
+2591	0	GSK3A	89	Glycogen synthase kinase 3 family
+2592	0	ATAT1	10	Lysine acetyltransferases
+2593	0	ARHGAP32	13	Rho GTPase activating proteins|SH3 domain containing
+2594	0	TRPC3	21	Ankyrin repeat domain containing|Transient receptor potential cation channel subfamily C
+2595	0	ITGB5	27	Integrin beta subunits
+2596	0	CD24	14	CD molecules
+2597	0	LGALS3	26	Receptor ligands|Galectins
+2598	0	ITGB2	68	CD molecules|Integrin beta subunits|Complement system regulators and receptors
+2599	0	ITCH	48	C2 domain containing|MicroRNA protein coding host genes|Nedd4 family E3 ubiquitin protein ligases
+2600	0	GTF2H1	19	Nucleotide excision repair|General transcription factor IIH complex subunits
+2601	0	CXCL8	122	Chemokine ligands|Interleukins
+2602	0	CSF1R	41	CD molecules|Immunoglobulin like domain containing|CSF1R, KIT, FLT3 receptor tyrosine kinase family
+2603	0	ACVR1B	28	Type 1 receptor serine/threonine kinases
+2604	0	WDR5	19	WD repeat domain containing|ATAC complex|NSL histone acetyltransferase complex|Cilia and flagella associated|WRAD complex
+2605	0	UBTF	24	MicroRNA protein coding host genes
+2606	0	LRP5	45	Low density lipoprotein receptors
+2607	0	ESRRA	53	Estrogen related receptors
+2608	0	DUSP22	10	Atypical dual specificity phosphatases
+2609	0	PTPRJ	30	CD molecules|Fibronectin type III domain containing|Protein tyrosine phosphatases receptor type|MicroRNA protein coding host genes
+2610	0	LMO2	29	LIM domain containing
+2611	0	NEK9	12	NIMA related kinase family
+2612	0	NRCAM	14	Fibronectin type III domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+2613	0	TFPI2	25	
+2614	0	SMAD9	11	SMAD family
+2615	0	ATF4	99	Activating transcription factor 4 family
+2616	0	TH	72	Aromatic amino acid hydroxylase family
+2617	0	LEPR	14	CD molecules|Immunoglobulin like domain containing
+2618	0	IKZF3	10	Zinc fingers C2H2-type
+2619	0	RFX5	14	Regulatory factor X family
+2620	0	GNAQ	62	G protein subunits alpha, group q
+2621	0	ERCC8	12	WD repeat domain containing|ERCC excision repair associated
+2622	0	ASNS	12	Asparagine synthase family
+2623	0	ATF5	21	MicroRNA protein coding host genes|Activating transcription factor 4 family
+2624	0	AKAP5	20	A-kinase anchoring proteins
+2625	0	HBEGF	47	EGF ligand family
+2626	0	CYP17A1	45	Cytochrome P450 family 17
+2627	0	CEBPG	48	CCAAT/enhancer binding proteins
+2628	0	KDM3A	15	Lysine demethylase 3 family
+2629	0	PRKCE	99	C2 domain containing protein kinases|Protein kinase C family
+2630	0	CRABP1	23	Fatty acid binding protein family
+2631	0	GLI2	101	Zinc fingers C2H2-type
+2632	0	CENPE	11	Kinesins|Protein phosphatase 1 regulatory subunits
+2633	0	NQO1	51	Flavoproteins|Quinone dehydrogenase family
+2634	0	H3-4	42	H3 histones
+2635	0	ALOX5	33	Arachidonate lipoxygenases
+2636	0	CBX3	16	Chromobox family
+2637	0	STAT1	315	SH2 domain containing|Signal transducer and activator of transcription family
+2638	0	MAT2A	46	Methionine adenosyltransferase family
+2639	0	PAX9	10	Paired boxes
+2640	0	CD81	21	CD molecules|Tetraspanin family|Gamete adhesion and fusion factors
+2641	0	E2F4	124	E2F transcription factors|DREAM complex subunits
+2642	0	HCK	52	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+2643	0	HSP90B1	19	Heat shock 90kDa proteins|MicroRNA protein coding host genes
+2644	0	EP300	214	Zinc fingers ZZ-type|Lysine acetyltransferases|Bromodomain containing
+2645	0	SMARCA4	36	SNF2 related family|Bromodomain containing|BAF complex subunits|PBAF complex subunits|GBAF complex subunits
+2646	0	CHD8	18	SNF2 related family|Small nucleolar RNA protein coding host genes
+2647	0	EIF2B5	14	
+2648	0	CD5	17	CD molecules|Scavenger receptor cysteine rich domain containing
+2649	0	SNAP25	26	SNAREs
+2650	0	PTAFR	24	Platelet activating factor receptor
+2651	0	ABL1	257	SH2 domain containing|Abl family tyrosine kinases|SH3 domain containing
+2652	0	ADORA2B	11	Adenosine receptors
+2653	0	F2	37	Receptor ligands|Serine proteases|Gla domain containing|Complement system regulators and receptors|Kringle domain containing|Coagulation factors
+2654	0	ACAN	33	Hyalectan proteoglycans|V-set domain containing|Sushi domain containing|C-type lectin domain containing
+2655	0	YAP1	71	TEAD interacting region 3, omega loop domain containing
+2656	0	MSX2	64	NKL subclass homeoboxes and pseudogenes
+2657	0	MDK	22	
+2658	0	ADRB1	20	Adrenoceptors
+2659	0	COL5A1	11	Fibrillar collagens
+2660	0	CCL15	18	Chemokine ligands
+2661	0	STX12	10	Syntaxins
+2662	0	RARB	48	Retinoic acid receptors
+2663	0	EGLN1	10	Zinc fingers MYND-type|Egl-9 family hypoxia inducible factors
+2664	0	MS4A1	10	CD molecules|Membrane spanning 4-domains
+2665	0	BAIAP2	19	I-BAR domain containing|SH3 domain containing
+2666	0	OPTN	10	Zinc fingers C2HC NEMO-type
+2667	0	IGF2BP2	16	RNA binding motif containing|MicroRNA protein coding host genes
+2668	0	ING2	10	PHD finger proteins|Inhibitor of growth family
+2669	0	PITX2	48	PRD class homeoboxes and pseudogenes
+2670	0	ARX	21	PRD class homeoboxes and pseudogenes
+2671	0	A2M	29	Alpha-2-macroglobulin family
+2672	0	SLC8A1	26	Solute carrier family 8
+2673	0	RIN1	22	VPS9 domain containing
+2674	0	PHB2	13	Mitochondrial nucleoid associated proteins
+2675	0	PSEN2	29	Presenilin family|Gamma-secretase complex subunits
+2676	0	NLRP2	19	NLR family|Pyrin domain containing
+2677	0	CYP4B1	18	Cytochrome P450 family 4
+2678	0	GNAI3	36	G protein subunits alpha, group i|MicroRNA protein coding host genes
+2679	0	BNIP3	31	BCL2 homology region 3 (BH3) only
+2680	0	NKX3-2	12	NKL subclass homeoboxes and pseudogenes
+2681	0	DEPTOR	21	PDZ domain containing|DEP domain containing
+2682	0	AURKB	102	Protein phosphatase 1 regulatory subunits|Chromosomal passenger complex|Aurora kinase family
+2683	0	MTA2	12	GATA zinc finger domain containing|Myb/SANT domain containing|NuRD complex subunits
+2684	0	WNT4	30	Wnt family
+2685	0	MDM4	18	Ring finger proteins|Zinc fingers RANBP2-type|RING finger E3 ubiquitin protein ligases
+2686	0	APOA2	19	Apolipoproteins
+2687	0	TJP1	26	Membrane associated guanylate kinases|PDZ domain containing|ZU5 domain containing|SH3 domain containing
+2688	0	RPS6KB1	78	Ribosomal protein S6 kinase family
+2689	0	LYN	159	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+2690	0	NOLC1	28	
+2691	0	SYT1	15	Synaptotagmins|MicroRNA protein coding host genes
+2692	0	FCGRT	19	C1-set domain containing
+2693	0	FSHR	23	Glycoprotein hormone receptors
+2694	0	DBF4	15	Zinc fingers DBF-type
+2695	0	ITGA2B	40	CD molecules|Protein phosphatase 1 regulatory subunits|Integrin alpha subunits|Human platelet antigens
+2696	0	EIF4B	13	RNA binding motif containing
+2697	0	SIN3B	19	EMSY complex|SIN3 histone deacetylase complex subunits
+2698	0	ABCC3	13	ATP binding cassette subfamily C
+2699	0	CBL	91	Ring finger proteins|Cbl proto-oncogene family
+2700	0	TFF1	58	
+2701	0	MRAS	12	RAS type GTPase family
+2702	0	MAP4K1	30	MAP4K family (GCK-I subfamily)
+2703	0	YY1	289	Zinc fingers C2H2-type|INO80 complex subunits
+2704	0	CPS1	27	Glutamine amidotransferase class 1 domain containing|ATP-grasp fold containing|Carbamoyl-phosphate synthetases
+2705	0	SPI1	204	ETS transcription factor family
+2706	0	STX3	11	Syntaxins
+2707	0	SH2B2	15	Pleckstrin homology domain containing|SH2 domain containing|MicroRNA protein coding host genes|SH2B adaptor protein family
+2708	0	KRT14	13	Keratins, type I
+2709	0	HLA-B	20	Histocompatibility complex|C1-set domain containing|MicroRNA protein coding host genes
+2710	0	SMC3	26	Proteoglycans|Structural maintenance of chromosomes proteins|Cohesin complex
+2711	0	KITLG	26	
+2712	0	PDPN	29	
+2713	0	FURIN	30	Proprotein convertase subtilisin/kexin family
+2714	0	CREM	93	CREB1 transcription factor family
+2715	0	HDAC4	51	Histone deacetylases, class IIA|MicroRNA protein coding host genes|NCoR/SMRT transcriptional repression complex subunits
+2716	0	TRPC6	34	Ankyrin repeat domain containing|MicroRNA protein coding host genes|Transient receptor potential cation channel subfamily C
+2717	0	ATR	97	Armadillo like helical domain containing|Phosphatidylinositol 3-kinase-related kinase family
+2718	0	ITGA8	19	Integrin alpha subunits
+2719	0	CASP7	50	Caspases
+2720	0	NR5A2	48	Nuclear receptor subfamily 5 group A
+2721	0	ADCYAP1	13	Neuropeptides
+2722	0	RIGI	24	DEAD-box helicases|Caspase recruitment domain containing|RIG-I RNA sensor family
+2723	0	CYLD	19	Ubiquitin specific peptidases|MicroRNA protein coding host genes|Centriolar satellite proteins
+2724	0	GCG	28	Receptor ligands
+2725	0	TIE1	11	Fibronectin type III domain containing|Immunoglobulin like domain containing|Tyrosine kinase with immunoglobulin like and EGF like domains family
+2726	0	MAP4K4	21	MAP4K family (GCK-IV subfamily)
+2727	0	KMT2A	31	PHD finger proteins|Zinc fingers CXXC-type|Histone lysine methyltransferases|Bromodomain containing|SET domain containing
+2728	0	TFAP2C	31	Transcription factor AP-2 family
+2729	0	IGF1	77	Neuropeptides|Insulin family
+2730	0	PPM1A	36	Protein phosphatases, Mg2+/Mn2+ dependent
+2731	0	RRAS2	11	RAS type GTPase family
+2732	0	MLX	12	Basic helix-loop-helix proteins|MAX dimerization proteins
+2733	0	PAK5	13	p21 (RAC1) activated kinase family
+2734	0	ADIPOQ	34	C1q and TNF related
+2735	0	DPP4	27	CD molecules|DASH family
+2736	0	TNFSF10	57	CD molecules|Tumor necrosis factor superfamily
+2737	0	NFKBIZ	20	Ankyrin repeat domain containing|NFKB inhibitor family
+2738	0	SIX3	17	SINE class homeoboxes
+2739	0	CFL1	25	Cofilin family
+2740	0	ZBTB7A	22	Zinc fingers C2H2-type|BTB domain containing
+2741	0	PTGDS	28	Lipocalins
+2742	0	JUN	639	Jun transcription factor family
+2743	0	DCT	11	Tyrosinase family
+2744	0	DAB2	24	
+2745	0	BHLHE41	31	Basic helix-loop-helix proteins
+2746	0	ERBB3	51	Erb-b2 receptor tyrosine kinases
+2747	0	DLG4	69	Membrane associated guanylate kinases|PDZ domain containing|SH3 domain containing
+2748	0	RRM2	13	Ribonucleotide reductase subunits
+2749	0	PAG1	14	
+2750	0	KRAS	41	RAS type GTPase family
+2751	0	VCAM1	80	CD molecules|Receptor ligands|C2-set domain containing|I-set domain containing|Ig-like cell adhesion molecule family
+2752	0	EPCAM	30	CD molecules|MicroRNA protein coding host genes
+2753	0	TSLP	41	
+2754	0	CD86	28	CD molecules|V-set domain containing|B7 family
+2755	0	SIX1	25	SINE class homeoboxes
+2756	0	ASCL2	10	Basic helix-loop-helix proteins|Achaete-scute family bHLH transcription factors
+2757	0	ORC1	14	AAA ATPases|Origin recognition complex
+2758	0	POLD3	14	DNA polymerases|Protein phosphatase 1 regulatory subunits
+2759	0	TRPS1	18	Zinc fingers C2H2-type|GATA zinc finger domain containing
+2760	0	DYNLL1	24	Dynein 1 complex subunits|Dynein 2 complex subunits|Dyneins, axonemal outer arm complex subunits|Dyneins, axonemal inner arm I1/f complex subunits|Dynein light chain LC8-type family
+2761	0	NES	24	Intermediate filaments Type IV
+2762	0	KIF3A	20	Kinesins
+2763	0	HSF1	109	Heat shock transcription factor family
+2764	0	TEP1	10	WD repeat domain containing
+2765	0	CALCB	27	Neuropeptides
+2766	0	FBXO7	10	F-boxes other
+2767	0	CA2	24	Carbonic anhydrases
+2768	0	GNAS	80	Granins|G protein subunits alpha, group s
+2769	0	CD9	45	CD molecules|Tetraspanin family|Gamete adhesion and fusion factors
+2770	0	SPDEF	22	ETS transcription factor family
+2771	0	MYLK	58	Fibronectin type III domain containing|I-set domain containing|Myosin light chain kinase family
+2772	0	RAF1	133	Mitogen-activated protein kinase kinase kinases|RAF family
+2773	0	AMBRA1	17	WD repeat domain containing|DDB1 and CUL4 associated factors|MicroRNA protein coding host genes
+2774	0	BMP1	10	Bone morphogenetic proteins|Astacins
+2775	0	ETV7	14	ETS transcription factor family
+2776	0	PDE4D	10	Phosphodiesterases|MicroRNA protein coding host genes
+2777	0	CLDN2	30	Claudins
+2778	0	EEF1A1	21	Translational GTPases
+2779	0	ELF3	41	ETS transcription factor family
+2780	0	ALOX15	12	Arachidonate lipoxygenases
+2781	0	SLPI	13	WAP four-disulfide core domain containing
+2782	0	ARHGEF1	10	Dbl family Rho GEFs
+2783	0	CEP131	11	Centriolar satellite proteins
+2784	0	LIG4	17	DNA ligases
+2785	0	CCR5	44	CD molecules|C-C motif chemokine receptors
+2786	0	USP9X	12	Ubiquitin specific peptidases|Armadillo like helical domain containing|Centriolar satellite proteins
+2787	0	CHFR	12	Ring finger proteins|RING finger E3 ubiquitin protein ligases
+2788	0	SALL4	25	Zinc fingers C2H2-type
+2789	0	SMAD3	304	SMAD family
+2790	0	EGLN3	11	Egl-9 family hypoxia inducible factors
+2791	0	SUMO1	51	Small ubiquitin like modifier family
+2792	0	CLDN5	23	Claudins
+2793	0	ANK2	11	Cilia and flagella associated|MicroRNA protein coding host genes|ZU5 domain containing|Ankyrin family
+2794	0	CAMK2B	50	CAMK2 family
+2795	0	TTK	30	TTK protein kinase family
+2796	0	SLC38A1	18	Solute carrier family 38
+2797	0	PTPN1	81	Protein tyrosine phosphatases non-receptor type
+2798	0	STXBP1	14	SM family of SNARE chaperones
+2799	0	S100A10	13	S100 calcium binding proteins
+2800	0	ATP1B1	20	ATPase Na+/K+ transporting subunits
+2801	0	FBL	12	U3 small nucleolar ribonucleoprotein|7BS 2'O-ribose DNA/RNA methyltransferases|DNA/RNA methyltransferases
+2802	0	CTSK	31	Cathepsins|Elastases|Cysteine endopeptidases
+2803	0	YES1	45	SH2 domain containing|Src family tyrosine kinases|SH3 domain containing
+2804	0	BMP6	19	Bone morphogenetic proteins
+2805	0	MYOCD	41	Myocardin family
+2806	0	WASF1	18	Wiskott-Aldrich Syndrome protein family|A-kinase anchoring proteins|SCAR/WAVE complex
+2807	0	DLL4	19	Canonical Notch ligands
+2808	0	LLGL1	13	WD repeat domain containing|Scribble complex|LLGL scribble cell polarity complex component family
+2809	0	FBXO5	18	F-boxes other
+2810	0	CFH	12	Sushi domain containing|Complement system regulators and receptors
+2811	0	GTF2F1	13	MicroRNA protein coding host genes|General transcription factor IIF complex subunits
+2812	0	AGRP	11	Neuropeptides
+2813	0	FZR1	27	WD repeat domain containing
+2814	0	EIF2AK3	19	Eukaryotic translation initiation factor 2 alpha kinases
+2815	0	ITGA6	50	CD molecules|Integrin alpha subunits
+2816	0	STK24	16	STRIPAK complex|STK24/STK25/ST26 kinase family
+2817	0	SFN	20	14-3-3 phospho-serine/phospho-threonine binding proteins
+2818	0	PGLYRP2	16	Peptidoglycan recognition proteins
+2819	0	CEBPZ	15	CCAAT/enhancer binding proteins|Armadillo like helical domain containing
+2820	0	VCL	10	
+2821	0	IL7	11	Interleukins|Interleukin 2 family
+2822	0	CCK	45	Neuropeptides
+2823	0	KMT2D	11	PHD finger proteins|Histone lysine methyltransferases|SET domain containing
+2824	0	TBP	102	General transcription factors|General transcription factor IID complex subunits|General transcription factor IIIB complex subunits|TATA-box binding protein family
+2825	0	TLE5	11	TLE family
+2826	0	PIK3R3	19	SH2 domain containing
+2827	0	NOX4	29	NADH oxidase family
+2828	0	H3C11	14	H3 histones|Proteins encoded by multiple genes
+2829	0	SDC1	59	CD molecules|Syndecans
+2830	0	MTREX	10	Nuclear exosome targeting complex|Ski2 like RNA helicases
+2831	0	SGO1	10	Shugoshin family
+2832	0	TSHB	18	Receptor ligands|Glycoprotein hormone subunits
+2833	0	F9	11	Serine proteases|Gla domain containing|Coagulation factors
+2834	0	FOXJ1	29	Forkhead boxes
+2835	0	PRKCQ	47	C2 domain containing protein kinases|Protein kinase C family
+2836	0	H3C15	18	H3 histones|Proteins encoded by multiple genes
+2837	0	PRMT1	31	MicroRNA protein coding host genes|7BS protein arginine methyltranferases|Arginine methyltransferases
+2838	0	MAPK6	26	Atypical mitogen-activated protein kinases
+2839	0	TXN	20	
+2840	0	RAB5A	23	RAB, member RAS oncogene GTPases
+2841	0	CAT	23	Catalase family
+2842	0	ARRB2	22	Classical arrestins
+2843	0	CXCL10	35	Chemokine ligands
+2844	0	COL4A6	11	Network forming collagens
+2845	0	TSC2	56	Protein phosphatase 1 regulatory subunits|Armadillo like helical domain containing|TSC complex
+2846	0	CCNT1	10	Cyclins|P-TEFb complex subunits
+2847	0	C3	45	Receptor ligands|C3 and PZP like, alpha-2-macroglobulin domain containing|Complement system activation components
+2848	0	PBX2	16	TALE class homeoboxes and pseudogenes
+2849	0	GNAZ	12	G protein subunits alpha, group i
+2850	0	THY1	17	CD molecules|Immunoglobulin like domain containing|Ig-like cell adhesion molecule family
+2851	0	SNCG	27	Synuclein family
+2852	0	APP	132	Receptor ligands
+2853	0	EFNA5	16	Ephrins
+2854	0	EGR3	14	Zinc fingers C2H2-type|Early growth response family
+2855	0	EDN1	69	Endothelins
+2856	0	HMBS	21	
+2857	0	FZD5	27	G protein-coupled receptors, Class F frizzled
+2858	0	SAA1	30	Receptor ligands
+2859	0	IL16	19	Interleukins|PDZ domain containing
+2860	0	MAP2K7	38	Mitogen-activated protein kinase kinases
+2861	0	SIVA1	10	
+2862	0	CCR7	27	CD molecules|C-C motif chemokine receptors
+2863	0	NKX2-5	55	NKL subclass homeoboxes and pseudogenes
+2864	0	HLA-A	33	Histocompatibility complex|C1-set domain containing
+2865	0	SFRP1	18	Secreted frizzled-related proteins|MicroRNA protein coding host genes
+2866	0	RAP1A	31	RAS type GTPase family
+2867	0	SLC6A2	11	Solute carrier family 6
+2868	0	ERBB2	150	CD molecules|Minor histocompatibility antigens|Erb-b2 receptor tyrosine kinases|MicroRNA protein coding host genes
+2869	0	RAB3A	20	RAB, member RAS oncogene GTPases
+2870	0	IRX1	19	TALE class homeoboxes and pseudogenes
+2871	0	RAP1B	16	RAS type GTPase family
+2872	0	CLIP1	14	
+2873	0	HMGB1	53	Canonical high mobility group
+2874	0	RBBP5	12	WD repeat domain containing|WRAD complex
+2875	0	HSF2	20	Heat shock transcription factor family
+2876	0	CDK5	167	Cyclin dependent kinases
+2877	0	PIAS2	12	Zinc fingers MIZ-type
+2878	0	PPARG	499	Peroxisome proliferator activated receptors
+2879	0	IL22	13	Interleukins|Interleukin 10 family
+2880	0	CAV1	100	Caveolins
+2881	0	CCR4	17	CD molecules|C-C motif chemokine receptors
+2882	0	NOG	10	Noggin family
+2883	0	RAD21	21	Cohesin complex|Kleisins|MicroRNA protein coding host genes
+2884	0	CSNK2A2	141	Casein kinase 2 alpha family
+2885	0	FRS2	18	
+2886	0	FCER1G	10	Fc receptors
+2887	0	RPS6KA4	19	MAPK activated protein kinases|MicroRNA protein coding host genes|Ribosomal protein S6 kinase family
+2888	0	EIF2S2	19	Protein phosphatase 1 regulatory subunits
+2889	0	BMPR1A	38	Type 1 receptor serine/threonine kinases|CD molecules|BMP receptors
+2890	0	WNT11	16	Wnt family
+2891	0	ILK	47	Ankyrin repeat domain containing|Mixed lineage kinase family|ILK-PINCH-Parvin complex subunits
+2892	0	G6PD	15	Oxidoreductases
+2893	0	ISL1	34	LIM class homeoboxes
+2894	0	PIN1	62	Parvulins
+2895	0	SNAP23	11	SNAREs
+2896	0	ABCC1	10	Blood group antigens|ATP binding cassette subfamily C
+2897	0	SRY	23	SRY-box transcription factors
+2898	0	TNNT2	10	Troponin complex subunits
+2899	0	MC2R	14	Melanocortin receptors
+2900	0	CD22	11	CD molecules|C2-set domain containing|Sialic acid binding Ig like lectins|MicroRNA protein coding host genes
+2901	0	ADORA2A	15	Adenosine receptors
+2902	0	RARG	37	Retinoic acid receptors
+2903	0	BMP7	32	Bone morphogenetic proteins
+2904	0	GNB1	32	WD repeat domain containing|G protein subunits beta
+2905	0	PRKCH	17	C2 domain containing protein kinases|Protein kinase C family
+2906	0	NFYB	37	Nuclear transcription factor Y
+2907	0	PCK1	71	Decarboxylases
+2908	0	RBP2	10	Fatty acid binding protein family
+2909	0	ERCC2	32	DEAH-box helicases|Xeroderma pigmentosum complementation groups|ERCC excision repair associated|General transcription factor IIH complex subunits
+2910	0	TBC1D1	14	TBC1 domain family members
+2911	0	SMURF1	34	Nedd4 family E3 ubiquitin protein ligases
+2912	0	IL12RB1	12	CD molecules|Fibronectin type III domain containing|Interleukin receptors
+2913	0	NEFL	13	Intermediate filaments Type IV|Protein phosphatase 1 regulatory subunits|MicroRNA protein coding host genes
+2914	0	KLF13	11	Zinc fingers C2H2-type|KLF transcription factors
+2915	0	CD83	19	CD molecules|V-set domain containing
+2916	0	RHO	29	Opsin receptors
+2917	0	PARD3	30	Protein phosphatase 1 regulatory subunits|PDZ domain containing|Par-3 family cell polarity regulators
+2918	0	IRF2BPL	11	RING finger E3 ubiquitin protein ligases
+2919	0	TYK2	58	FERM domain containing|Jak family tyrosine kinases
+2920	0	CAMK2A	128	CAMK2 family
+2921	0	CD68	11	CD molecules|Scavenger receptors|Lysosome associated membrane proteins
+2922	0	IFNG	110	Interferons
+2923	0	CTTN	49	SH3 domain containing
+2924	0	SLC2A4	34	Solute carrier family 2
+2925	0	WNT5B	15	Wnt family
+2926	0	PTK2B	85	Minor histocompatibility antigens|FERM domain containing|PTK2 family tyrosine kinases|MicroRNA protein coding host genes
+2927	0	GBP1	18	Guanylate binding proteins
+2928	0	SOX6	41	SRY-box transcription factors|MicroRNA protein coding host genes
+2929	0	CD33	11	CD molecules|V-set domain containing|Sialic acid binding Ig like lectins
+2930	0	CSF3R	22	CD molecules|Fibronectin type III domain containing
+2931	0	HDAC9	24	Histone deacetylases, class IIA
+2932	0	CSF2RB	29	CD molecules|Fibronectin type III domain containing
+2933	0	POT1	10	Shelterin complex
+2934	0	FASLG	77	CD molecules|Tumor necrosis factor superfamily|Death inducing signaling complex
+2935	0	SEPTIN7	12	Septins
+2936	0	KPNA2	28	Armadillo repeat containing|Importins
+2937	0	PCGF2	14	Ring finger proteins|Polycomb group ring fingers
+2938	0	HSPA5	40	Heat shock 70kDa proteins
+2939	0	MEIS2	17	TALE class homeoboxes and pseudogenes|MicroRNA protein coding host genes
+2940	0	PFN1	11	Profilins
+2941	0	PPP1R1B	19	Protein phosphatase 1 regulatory subunits
+2942	0	GNAI2	50	G protein subunits alpha, group i|MicroRNA protein coding host genes
+2943	0	ASIP	10	
+2944	0	MUC5AC	53	Mucins
+2945	0	MAP3K1	52	Ring finger proteins|Zinc fingers SWIM-type|Mitogen-activated protein kinase kinase kinases|STE11 kinase family|RING finger E3 ubiquitin protein ligases

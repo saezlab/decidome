@@ -1,0 +1,25 @@
+{
+ "gene": "MMP7",
+ "short_names": {
+  "MMP7": 87
+ },
+ "k": 20,
+ "cases": 87,
+ "methods": {
+  "corpus": {
+   "accuracy": 0.977,
+   "gene_found": 85,
+   "gene": 85,
+   "other_found": 0,
+   "other": 2
+  },
+  "nearest": {
+   "accuracy": 0.9655,
+   "gene_found": 84,
+   "gene": 85,
+   "other_found": 0,
+   "other": 2,
+   "with_local_definitions": 68
+  }
+ }
+}

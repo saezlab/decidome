@@ -1,0 +1,14 @@
+{"out": "brief_fig2",
+ "width_mm": 162, "height_mm": 164.2,
+ "panels": [
+  {"source": "panels/steps.pdf", "panel": "a", "letter": "a",
+   "clip": [0.0, 0.0, 245.4, 128.0], "at_mm": [1.55, 0]},
+  {"source": "panels/passages.pdf", "panel": "b", "letter": "b",
+   "clip": [0.0, 0.0, 205.7, 128.0], "at_mm": [88.12, 0]},
+  {"source": "panels/abstract_paper.pdf", "panel": "c", "letter": "c",
+   "clip": [4.08, 2.1, 459.2, 145.2], "at_mm": [0.0, 47.7]},
+  {"source": "panels/indra_review.pdf", "panel": "c", "letter": "d",
+   "clip": [5.6, 2.0945, 304.1, 182.0945], "at_mm": [1.49, 100.7]},
+  {"source": "panels/indra_review.pdf", "panel": "d", "letter": "e",
+   "clip": [304.1, 2.0945, 458.5, 182.0945], "at_mm": [106.8, 100.7]}
+ ]}

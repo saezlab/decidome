@@ -1,0 +1,20 @@
+% written by analysis/tables.py; do not edit
+\begin{tabular}{@{}lrrlrrll@{}}
+\toprule
+ & \multicolumn{3}{c}{Paper with an open-access full text} & \multicolumn{3}{c}{Other papers} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & Statements & Unanswered & Accuracy (\%) & Statements & Unanswered & Accuracy (\%) & Difference (points) \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{SIGNOR}} \\
+Decision model & 370 & 0 & \ci{91.6}{88.6--94.1} & 472 & 0 & \ci{86.2}{83.3--89.2} & \ci{+5.4}{1.2--9.4} \\
+Claude Opus 5.5 & 370 & 45 & \ci{85.7}{81.1--89.7} & 472 & 21 & \ci{90.7}{87.7--93.2} & \ci{$-$5.0}{$-$10.3--$-$0.3} \\
+GPT-6.1 sol & 370 & 0 & \ci{89.5}{86.5--92.2} & 472 & 0 & \ci{85.4}{82.4--88.1} & \ci{+4.1}{$-$0.1--8.4} \\
+GLM-5.3 & 370 & 12 & \ci{89.7}{86.8--92.7} & 472 & 32 & \ci{86.7}{83.9--89.4} & \ci{+3.1}{$-$1.1--7.2} \\
+\addlinespace[2pt]
+\multicolumn{8}{@{}l}{\textbf{connectomeDB2025}} \\
+Decision model & 144 & 0 & \ci{84.7}{78.0--90.6} & 730 & 0 & \ci{84.5}{81.8--87.1} & \ci{+0.2}{$-$7.2--6.6} \\
+Claude Opus 5.5 & 144 & 42 & \ci{60.4}{50.0--69.5} & 730 & 176 & \ci{65.9}{62.2--69.5} & \ci{$-$5.5}{$-$15.7--4.6} \\
+GPT-6.1 sol & 144 & 0 & \ci{82.6}{75.6--88.7} & 730 & 0 & \ci{85.9}{83.2--88.5} & \ci{$-$3.3}{$-$10.8--3.8} \\
+GLM-5.3 & 144 & 5 & \ci{86.1}{80.0--91.4} & 730 & 54 & \ci{81.1}{78.2--84.1} & \ci{+5.0}{$-$1.9--11.6} \\
+\bottomrule
+\end{tabular}

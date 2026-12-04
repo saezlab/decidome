@@ -1,0 +1,80 @@
+# Composed by the self-improvement loop: prompts/signor/guideline_prompt.yaml + fixes X1 (fixes/).
+name: signor_X1
+dataset: signor
+labels:
+- SUPPORT
+- REFUTE
+cut_evidence: true
+state:
+  claim: '{claim}'
+  title: '{title}'
+  abstract: '{abstract}'
+  full_text: '{fulltext}'
+  figure_legends: '{captions}'
+steps: []
+final:
+  question:
+    instructions: 'Does the paper (title, abstract, and full_text and figure_legends when present) support the claim: {claim}? Read the claim as SIGNOR''s curators record it, under the SIGNOR curation rules below; {a} and {b} are human gene symbols.
+
+      {a} is the regulator and {b} is the regulated target: the paper must report {a} acting on {b}, and evidence only of {b} acting on {a} does not count.
+
+      The claim gives SIGNOR''s mechanism (the verb: how {a} acts on {b}) and SIGNOR''s effect (what this does to {b}); the paper must support both.
+
+      A claim whose verb is ''acts on'', ''increases the expression of'' or ''represses the expression of'' names no specific mechanism.
+
+      Results from animal models count: SIGNOR always maps animal proteins to their human orthologues.
+
+      For regulation of transcription, SIGNOR records the target as the protein made from the regulated gene, so evidence about the {b} gene or its mRNA counts for {b}.
+
+      If the paper reports the interaction only for a protein family, without specifying which member is involved, SIGNOR assigns it to the family; if the paper specifies which member is involved, SIGNOR assigns it to that member, and if it shows that all members are involved, SIGNOR assigns it to them and also to the family.
+
+      If the paper reports the interaction only for a protein complex, without specifying which subunit is involved, SIGNOR assigns it to the complex; if the paper specifies which subunit is involved, SIGNOR assigns it to that subunit.
+
+      If the paper specifies which subunit is involved and says that it acts as part of a complex, SIGNOR still assigns the interaction to that subunit, not to the complex.
+
+      Each claim is a SIGNOR relation marked direct, and SIGNOR marks a relation direct only when the paper reports evidence that it is direct.
+
+      SIGNOR calls a relation direct when {a} acts immediately upstream of {b} and no intermediate step of regulation can be inferred from the paper; when intermediate steps are implied, the relation is indirect.
+
+      For a claim whose verb is ''acts on'', ''increases the expression of'' or ''represses the expression of'', SIGNOR counts regulation of the transcription of {b} as direct only when it is clear that {a} binds the promoter or DNA of the {b} gene; without such evidence it is indirect.
+
+      For a claim whose verb is ''acts on'', ''increases the expression of'' or ''represses the expression of'', SIGNOR always counts post-transcriptional regulation and translation regulation of {b} as indirect.
+
+      SIGNOR counts a relation as direct when its mechanism is binding, guanine nucleotide exchange factor activity, or one of the modification reactions phosphorylation, dephosphorylation, ubiquitination, deubiquitination, acetylation, deacetylation, methylation, demethylation, sumoylation, desumoylation, glycosylation, hydroxylation and cleavage.
+
+      The sign of the effect must match the paper: positive (''increases'', ''activates'', ''stabilizes'') or negative (''decreases'', ''inhibits'', ''destabilizes'', ''represses'').
+
+      ''Which increases its activity'' or ''which decreases its activity'' means that the action of {a} affects the activity of {b}: SIGNOR describes an effect as acting on the function of {b}, either on its activity or on its quantity (by expression or stability), so ''activity'' covers an effect on what {b} does rather than on how much {b} there is.
+
+      ''Which increases its amount'' or ''which decreases its amount'' is SIGNOR''s generic effect on the quantity of {b}: it says that {a} changes the amount of {b}, not how.
+
+      ''Which stabilizes it'' means that {a} represses the degradation of {b}; ''which destabilizes it'' means that {a} induces the degradation of {b}.
+
+      ''Increases the expression of {b}'' and ''which increases its expression'' mean that {a} positively modulates the transcription or translation of {b}; ''represses the expression of {b}'' and ''which represses its expression'' mean that {a} represses the transcription or translation of {b}.
+
+      ''Which activates it'' and ''which inhibits it'' are SIGNOR''s generic up-regulation and down-regulation: they give the sign only, not whether the activity or the quantity of {b} changes.
+
+      The minimum requirement is that the interaction is discussed in this paper; an interaction known from elsewhere but not discussed in this paper does not count.
+
+      Experimental evidence of the effect of {a} on {b} is the most encouraged evidence; discussion of that effect, in an article or in a review, is also accepted.
+
+      A causal effect mentioned only in passing, with no further discussion, is the weakest type of evidence SIGNOR accepts.
+
+      For a claim whose verb is ''binds'', SIGNOR records the effect implied by the role the paper gives the binding (for example, a partner, adaptor or complex member that joins the target in its function is recorded as increasing its activity or activating it), so a paper that shows the regulator binding the target supports the claim when the effect agrees with that role and is not contradicted by the paper, even if no change in the target''s activity or amount is measured.'
+  options:
+    SUPPORT: 'The paper supports the claim: under these SIGNOR rules, a curator would record it from this paper.'
+    REFUTE: 'The paper does not support the claim: under these SIGNOR rules, a curator would not record it from this paper.'
+facts:
+  key: facts
+code_fields:
+- a
+- b
+- claim
+- title
+- abstract
+- fulltext
+- captions
+- has_fulltext
+- mechanism
+- effect
+- verb

@@ -1,0 +1,134 @@
+{
+ "max_evidence": 120000,
+ "evidence_version": "fulltext-3: the same text from PMC's XML and Europe PMC's rendering (no back matter, floats or citation markers; legends by figure ID)",
+ "plain_question": "prompts/plain_question.yaml",
+ "passages_sha1_10": {
+  "signor": {
+   "train": "39d201e4bd",
+   "test": "743a29c38a"
+  },
+  "cdb": {
+   "train": "f7b302c4bd",
+   "test": "71e832193c"
+  }
+ },
+ "benchmarks": {
+  "signor": {
+   "optimized_prompt": "optimized",
+   "methods": {
+    "plain": {
+     "hash": "ab7f4993ae",
+     "kind": "plain",
+     "prompt": "prompts/plain_question.yaml",
+     "prompt_hash": null,
+     "evidence": "fulltext",
+     "passages": null
+    },
+    "guideline": {
+     "hash": "af65061b60",
+     "kind": "spec",
+     "prompt": "prompts/signor/guideline_prompt.yaml",
+     "prompt_hash": "b2b8eba4",
+     "evidence": "fulltext",
+     "passages": null
+    },
+    "guideline_passages": {
+     "hash": "19719e14ad",
+     "kind": "spec",
+     "prompt": "prompts/signor/guideline_prompt.yaml",
+     "prompt_hash": "b2b8eba4",
+     "evidence": "fulltext",
+     "passages": "medcpt"
+    },
+    "optimized": {
+     "hash": "3f7eaa0169",
+     "kind": "spec",
+     "prompt": "prompts/signor/optimized_prompt.yaml",
+     "prompt_hash": "40713bb6",
+     "evidence": "fulltext",
+     "passages": "medcpt"
+    },
+    "optimized_abstract": {
+     "hash": "395461bf50",
+     "kind": "spec",
+     "prompt": "prompts/signor/optimized_prompt.yaml",
+     "prompt_hash": "40713bb6",
+     "evidence": "abstract",
+     "passages": null
+    }
+   },
+   "later_methods": {
+    "optimized_fulltext": {
+     "hash": "e582a88ce0",
+     "kind": "spec",
+     "prompt": "prompts/signor/optimized_prompt.yaml",
+     "prompt_hash": "40713bb6",
+     "evidence": "fulltext",
+     "passages": null
+    }
+   }
+  },
+  "cdb": {
+   "optimized_prompt": "guideline_passages",
+   "methods": {
+    "plain": {
+     "hash": "ab7f4993ae",
+     "kind": "plain",
+     "prompt": "prompts/plain_question.yaml",
+     "prompt_hash": null,
+     "evidence": "fulltext",
+     "passages": null
+    },
+    "guideline": {
+     "hash": "6b26f9921a",
+     "kind": "spec",
+     "prompt": "prompts/cdb/guideline_prompt.yaml",
+     "prompt_hash": "51ac8abb",
+     "evidence": "fulltext",
+     "passages": null
+    },
+    "guideline_passages": {
+     "hash": "35e735f1a6",
+     "kind": "spec",
+     "prompt": "prompts/cdb/guideline_prompt.yaml",
+     "prompt_hash": "51ac8abb",
+     "evidence": "fulltext",
+     "passages": "medcpt"
+    },
+    "guideline_abstract": {
+     "hash": "e0358d9bc0",
+     "kind": "spec",
+     "prompt": "prompts/cdb/guideline_prompt.yaml",
+     "prompt_hash": "51ac8abb",
+     "evidence": "abstract",
+     "passages": null
+    }
+   },
+   "later_methods": {
+    "tested_fix": {
+     "hash": "17aac3bbbc",
+     "kind": "spec",
+     "prompt": "prompts/cdb/tested_fix_prompt.yaml",
+     "prompt_hash": "ef15af48",
+     "evidence": "fulltext",
+     "passages": "medcpt"
+    }
+   }
+  }
+ },
+ "self_improvement": {
+  "signor": {
+   "guideline_passages": "5e9fe915fa",
+   "signor_X1+X2": "7d937b3c0a",
+   "signor_X1+X3": "33d97409af",
+   "signor_X1+X4": "5a99d41a16",
+   "signor_X1": "c8aff02dc7"
+  },
+  "cdb": {
+   "guideline_passages": "a658ba8c29",
+   "cdb_X1": "63bb88a315",
+   "cdb_X2": "13966b6074",
+   "cdb_X3": "7cbcf587c9"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# Once the first release is archived on Zenodo, add its DOI here:
+#   identifiers:
+#     - type: doi
+#       value: "10.5281/zenodo.<record>"
+#       description: "This repository as archived on Zenodo: code, data/ and results/ (with the recorded replies)"
+# and, once the paper is published, its journal and DOI under preferred-citation.
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Decidome: code and data for verifying molecular knowledge with decision models"
+type: software
+authors:
+  - family-names: "Carli"
+    given-names: "Francesco"
+  - family-names: "Schaul"
+    given-names: "Jonathan"
+  - family-names: "Ai"
+    given-names: "Lun"
+  - family-names: "Gyori"
+    given-names: "Benjamin M."
+  - family-names: "Dugourd"
+    given-names: "Aurelien"
+  - family-names: "Saez-Rodriguez"
+    given-names: "Julio"
+license: MIT
+repository-code: "https://github.com/saezlab/decidome"
+preferred-citation:
+  type: article
+  title: "Scalable and accurate verification of molecular knowledge with decision models"
+  year: 2026
+  authors:
+    - family-names: "Carli"
+      given-names: "Francesco"
+    - family-names: "Schaul"
+      given-names: "Jonathan"
+    - family-names: "Ai"
+      given-names: "Lun"
+    - family-names: "Gyori"
+      given-names: "Benjamin M."
+    - family-names: "Dugourd"
+      given-names: "Aurelien"
+    - family-names: "Saez-Rodriguez"
+      given-names: "Julio"

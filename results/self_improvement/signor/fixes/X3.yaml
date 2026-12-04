@@ -1,0 +1,7 @@
+id: X3
+cluster: the paper names a gene only by an alias the prompt does not connect to the claim's symbol
+errors: about 10 of the 87 errors on folds 1-3 (false REFUTE where the paper uses an HGNC alias such as an older kinase, ligase or coactivator name; also some false SUPPORT of the contrasted-protein and alias-confusion kinds, where the paper names a related protein and not the claim's gene)
+cause: In several true statements the paper names the regulator or target only by an alias or previous symbol listed by HGNC (an old kinase name, a ligase's discovery name, a coactivator's former symbol), and the prompt, reading the claim's symbol, does not link the two and answers REFUTE with very low P(SUPPORT). Conversely, in contrasted-protein statements the paper names a close relative of the claim's gene and the prompt accepts it. Facts code that looks up the two genes' HGNC names and reports which occur in the paper (and that none occurs, when so) gives the prompt the link in the first case and the mismatch in the second.
+kind: facts
+facts: facts/names.py:names_in_paper
+expected: Should turn right the false REFUTEs where the paper uses an HGNC alias of the regulator or target (about 5-10), and some contrasted-protein false SUPPORTs where none of the claim gene's names occurs. Could turn wrong true statements where the paper names the gene by a family name or a name HGNC does not list (the facts then say no name was found), or where a short alias also belongs to another gene.

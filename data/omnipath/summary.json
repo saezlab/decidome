@@ -1,0 +1,22 @@
+{
+ "pairs": 786989,
+ "curated_pairs": 74416,
+ "curated_pairs_with_a_complex": 9544,
+ "curated_references": 352326,
+ "curated_gene_pairs": 64872,
+ "curated_gene_pair_references": 314471,
+ "max_pairs_per_paper": 20,
+ "text_mining_and_prediction_sources": [
+  "CFinder",
+  "ExTRI2_CollecTRI2",
+  "ExTRI_CollecTRI",
+  "HPRD_MIMP",
+  "MIMP",
+  "PhosphoSite_MIMP",
+  "ProtMapper",
+  "REACH_ProtMapper",
+  "RLIMS-P_ProtMapper",
+  "Sparser_ProtMapper",
+  "phosphoELM_MIMP"
+ ]
+}
