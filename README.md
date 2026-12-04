@@ -1,4 +1,4 @@
-# Decidome: code and data for verifying molecular knowledge with decision models
+# <img src="docs/logo.svg" align="right" width="150" alt="Decidome logo: a dome of panels, each one a decision"> Decidome: code and data for verifying molecular knowledge with decision models
 
 > **Decidome** · <https://github.com/saezlab/decidome> · archived on Zenodo, [doi:10.5281/zenodo.24830832](https://doi.org/10.5281/zenodo.24830832) · code under **MIT**, data under the licences in [DATA_LICENSES.md](DATA_LICENSES.md)
 
