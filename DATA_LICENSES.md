@@ -29,6 +29,6 @@ evidence sentences are not in this repository; scripts rebuild them from their s
 
 ## Archived release
 
-Each release of this repository is archived on Zenodo with a DOI (**[Zenodo DOI — added once the first release is
-archived]**): a citable snapshot of the code, `data/` and `results/`, the recorded replies included, under the
-licences above (CC BY-NC 4.0 for everything derived from SIGNOR or connectomeDB2025, the recorded replies included).
+Each release of this repository is archived on Zenodo with a DOI (this release:
+[doi:10.5281/zenodo.24830832](https://doi.org/10.5281/zenodo.24830832)): a citable snapshot of the code, `data/` and
+`results/`, the recorded replies included, under the licences above (CC BY-NC 4.0 for everything derived from SIGNOR or connectomeDB2025, the recorded replies included).

@@ -1,13 +1,9 @@
-# Once the first release is archived on Zenodo, add its DOI here:
-#   identifiers:
-#     - type: doi
-#       value: "10.5281/zenodo.<record>"
-#       description: "This repository as archived on Zenodo: code, data/ and results/ (with the recorded replies)"
-# and, once the paper is published, its journal and DOI under preferred-citation.
+# Once the paper is published, add its journal and DOI under preferred-citation.
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and this repository."
 title: "Decidome: code and data for verifying molecular knowledge with decision models"
 type: software
+version: "0.1.0"
 authors:
   - family-names: "Carli"
     given-names: "Francesco"
@@ -23,6 +19,11 @@ authors:
     given-names: "Julio"
 license: MIT
 repository-code: "https://github.com/saezlab/decidome"
+doi: "10.5281/zenodo.24830832"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24830832"
+    description: "This repository as archived on Zenodo: code, data/ and results/ (with the recorded replies)"
 preferred-citation:
   type: article
   title: "Scalable and accurate verification of molecular knowledge with decision models"

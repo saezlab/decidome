@@ -1,7 +1,6 @@
 # Decidome: code and data for verifying molecular knowledge with decision models
 
-> **Decidome** · <https://github.com/saezlab/decidome> · archived on Zenodo **[Zenodo DOI — added once the first
-> release is archived]** · code under **MIT**, data under the licences in [DATA_LICENSES.md](DATA_LICENSES.md)
+> **Decidome** · <https://github.com/saezlab/decidome> · archived on Zenodo, [doi:10.5281/zenodo.24830832](https://doi.org/10.5281/zenodo.24830832) · code under **MIT**, data under the licences in [DATA_LICENSES.md](DATA_LICENSES.md)
 
 This repository reproduces the paper *Scalable and accurate verification of molecular knowledge with decision models*.
 It holds the code, the benchmarks, every prompt as the models received it, and every answer each model gave, with the
@@ -91,8 +90,8 @@ Each folder then documents its own files:
 The paper: Carli F, Schaul J, Ai L, Gyori BM, Dugourd A, Saez-Rodriguez J. *Scalable and accurate verification of
 molecular knowledge with decision models.* 2026. **[journal and DOI — on publication]**
 
-The code and data: Decidome, <https://github.com/saezlab/decidome>, archived on Zenodo (**[Zenodo DOI — added once the
-first release is archived]**).
+The code and data: Decidome, <https://github.com/saezlab/decidome>, archived on Zenodo,
+[doi:10.5281/zenodo.24830832](https://doi.org/10.5281/zenodo.24830832).
 
 `CITATION.cff` holds the same, in a form GitHub and reference managers read.
 

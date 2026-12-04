@@ -10,7 +10,7 @@
 
 [project]
 name = "decidome"
-version = "1.0.0"
+version = "0.1.0"
 description = "Verifying curated and text-mined molecular interactions with a fast decision model"
 requires-python = ">=3.12,<3.14"
 dependencies = [
